@@ -51,7 +51,19 @@ export async function onRequestPost({ request, env }) {
   u.token_expires = now() + TTL;
   u.last_login = now();
   await putUser(env, name, u);
-  return json(200, { ok: true, token, username: name, is_admin: !!u.is_admin, expires: u.token_expires });
+  // Durable Object 强一致会话：新设备登录立即踢掉旧设备
+  let kickedOld = false;
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=login', {
+      method: 'POST',
+      body: JSON.stringify({ username: name, token, device: machine }),
+    });
+    const data = await resp.json();
+    kickedOld = data.kickedOld === true;
+  } catch (e) { /* DO 不可用时退化为不踢（登录仍成功） */ }
+  return json(200, { ok: true, token, username: name, is_admin: !!u.is_admin, expires: u.token_expires, kicked_old: kickedOld });
 }
 
 export async function onRequestOptions() {

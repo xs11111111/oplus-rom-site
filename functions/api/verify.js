@@ -1,4 +1,4 @@
-import { json, listUsers, nameOfToken, migrateLegacy, clientIp, getBan } from './_lib.js';
+import { json, getUser, migrateLegacy, clientIp, getBan } from './_lib.js';
 
 export async function onRequestGet({ request, env }) {
   const url = new URL(request.url);
@@ -8,10 +8,25 @@ export async function onRequestGet({ request, env }) {
   const ban = await getBan(env, ip, machine);
   if (ban) return json(403, { ok: false, banned: true, error: '设备或网络已被禁止' });
   await migrateLegacy(env);
-  const users = await listUsers(env);
-  const name = nameOfToken(users, token);
-  if (!name) return json(401, { ok: false, error: '令牌无效或已过期' });
-  const u = users[name];
-  if (u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+  // Durable Object 强一致会话校验（新设备登录后旧令牌立即失效）
+  let valid = false;
+  let kicked = false;
+  let name = '';
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=verify', {
+      method: 'POST',
+      body: JSON.stringify({ token, device: machine }),
+    });
+    const data = await resp.json();
+    valid = data.valid === true;
+    kicked = data.kicked === true;
+    name = String(data.username || '');
+  } catch (e) { /* DO 不可用时按令牌无效处理 */ }
+  if (kicked) return json(403, { ok: false, kicked: true, error: '账号已在其他设备登录，本机登录已关闭' });
+  if (!valid) return json(401, { ok: false, error: '令牌无效或已过期' });
+  const u = await getUser(env, name);
+  if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
   return json(200, { ok: true, username: name });
 }

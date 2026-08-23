@@ -12,6 +12,7 @@ export async function onRequestPost({ request, env }) {
     username: name,
     banned: !!u.banned,
     is_admin: !!u.is_admin,
+    device: u.device || '',
     created: u.created,
     last_login: u.last_login,
     ban_reason: u.ban_reason || '',
