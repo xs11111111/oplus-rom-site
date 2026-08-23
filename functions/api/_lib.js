@@ -95,6 +95,51 @@ export async function findUserByToken(env, token) {
   return nameOfToken(users, token);
 }
 
+// ---------- 防火墙：失败计数 / IP + 机器码封禁 ----------
+const FAIL_LIMIT = 5;          // 超过 5 次错误登录
+const BAN_TTL = 7 * 24 * 3600; // 封禁 7 天（秒）
+
+export function clientIp(request) {
+  return request.headers.get('CF-Connecting-IP')
+    || request.headers.get('x-real-ip')
+    || '';
+}
+
+export async function getBan(env, ip, machine) {
+  const ipBan = ip ? await env.USERS_KV.get('ban:ip:' + ip) : null;
+  const macBan = machine ? await env.USERS_KV.get('ban:mac:' + machine) : null;
+  if (!ipBan && !macBan) return null;
+  return {
+    ip: !!ipBan,
+    machine: !!macBan,
+    reason: ipBan || macBan || '',
+  };
+}
+
+/// 记录一次失败；达到 5 次自动封禁，返回本次新产生的封禁键列表
+export async function registerFail(env, ip, machine) {
+  const created = [];
+  for (const kind of ['ip', 'mac']) {
+    const value = kind === 'ip' ? ip : machine;
+    if (!value) continue;
+    const failKey = `fail:${kind}:${value}`;
+    const banKey = `ban:${kind}:${value}`;
+    const cur = parseInt(await env.USERS_KV.get(failKey) || '0', 10) + 1;
+    await env.USERS_KV.put(failKey, String(cur), { expirationTtl: 86400 });
+    if (cur >= FAIL_LIMIT) {
+      await env.USERS_KV.put(banKey, `超过${FAIL_LIMIT}次错误登录`, { expirationTtl: BAN_TTL });
+      await env.USERS_KV.delete(failKey);
+      created.push(banKey);
+    }
+  }
+  return created;
+}
+
+export async function clearFails(env, ip, machine) {
+  if (ip) await env.USERS_KV.delete('fail:ip:' + ip);
+  if (machine) await env.USERS_KV.delete('fail:mac:' + machine);
+}
+
 function hexToBytes(hex) {
   const out = new Uint8Array(hex.length / 2);
   for (let i = 0; i < out.length; i++) {

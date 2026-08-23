@@ -1,4 +1,4 @@
-import { json, readBody, getUser, putUser, hashPassword, verifyPassword, makeToken, now, migrateLegacy } from './_lib.js';
+import { json, readBody, getUser, putUser, hashPassword, verifyPassword, makeToken, now, migrateLegacy, clientIp, getBan, registerFail, clearFails } from './_lib.js';
 
 const TTL = 7 * 24 * 3600 * 1000;
 
@@ -6,6 +6,13 @@ export async function onRequestPost({ request, env }) {
   const body = await readBody(request);
   const name = String(body.username || '').trim();
   const pwd = String(body.password || '');
+  const machine = String(body.machine || '').trim();
+  const ip = clientIp(request);
+  // 防火墙：IP / 机器码被封禁直接拒绝（工具和后台都无法使用）
+  const ban = await getBan(env, ip, machine);
+  if (ban) {
+    return json(403, { ok: false, banned: true, error: '设备或网络已被禁止' });
+  }
   if (!name || !pwd) return json(400, { ok: false, error: '缺少账户或密码' });
 
   await migrateLegacy(env);
@@ -29,10 +36,16 @@ export async function onRequestPost({ request, env }) {
 
   const u = await getUser(env, name);
   if (!u || !(await verifyPassword(pwd, u.salt, u.hash))) {
+    // 失败计数：超过 5 次封禁 IP + 机器码
+    const created = await registerFail(env, ip, machine);
+    if (created.length > 0) {
+      return json(403, { ok: false, banned: true, error: '错误次数过多，设备/网络已被禁止' });
+    }
     return json(401, { ok: false, error: '用户名或密码错误' });
   }
   if (u.banned) return json(403, { ok: false, error: '账户已被封禁' });
 
+  await clearFails(env, ip, machine);
   const token = makeToken();
   u.token = token;
   u.token_expires = now() + TTL;

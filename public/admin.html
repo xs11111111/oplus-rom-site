@@ -107,6 +107,17 @@
       </table>
       <div id="listMsg" class="msg"></div>
     </div>
+
+    <div class="card">
+      <h2>防火墙 / 封禁名单（IP 与机器码，错误登录超 5 次自动封禁 7 天）</h2>
+      <table>
+        <thead>
+          <tr><th>类型</th><th>IP / 机器码</th><th>原因</th><th>操作</th></tr>
+        </thead>
+        <tbody id="banRows"></tbody>
+      </table>
+      <div id="banMsg" class="msg"></div>
+    </div>
   </div>
 </div>
 
@@ -161,6 +172,45 @@ async function refresh() {
       ? changePass(btn.dataset.u)
       : toggleBan(btn.dataset.act, btn.dataset.u);
   });
+  loadBans();
+}
+
+async function loadBans() {
+  const { status, data } = await call('/api/admin/list_bans', { admin_user: adminUser, admin_token: token });
+  const tbody = document.getElementById('banRows');
+  if (status !== 200 || !data.ok) { tbody.innerHTML = ''; return; }
+  tbody.innerHTML = '';
+  for (const b of (data.ips || [])) {
+    const tr = document.createElement('tr');
+    tr.innerHTML =
+      '<td><span class="badge admin">IP</span></td>' +
+      '<td>' + esc(b.ip) + '</td><td>' + esc(b.reason) + '</td>' +
+      '<td><button class="btn-success" data-ban-kind="ip" data-ban-val="' + esc(b.ip) + '">解封</button></td>';
+    tbody.appendChild(tr);
+  }
+  for (const b of (data.macs || [])) {
+    const tr = document.createElement('tr');
+    tr.innerHTML =
+      '<td><span class="badge admin">机器码</span></td>' +
+      '<td>' + esc(b.machine) + '</td><td>' + esc(b.reason) + '</td>' +
+      '<td><button class="btn-success" data-ban-kind="mac" data-ban-val="' + esc(b.machine) + '">解封</button></td>';
+    tbody.appendChild(tr);
+  }
+  tbody.querySelectorAll('button[data-ban-kind]').forEach(btn => {
+    btn.onclick = () => unban(btn.dataset.banKind, btn.dataset.banVal);
+  });
+}
+
+async function unban(kind, value) {
+  const path = kind === 'ip' ? '/api/admin/unban_ip' : '/api/admin/unban_mac';
+  const body = kind === 'ip'
+    ? { admin_user: adminUser, admin_token: token, ip: value }
+    : { admin_user: adminUser, admin_token: token, machine: value };
+  const { status, data } = await call(path, body);
+  const msg = document.getElementById('banMsg');
+  msg.textContent = data.ok ? '已解封 ' + value : (data.error || '解封失败');
+  msg.className = 'msg ' + (data.ok ? 'ok' : 'err');
+  if (data.ok) loadBans();
 }
 
 function esc(s) {
