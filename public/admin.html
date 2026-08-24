@@ -134,7 +134,17 @@ async function call(path, body) {
   });
   let data = {};
   try { data = await r.json(); } catch (e) {}
+  // 账户被封禁 / 登录失效：强制退出后台（刷新也进不来）
+  if (r.status === 403 && sessionStorage.getItem('xsroot_admin_token') && path !== '/api/login') {
+    forceLogout(data.error || '登录已失效，请重新登录');
+  }
   return { status: r.status, data };
+}
+
+function forceLogout(msg) {
+  if (msg) alert(msg);
+  sessionStorage.clear();
+  location.reload();
 }
 
 function fmt(ts) {
@@ -164,15 +174,28 @@ async function refresh() {
       '<td>' + (u.banned
         ? '<button class="btn-success" data-act="unban" data-u="' + esc(u.username) + '">解封</button>'
         : '<button class="btn-danger" data-act="ban" data-u="' + esc(u.username) + '">封禁</button>') +
-      ' <button class="btn-ghost" data-act="pass" data-u="' + esc(u.username) + '">改密</button></td>';
+      ' <button class="btn-ghost" data-act="pass" data-u="' + esc(u.username) + '">改密</button>' +
+      (u.username === adminUser ? '' : ' <button class="btn-danger" data-act="del" data-u="' + esc(u.username) + '">删除</button>') + '</td>';
     tbody.appendChild(tr);
   }
   tbody.querySelectorAll('button[data-act]').forEach(btn => {
-    btn.onclick = () => btn.dataset.act === 'pass'
-      ? changePass(btn.dataset.u)
-      : toggleBan(btn.dataset.act, btn.dataset.u);
+    btn.onclick = () => {
+      const act = btn.dataset.act;
+      if (act === 'pass') changePass(btn.dataset.u);
+      else if (act === 'del') deleteUser(btn.dataset.u);
+      else toggleBan(act, btn.dataset.u);
+    };
   });
   loadBans();
+}
+
+async function deleteUser(username) {
+  if (!confirm('确定删除账户「' + username + '」？\n删除后不可恢复，该账户所有设备将立即失效。')) return;
+  const { status, data } = await call('/api/admin/delete', {
+    admin_user: adminUser, admin_token: token, username,
+  });
+  showListMsg(data.ok ? '已删除 ' + username : (data.error || '删除失败'), !data.ok);
+  if (data.ok) refresh();
 }
 
 async function loadBans() {

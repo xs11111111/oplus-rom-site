@@ -10,6 +10,7 @@ export async function onRequestPost({ request, env }) {
   const name = String(body.username || '').trim();
   const u = await getUser(env, name);
   if (!u) return json(404, { ok: false, error: '账户不存在' });
+  if (name === body.admin_user) return json(400, { ok: false, error: '不能封禁当前登录的管理员账户' });
   u.banned = true;
   u.ban_reason = String(body.reason || '管理员封禁');
   u.banned_at = now();

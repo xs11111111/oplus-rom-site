@@ -198,6 +198,6 @@ export function nameOfToken(users, token) {
 export function isAdminOf(users, adminUser, adminToken) {
   if (!adminUser || !adminToken) return false;
   const u = users[adminUser];
-  if (!u || !u.is_admin || !u.token) return false;
+  if (!u || !u.is_admin || !u.token || u.banned) return false;   // 被封禁的管理员立即失去权限
   return u.token === adminToken && (u.token_expires || 0) >= now();
 }
