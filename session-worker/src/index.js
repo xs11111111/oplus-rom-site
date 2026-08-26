@@ -57,6 +57,21 @@ export class SessionDO {
       return Response.json({ ok: true });
     }
 
+    if (action === 'logout') {
+      const username = String(url.searchParams.get('username') || body.username || '').trim();
+      const token = String(url.searchParams.get('token') || body.token || '');
+      if (!username && !token) return Response.json({ ok: false, error: '参数缺失' });
+      const s = username ? await st.get('s:' + username) : null;
+      if (s) {
+        if (s.token) await st.delete('t:' + s.token);
+        if (s.prevToken && s.prevToken !== s.token) await st.delete('t:' + s.prevToken);
+        await st.delete('s:' + username);
+      } else if (token) {
+        await st.delete('t:' + token);
+      }
+      return Response.json({ ok: true });
+    }
+
     return Response.json({ ok: false, error: 'unknown action' }, { status: 400 });
   }
 }
