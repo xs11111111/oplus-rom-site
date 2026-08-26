@@ -1,5 +1,5 @@
 ﻿{
-  "生成时间": "2026-08-27 02:38:11",
+  "生成时间": "2026-08-27 02:46:06",
   "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
   "结果": [
     {
@@ -100724,11 +100724,11 @@
       "型号": "OPD2513",
       "类型": "卡刷包",
       "版本": "OPD2513_16.0.10.500(CN01)",
-      "OTA版本": "",
-      "安全补丁": "",
+      "OTA版本": "OPD2513_11.A.36_0360_202608071148",
+      "安全补丁": "2026-08-01",
       "地区": "CN",
       "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=e6692e82498bd1e5329d07f3d1474510&p=a6c78fdd375d888b39ce8fab459734649624fdb21b6e54a3d4ed00ea9f7d5891e8bb658ee4786121b433d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a840ac992ce7c01836a3d0b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=48d3209cd6c0fd6a315ae4ab55a9faa4",
-      "来源": "全网检索/manual",
+      "来源": "全网检索/manual+云提取",
       "状态": "ok",
       "错误": ""
     },
@@ -100738,11 +100738,11 @@
       "型号": "OPD2513",
       "类型": "卡刷包",
       "版本": "OPD2513_16.0.7.202(CN01)",
-      "OTA版本": "",
-      "安全补丁": "",
+      "OTA版本": "OPD2513_11.A.26_0260_202604171628",
+      "安全补丁": "2026-04-01",
       "地区": "CN",
       "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=c9bb8c0fa914ed2ad4dcff7c708fd205&p=a6c78fdd3751888b3ecedffa429f6332c173fbb4493754fed4bb00eb967e5093efbd378ae07d3025bc32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69f02a949e207b01827c221d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=089c47622254ea275433bb1d96e64cfb",
-      "来源": "全网检索/manual",
+      "来源": "全网检索/manual+云提取",
       "状态": "ok",
       "错误": ""
     },
@@ -100752,11 +100752,11 @@
       "型号": "OPD2513",
       "类型": "卡刷包",
       "版本": "OPD2513_16.0.7.220(CN01)",
-      "OTA版本": "",
-      "安全补丁": "",
+      "OTA版本": "OPD2513_11.A.28_0280_202605141748",
+      "安全补丁": "2026-04-01",
       "地区": "CN",
       "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=3e42f6ab20bfc2ab3b2cfa3b215e4ada&p=a6c78fdd3750888b3dcedaac4397646d9471f9b44b6254ff84ba5bbe93280491bbb665d8ef2c3371ba69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a05f0e4007ddc01813dc5f0&taste=1&supportDLTaste=0&mode=1&tr=manual&s=7d44ece584e12a37f6778cf4e7ba0756",
-      "来源": "全网检索/manual",
+      "来源": "全网检索/manual+云提取",
       "状态": "ok",
       "错误": ""
     },
