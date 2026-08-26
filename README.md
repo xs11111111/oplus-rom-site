@@ -78,3 +78,13 @@ python -m http.server 8000 -d public
 - 类型：卡刷包 / 线刷包
 - 链接：部分卡刷包（ColorOS16 等）下载时需带 `userid: oplus-ota|` 请求头，
   网页端如遇 403 请使用工具（ROOT 工具 / OTA 查询工具）内下载
+
+## 数据维护规则（重要）
+
+- **以后所有数据添加/修改一律直接改网站仓库的数据库**：
+  `database/OPLUS全部版本信息_CN_标准格式.json`（这是网站的唯一数据源，每天 06:00 由 GitHub Actions 自动更新维护）
+- **禁止使用本地 `F:\真我\bin\固件链接整合\00_汇总` 下的数据库**——本地库不会自动更新，改它不会同步到网站。
+- 改完数据库后必须重新生成网站分片数据：`python tools/build_site_data.py`
+- 再提交推送 GitHub（main），并部署 Cloudflare Pages（`wrangler pages deploy public --project-name oplus-rom-site --branch main`），
+  同时把数据库上传到 KV（namespace `8f8892fd9545436c9c7b04f965c91db3`，key `xsroot_db_v1`）供 /api/db 与 ROOT 工具使用。
+- 只存**原始链接**（如 `component-ota-cn.allawntech.com/downloadCheck?...`）；带签名的 gauss 链接有时效，网站通过 `/api/c16-redirect` 在获取时实时重定向签名。
