@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>OPLUS ROM 查询 · OPPO / 一加 / 真我 国行固件版本库</title>
-  <meta name="description" content="OPPO、一加、真我国行 ROM 卡刷/线刷版本链接查询，数据库每天自动更新。">
+  <meta name="description" content="OPPO、一加、真我国行 ROM 卡刷/线刷版本链接查询（登录后按型号+版本获取链接）。">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,19 +13,19 @@
       <h1>OPLUS ROM 查询</h1>
       <p class="sub">OPPO · 一加 · 真我 国行固件版本库（卡刷 / 线刷），数据每天自动更新</p>
       <p class="meta" id="updatedAt">数据加载中…</p>
+      <div style="margin-top:10px">
+        <button class="btn" id="loginToggle">登 录</button>
+        <span class="meta" id="loginState" style="margin-left:10px"></span>
+      </div>
     </div>
   </header>
 
   <main class="wrap">
-    <!-- 第一步：品牌 -->
     <section id="stepBrand" class="step">
       <h2><span class="num">1</span>选择品牌</h2>
-      <div id="brandList" class="brand-list">
-        <div class="loading">加载中…</div>
-      </div>
+      <div id="brandList" class="brand-list"><div class="loading">加载中…</div></div>
     </section>
 
-    <!-- 第二步：机型 -->
     <section id="stepModel" class="step hidden">
       <h2><span class="num">2</span>选择机型</h2>
       <p class="crumb" id="crumbModel"></p>
@@ -35,35 +35,50 @@
       <div id="modelResults" class="model-results"></div>
     </section>
 
-    <!-- 第三步：包类型 -->
     <section id="stepType" class="step hidden">
       <h2><span class="num">3</span>选择包类型</h2>
       <p class="crumb" id="crumbType"></p>
       <div id="typeList" class="type-list"></div>
     </section>
 
-    <!-- 第四步：版本 -->
     <section id="stepVersion" class="step hidden">
       <h2><span class="num">4</span>选择版本</h2>
       <p class="crumb" id="crumbVersion"></p>
       <select id="versionSelect" class="big-select">
         <option value="">请选择版本…</option>
       </select>
+      <div style="margin-top:14px">
+        <button class="btn primary" id="getLinkBtn">获取下载链接</button>
+      </div>
     </section>
 
-    <!-- 详情 -->
     <section id="detail" class="step hidden">
       <h2><span class="num">5</span>下载链接</h2>
       <div id="detailList"></div>
     </section>
 
     <footer class="foot">
-      <p>数据来源：官方 OTA 接口每日自动更新 · 链接有时效，失效请以工具内重新查询为准</p>
+      <p>链接需登录后按「型号 + 版本」通过接口获取 · 接口限速：每账号每分钟 30 次 · C16 链接需滑动验证后签名</p>
       <p id="footBrands"></p>
     </footer>
   </main>
 
+  <!-- 登录弹窗 -->
+  <div id="loginModal" class="hidden" style="position:fixed;inset:0;background:rgba(10,14,24,.55);z-index:99;display:flex;align-items:center;justify-content:center">
+    <div class="card" style="width:340px;padding:22px">
+      <h2 style="font-size:16px;margin-bottom:14px">登录后获取下载链接</h2>
+      <input id="loginUser" class="big-input" placeholder="账号" autocomplete="username" style="margin-bottom:10px">
+      <input id="loginPass" type="password" class="big-input" placeholder="密码" autocomplete="current-password" style="margin-bottom:10px">
+      <div style="color:var(--muted);font-size:12px;margin-bottom:12px">提示：同一账号同时只能一台设备在线，登录网页会把 ROOT 工具踢下线。</div>
+      <div style="display:flex;gap:10px">
+        <button class="btn primary" id="loginOk" style="flex:1">登 录</button>
+        <button class="btn" id="loginCancel">取 消</button>
+      </div>
+      <div id="loginMsg" style="color:#e5484d;font-size:12px;margin-top:10px"></div>
+    </div>
+  </div>
+
   <div id="toast" class="toast hidden"></div>
-  <script src="app.obf2.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
