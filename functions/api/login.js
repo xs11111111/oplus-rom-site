@@ -64,14 +64,14 @@ export async function onRequestPost({ request, env }) {
   u.last_machine = machine;
   u.last_region = await ipRegion(ip, request);
   await putUser(env, name, u);
-  // Durable Object 强一致会话：新设备登录立即踢掉旧设备
+  // Durable Object 会话：普通账号新设备登录踢旧设备；测试账号（is_test）多设备可同时在线
   let kickedOld = false;
   try {
     const id = env.SESSION.idFromName('global');
     const stub = env.SESSION.get(id);
     const resp = await stub.fetch('https://session/do?action=login', {
       method: 'POST',
-      body: JSON.stringify({ username: name, token, device: machine }),
+      body: JSON.stringify({ username: name, token, device: machine, multiDevice: !!u.is_test }),
     });
     const data = await resp.json();
     kickedOld = data.kickedOld === true;
