@@ -65,48 +65,7 @@
   </div>
 
   <!-- 管理面板 -->
-  <div id="panel" class="hidden">
-    <div class="stats" style="margin-bottom:16px">
-      <div class="stat"><b id="statTotal">0</b><span>账户总数</span></div>
-      <div class="stat"><b id="statBan">0</b><span>已封禁</span></div>
-      <div class="stat"><b id="statAdmin">0</b><span>管理员</span></div>
-    </div>
-
-    <div class="card">
-      <h2>创建账户</h2>
-      <div class="row">
-        <div><label>用户名</label><input id="newUser"></div>
-        <div><label>密码</label><input id="newPass" type="password"></div>
-
-      </div>
-      <div style="margin-top:14px">
-        <button id="createBtn" class="btn-primary">创建账户</button>
-        <div id="createMsg" class="msg"></div>
-      </div>
-    </div>
-
-    <h2>账户列表</h2>
-      <table>
-        <thead>
-          <tr><th>账户</th><th>类型</th><th>状态</th><th>创建时间</th><th>最后登录</th><th>封禁原因</th><th>操作</th></tr>
-        </thead>
-        <tbody id="userRows"></tbody>
-      </table>
-      <div id="listMsg" class="msg"></div>
-    </div>
-
-    <div class="card">
-      <h2>防火墙 / 封禁名单（IP 与机器码，错误登录超 5 次自动封禁 7 天）</h2>
-      <table>
-        <thead>
-          <tr><th>类型</th><th>IP / 机器码</th><th>原因</th><th>操作</th></tr>
-        </thead>
-        <tbody id="banRows"></tbody>
-      </table>
-      <div id="banMsg" class="msg"></div>
-    </div>
-  </div>
-</div>
+  <div id="panel" class="hidden"></div>
 
 <script>
   // 安全保护：未登录时强制隐藏管理面板（防旧缓存/脚本异常导致面板泄露）
