@@ -107,6 +107,21 @@
   </div>
 </div>
 
+<script>
+  // 安全保护：未登录时强制隐藏管理面板（防旧缓存/脚本异常导致面板泄露）
+  (function () {
+    function hidePanel() {
+      var p = document.getElementById('panel');
+      if (p) p.classList.add('hidden');
+    }
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', hidePanel);
+    } else {
+      hidePanel();
+    }
+    window.addEventListener('pageshow', hidePanel);
+  })();
+</script>
 <script src="admin-app.obf2.js"></script>
 </body>
 </html>
