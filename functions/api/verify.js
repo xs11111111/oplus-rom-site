@@ -1,4 +1,4 @@
-import { json, getUser, migrateLegacy, clientIp, getBan } from './_lib.js';
+import { json, getUser, putUser, migrateLegacy, clientIp, getBan } from './_lib.js';
 
 export async function onRequestGet({ request, env }) {
   const url = new URL(request.url);
@@ -28,5 +28,12 @@ export async function onRequestGet({ request, env }) {
   if (!valid) return json(401, { ok: false, error: '令牌无效或已过期' });
   const u = await getUser(env, name);
   if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+  // 续期：工具运行中持续验证 → 令牌一直有效；停止使用/退出后最多残留 24 小时
+  if (u && u.token === token) {
+    try {
+      u.token_expires = Date.now() + (24 * 3600 * 1000);
+      await putUser(env, name, u);
+    } catch (e) { /* 续期失败不影响校验 */ }
+  }
   return json(200, { ok: true, username: name });
 }
