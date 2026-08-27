@@ -159,7 +159,21 @@
   };
   $("adminPass").addEventListener("keydown", function (e) { if (e.key === "Enter") $("loginBtn").click(); });
 
-  $("logoutBtn").onclick = function () { sessionStorage.clear(); location.reload(); };
+  $("logoutBtn").onclick = function () {
+    // 通知服务器作废令牌（程序/页面退出后旧令牌立即失效）
+    var t = sessionStorage.getItem("xs_admin_token") || "";
+    var u = sessionStorage.getItem("xs_admin_user") || "";
+    if (t) {
+      try {
+        fetch(API + "/api/logout", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ token: t, username: u, machine: "web-admin-" + u }),
+        });
+      } catch (e) { /* 忽略网络错误，本地照常清理 */ }
+    }
+    sessionStorage.clear();
+    location.reload();
+  };
 
   $("createBtn").onclick = async function () {
     var u = $("newUser").value.trim(), p = $("newPass").value;
