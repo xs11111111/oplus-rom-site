@@ -233,7 +233,6 @@ function renderDetail(rows) {
     const item = document.createElement("div");
     item.className = "detail-item";
     const isC16 = /component-ota-cn\.allawntech\.com|gauss-compota/i.test(r.链接 || "");
-    const isLenovo = /zsk-cdn\.lenovows\.com|^http:/i.test(r.链接 || "") || r.品牌 === "联想";
     item.innerHTML = `
       <div class="d-head">
         ${badge(r.类型)}
@@ -258,17 +257,6 @@ function renderDetail(rows) {
             <button class="btn primary" data-act="copy-final">复制最终链接</button>
             <a class="btn" data-act="open-final" href="#" target="_blank" rel="noopener">打开最终链接</a>
           </div>
-        </div>
-      </div>`
-      : isLenovo ? `
-      <div class="d-link">
-        <button class="btn primary" data-act="lenovo-redirect" data-link="${esc(r.链接)}">重定向获取链接</button>
-      </div>
-      <div class="c16-result hidden" data-lr>
-        <div class="c16-url"></div>
-        <div class="c16-actions">
-          <button class="btn primary" data-act="copy-final">复制最终链接</button>
-          <a class="btn" data-act="open-final" href="#" target="_blank" rel="noopener">打开最终链接</a>
         </div>
       </div>`
       : `
@@ -357,40 +345,6 @@ async function confirmC16(s) {
 }
 
 $("detailList").addEventListener("click", async (e) => {
-  const lr = e.target.closest('[data-act="lenovo-redirect"]');
-  if (lr) {
-    const link = lr.dataset.link || "";
-    if (!link) return;
-    lr.disabled = true;
-    lr.textContent = "重定向获取中...";
-    try {
-      const r = await fetch("/api/lenovo-redirect", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ url: link }),
-      });
-      const data = await r.json().catch(() => ({}));
-      const box = lr.closest(".detail-item");
-      const result = box.querySelector("[data-lr]");
-      const urlEl = result.querySelector(".c16-url");
-      const openA = result.querySelector('[data-act="open-final"]');
-      if (data.ok && data.location) {
-        urlEl.textContent = data.location;
-        openA.href = data.location;
-        result.classList.remove("hidden");
-        lr.textContent = "已获取";
-      } else {
-        lr.textContent = "重定向失败，请重试";
-        toast("联想链接重定向失败");
-      }
-    } catch (err) {
-      lr.textContent = "重定向失败，请检查网络";
-      toast("联想链接重定向失败：" + err.message);
-    } finally {
-      setTimeout(() => { lr.disabled = false; }, 800);
-    }
-    return;
-  }
   const btn = e.target.closest('[data-act="copy"], [data-act="copy-final"]');
   if (!btn) return;
   const link = btn.dataset.link || (btn.closest(".c16-result") || {}).querySelector?.(".c16-url")?.textContent;
