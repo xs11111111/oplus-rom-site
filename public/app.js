@@ -249,7 +249,23 @@
   }
 
   // ---------- 初始化 ----------
-  $("loginToggle").onclick = function () { if (token()) { localStorage.removeItem(TOKEN_KEY); localStorage.removeItem(USER_KEY); updateLoginState(); toast("已退出登录"); } else { openLogin(); } };
+  $("loginToggle").onclick = function () {
+    if (token()) {
+      var t = token(), u = localStorage.getItem(USER_KEY) || "";
+      if (t) {
+        try {
+          fetch(SERVER + "/api/logout", {
+            method: "POST", headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ token: t, username: u, machine: machine() }),
+          });
+        } catch (e) { /* 忽略网络错误 */ }
+      }
+      localStorage.removeItem(TOKEN_KEY);
+      localStorage.removeItem(USER_KEY);
+      updateLoginState();
+      toast("已退出登录");
+    } else { openLogin(); }
+  };
   $("loginOk").onclick = doLogin;
   $("loginCancel").onclick = closeLogin;
   $("loginPass").addEventListener("keydown", function (e) { if (e.key === "Enter") doLogin(); });
