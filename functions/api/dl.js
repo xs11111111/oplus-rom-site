@@ -31,6 +31,8 @@ export async function onRequestPost({ request, env }) {
   try { files = JSON.parse((await env.USERS_KV.get(FILES_KEY)) || '[]'); } catch {}
   const file = files.find((f) => f.id === fileId);
   if (!file) return json(404, { ok: false, error: '文件不存在或未开放下载' });
+  // 管理员专属文件：仅管理员可下载
+  if (file.admin_only && !user.is_admin) return json(403, { ok: false, error: '该文件仅管理员可用' });
 
   // 每用户每日下载次数限额
   const day = new Date().toISOString().slice(0, 10);
