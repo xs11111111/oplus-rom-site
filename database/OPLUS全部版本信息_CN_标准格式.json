@@ -1,5 +1,5 @@
 ﻿{
-  "生成时间": "2026-08-27 18:21:02",
+  "生成时间": "2026-08-27 18:25:47",
   "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
   "结果": [
     {
@@ -97056,11 +97056,11 @@
       "型号": "PJA110",
       "类型": "卡刷包",
       "版本": "PJA110_16.0.5.701(CN01)",
-      "OTA版本": "",
-      "安全补丁": "",
+      "OTA版本": "PJA110_11.H.12_3120_202605140000",
+      "安全补丁": "2026-05-01",
       "地区": "CN",
       "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=227a2c27a5144b7382a48db8560b413f&p=a6c78fdd3750888b3dced5a646ca3563c672f8e14d6054a5d1bc00b99e7b50c0eebf6ad9b1786126bf38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a053fa5007ddc01813dc532&taste=1&supportDLTaste=0&mode=1&tr=manual&s=8d7beaf322a4b78ac02313ae367e96ec",
-      "来源": "全网检索/all_links",
+      "来源": "全网检索/oplusrom+接口链式确认",
       "状态": "ok",
       "错误": ""
     },
