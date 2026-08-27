@@ -8,3 +8,6 @@ _tmp_*/
 database/*备份*.json
 
 .vercel
+
+# 下载分发临时产物
+public/downloads/

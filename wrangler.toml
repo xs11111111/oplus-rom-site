@@ -9,6 +9,10 @@ id = "8f8892fd9545436c9c7b04f965c91db3"
 [vars]
 ADMIN_USER = "admin"
 ADMIN_PASS = "XsRoot#2026#Admin"
+DL_123_BASE = "https://vip.123pan.cn/你的UID"
+DL_123_UID = ""
+DL_123_KEY = ""
+DL_123_TTL = "300"
 
 [durable_objects]
 bindings = [{ name = "SESSION", class_name = "SessionDO", script_name = "xsroot-session" }]
