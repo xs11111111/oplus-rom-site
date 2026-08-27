@@ -54,12 +54,16 @@ export async function onRequestPost({ request, env }) {
   };
   await env.USERS_KV.put(dlKey, JSON.stringify(rec), { expirationTtl: Math.ceil(DL_TTL / 1000) + 60 });
 
+  // 下发解压密码（组件/APK 安装包均为加密 zip；密码凭 token 在此获取）
+  let zipPass = '';
+  try { zipPass = String((await env.USERS_KV.get('zip_pass_v1')) || ''); } catch (e) { /* 忽略 */ }
   return json(200, {
     ok: true,
     url: '/api/dl/' + dlToken,
     file: file.name,
     size: rec.size,
     expires_in: DL_TTL / 1000,
+    pass: zipPass,
   });
 }
 
