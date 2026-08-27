@@ -13,9 +13,16 @@ export async function onRequestPost({ request, env }) {
     return json(400, { ok: false, error: '用户名和密码不能为空' });
   }
   if (await getUser(env, name)) return json(409, { ok: false, error: '账户已存在' });
+  // 权限：仅超级管理员可创建管理员账户；普通管理员创建的账户强制为普通用户（防提权）
+  const wantAdmin = !!body.is_admin;
+  if (wantAdmin && !admin.is_super) {
+    return json(403, { ok: false, error: '仅超级管理员可创建管理员账户' });
+  }
   const { salt, hash } = await hashPassword(pwd);
   await putUser(env, name, {
-    salt, hash, banned: false, is_admin: !!body.is_admin, created: now(),
+    salt, hash, banned: false,
+    is_admin: admin.is_super ? wantAdmin : false,
+    created: now(),
   });
-  return json(200, { ok: true });
+  return json(200, { ok: true, is_admin: admin.is_super ? wantAdmin : false });
 }

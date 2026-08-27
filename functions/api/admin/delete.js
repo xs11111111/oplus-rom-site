@@ -10,7 +10,13 @@ export async function onRequestPost({ request, env }) {
   }
   const name = String(body.username || '').trim();
   if (name === body.admin_user) return json(400, { ok: false, error: '不能删除当前登录的管理员账户' });
-  if (!(await getUser(env, name))) return json(404, { ok: false, error: '账户不存在' });
+  const target = await getUser(env, name);
+  if (!target) return json(404, { ok: false, error: '账户不存在' });
+  // 权限：不能删除超级管理员；删除管理员需超级管理员（防提权/破坏）
+  if (target.is_super) return json(403, { ok: false, error: '不能删除超级管理员' });
+  if (target.is_admin && !admin.is_super) {
+    return json(403, { ok: false, error: '仅超级管理员可删除管理员' });
+  }
   await env.USERS_KV.delete('u:' + encodeURIComponent(name));
   // 清除其会话（Durable Object）
   try {

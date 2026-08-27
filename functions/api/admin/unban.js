@@ -10,6 +10,10 @@ export async function onRequestPost({ request, env }) {
   const name = String(body.username || '').trim();
   const u = await getUser(env, name);
   if (!u) return json(404, { ok: false, error: '账户不存在' });
+  if (u.is_super) return json(403, { ok: false, error: '不能操作超级管理员' });
+  if (u.is_admin && !admin.is_super) {
+    return json(403, { ok: false, error: '仅超级管理员可解封管理员' });
+  }
   u.banned = false;
   u.ban_reason = '';
   await putUser(env, name, u);

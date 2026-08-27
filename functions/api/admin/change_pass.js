@@ -14,6 +14,12 @@ export async function onRequestPost({ request, env }) {
   const u = await getUser(env, name);
   if (!u) return json(404, { ok: false, error: '账户不存在' });
   if (!pwd) return json(400, { ok: false, error: '新密码不能为空' });
+  // 权限：改自己密码允许；改其他管理员/超管密码需超级管理员（防提权）
+  const isSelf = name === body.admin_user;
+  if (u.is_super && !isSelf) return json(403, { ok: false, error: '不能修改超级管理员的密码' });
+  if (u.is_admin && !admin.is_super && !isSelf) {
+    return json(403, { ok: false, error: '仅超级管理员可修改其他管理员密码' });
+  }
 
   const { salt, hash } = await hashPassword(pwd);
   u.salt = salt;
