@@ -1,6 +1,6 @@
 import { json, readBody, getUser, putUser, hashPassword, verifyPassword, makeToken, now, migrateLegacy, clientIp, getBan, registerFail, clearFails } from './_lib.js';
 
-const TTL = 7 * 24 * 3600 * 1000;
+const TTL = 24 * 3600 * 1000;  // 登录令牌 24 小时；工具运行中每 20 秒 verify 自动续期，退出/关闭后即失效
 
 /// 通过 IP 查询地区：优先 Cloudflare 国家码，再尝试 ip-api.com 详细省市（3 秒超时兜底）
 async function ipRegion(ip, request) {
