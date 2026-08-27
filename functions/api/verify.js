@@ -28,8 +28,9 @@ export async function onRequestGet({ request, env }) {
   if (!valid) return json(401, { ok: false, error: '令牌无效或已过期' });
   const u = await getUser(env, name);
   if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
-  // 续期：工具运行中持续验证 → 令牌一直有效；停止使用/退出后最多残留 24 小时
-  if (u && u.token === token) {
+  // 续期：普通账号工具运行中持续验证 → 令牌一直有效；退出后最多残留 24 小时
+  // 测试账号不续期：token 固定 24 小时过期（多设备各自独立）
+  if (u && !u.is_test && u.token === token) {
     try {
       u.token_expires = Date.now() + (24 * 3600 * 1000);
       await putUser(env, name, u);
