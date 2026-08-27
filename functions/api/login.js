@@ -20,18 +20,8 @@ export async function onRequestPost({ request, env }) {
   // 首次启动：创建管理员（读取环境变量 ADMIN_USER / ADMIN_PASS）
   const admin = await getUser(env, env.ADMIN_USER || 'admin');
   if (!admin) {
-    const adminUser = env.ADMIN_USER || 'admin';
-    const adminPass = env.ADMIN_PASS || 'admin123';
-    if (name === adminUser && pwd === adminPass) {
-      const { salt, hash } = await hashPassword(pwd);
-      const token = makeToken();
-      await putUser(env, adminUser, {
-        salt, hash, banned: false, is_admin: true,
-        token, token_expires: now() + TTL, created: now(), last_login: now(),
-      });
-      return json(200, { ok: true, token, username: adminUser, is_admin: true, expires: now() + TTL });
-    }
-    return json(401, { ok: false, error: '用户库为空，请使用管理员初始账户登录' });
+    // 安全：禁止通过默认口令自动创建初始管理员（防用户库被清空后接管）
+    return json(403, { ok: false, error: '系统未初始化，请联系管理员' });
   }
 
   const u = await getUser(env, name);
@@ -63,7 +53,7 @@ export async function onRequestPost({ request, env }) {
     const data = await resp.json();
     kickedOld = data.kickedOld === true;
   } catch (e) { /* DO 不可用时退化为不踢（登录仍成功） */ }
-  return json(200, { ok: true, token, username: name, is_admin: !!u.is_admin, expires: u.token_expires, kicked_old: kickedOld });
+  return json(200, { ok: true, token, username: name, is_admin: !!u.is_admin, is_super: !!u.is_super, expires: u.token_expires, kicked_old: kickedOld });
 }
 
 export async function onRequestOptions() {
