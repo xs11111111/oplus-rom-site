@@ -6,7 +6,7 @@ import { json, readBody, clientIp, now, getUser, findUserByToken } from './_lib.
 const DL_TTL = 5 * 60 * 1000;      // 下载令牌有效期 5 分钟
 const FILES_KEY = 'dl_files_v1';   // 可下载文件清单 KV 键
 const DL_PREFIX = 'dl:';
-const DAILY_LIMIT = 20;            // 每用户每日下载次数上限（防刷）
+const DAILY_LIMIT = 200;           // 每用户每日下载次数上限（每次启动配置环境需 4 次令牌）
 
 function randomToken() {
   const b = new Uint8Array(32);
