@@ -18,12 +18,6 @@ export async function onRequestPost({ request, env }) {
   await migrateLegacy(env);
 
   // 首次启动：创建管理员（读取环境变量 ADMIN_USER / ADMIN_PASS）
-  const admin = await getUser(env, env.ADMIN_USER || 'admin');
-  if (!admin) {
-    // 安全：禁止通过默认口令自动创建初始管理员（防用户库被清空后接管）
-    return json(403, { ok: false, error: '系统未初始化，请联系管理员' });
-  }
-
   const u = await getUser(env, name);
   if (!u || !(await verifyPassword(pwd, u.salt, u.hash))) {
     // 失败计数：超过 5 次封禁 IP + 机器码
