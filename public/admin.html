@@ -7,7 +7,7 @@
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
   body { font-family: "Microsoft YaHei UI", "PingFang SC", sans-serif; background: #F4F6FB; color: #1F2430; }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 28px 20px 60px; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 28px 20px 60px; }
   header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; }
   header h1 { font-size: 22px; }
   header .sub { color: #8A93A6; font-size: 13px; margin-top: 4px; }
@@ -24,9 +24,10 @@
   .row { display: flex; gap: 12px; }
   .row > div { flex: 1; }
   table { width: 100%; border-collapse: collapse; font-size: 13px; }
-  th, td { text-align: left; padding: 10px 8px; border-bottom: 1px solid #EFF1F6; }
-  th { color: #8A93A6; font-weight: 500; font-size: 12px; }
-  .badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 12px; }
+  th, td { text-align: left; padding: 9px 8px; border-bottom: 1px solid #EFF1F6; vertical-align: top; }
+  th { color: #8A93A6; font-weight: 500; font-size: 12px; white-space: nowrap; }
+  td { word-break: break-all; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 20px; font-size: 12px; white-space: nowrap; }
   .badge.ok { background: #E6F7F1; color: #21A67A; }
   .badge.ban { background: #FDEBEC; color: #E5484D; }
   .badge.admin { background: #EDF2FF; color: #2F6BFF; }
@@ -35,10 +36,13 @@
   .msg.err { color: #E5484D; }
   .msg.ok { color: #21A67A; }
   .hidden { display: none; }
-  .stats { display: flex; gap: 14px; }
+  .stats { display: flex; gap: 14px; margin-bottom: 16px; }
   .stat { flex: 1; background: #F8FAFF; border: 1px solid #E8EBF2; border-radius: 10px; padding: 12px; text-align: center; }
   .stat b { display: block; font-size: 22px; }
   .stat span { font-size: 12px; color: #8A93A6; }
+  .ops button { margin: 2px 3px 2px 0; height: 28px; padding: 0 10px; font-size: 12px; }
+  .ops .btn-success, .ops .btn-danger { background: transparent; border: 1px solid currentColor; }
+  .scroll { overflow-x: auto; }
 </style>
 </head>
 <body>
@@ -46,7 +50,7 @@
   <header>
     <div>
       <h1>XS ROOT 授权后台</h1>
-      <div class="sub">账户管理 · 创建 / 封禁 / 解封 · 数据存于 Cloudflare KV</div>
+      <div class="sub">账户管理 · 登录来源（IP / 机器码 / 地区）· 防火墙 · 数据存于 Cloudflare KV</div>
     </div>
     <button id="logoutBtn" class="btn-ghost hidden">退出登录</button>
   </header>
@@ -65,23 +69,69 @@
   </div>
 
   <!-- 管理面板 -->
-  <div id="panel" class="hidden"></div>
+  <div id="panel" class="hidden">
+    <div class="stats">
+      <div class="stat"><b id="statTotal">0</b><span>账户总数</span></div>
+      <div class="stat"><b id="statBan">0</b><span>已封禁</span></div>
+      <div class="stat"><b id="statAdmin">0</b><span>管理员</span></div>
+    </div>
 
-<script>
-  // 安全保护：未登录时强制隐藏管理面板（防旧缓存/脚本异常导致面板泄露）
-  (function () {
-    function hidePanel() {
-      var p = document.getElementById('panel');
-      if (p) p.classList.add('hidden');
-    }
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', hidePanel);
-    } else {
-      hidePanel();
-    }
-    window.addEventListener('pageshow', hidePanel);
-  })();
-</script>
-<script src="admin-app.obf2.js"></script>
+    <div class="card">
+      <h2>创建账户</h2>
+      <div class="row">
+        <div><label>用户名</label><input id="newUser"></div>
+        <div><label>密码</label><input id="newPass" type="password"></div>
+        <div id="typeWrap" class="hidden"><label>类型</label>
+          <select id="newType">
+            <option value="user">普通用户</option>
+            <option value="admin">管理员</option>
+          </select>
+        </div>
+      </div>
+      <div style="margin-top:14px">
+        <button id="createBtn" class="btn-primary">创建账户</button>
+        <div id="createMsg" class="msg"></div>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>账户列表</h2>
+      <div class="scroll">
+      <table>
+        <thead>
+          <tr>
+            <th>账户</th><th>类型</th><th>状态</th><th>登录 IP</th><th>机器码</th>
+            <th>地区</th><th>创建时间</th><th>最后登录</th><th>封禁原因</th><th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="userRows"></tbody>
+      </table>
+      </div>
+      <div id="listMsg" class="msg"></div>
+    </div>
+
+    <div class="card">
+      <h2>防火墙 / 封禁名单（IP 与机器码，错误登录超 5 次自动封禁 7 天）</h2>
+      <div class="row">
+        <div>
+          <h2 style="font-size:13px;margin-bottom:8px">被封禁 IP</h2>
+          <table>
+            <thead><tr><th>IP</th><th>原因</th><th>操作</th></tr></thead>
+            <tbody id="banIpRows"></tbody>
+          </table>
+        </div>
+        <div>
+          <h2 style="font-size:13px;margin-bottom:8px">被封禁机器码</h2>
+          <table>
+            <thead><tr><th>机器码</th><th>原因</th><th>操作</th></tr></thead>
+            <tbody id="banMacRows"></tbody>
+          </table>
+        </div>
+      </div>
+      <div id="banMsg" class="msg"></div>
+    </div>
+  </div>
+</div>
+<script src="admin.js"></script>
 </body>
 </html>

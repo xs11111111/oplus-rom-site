@@ -2,6 +2,31 @@ import { json, readBody, getUser, putUser, hashPassword, verifyPassword, makeTok
 
 const TTL = 7 * 24 * 3600 * 1000;
 
+/// 通过 IP 查询地区：优先 Cloudflare 国家码，再尝试 ip-api.com 详细省市（3 秒超时兜底）
+async function ipRegion(ip, request) {
+  if (!ip) return '';
+  let region = '';
+  try { region = String(request.headers.get('CF-IPCountry') || '').toUpperCase(); } catch (e) { /* 忽略 */ }
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 3000);
+    const r = await fetch(
+      'http://ip-api.com/json/' + encodeURIComponent(ip) + '?lang=zh-CN&fields=status,country,regionName,city',
+      { signal: controller.signal, headers: { 'User-Agent': 'xsroot-site' } }
+    );
+    clearTimeout(timer);
+    if (r.ok) {
+      const j = await r.json();
+      if (j && j.status === 'success') {
+        const parts = [j.country, j.regionName, j.city].filter(Boolean);
+        if (parts.length) region = parts.join(' ');
+      }
+    }
+  } catch (e) { /* 第三方失败时保留国家码 */ }
+  return region || '';
+}
+
+
 export async function onRequestPost({ request, env }) {
   const body = await readBody(request);
   const name = String(body.username || '').trim();
@@ -34,6 +59,10 @@ export async function onRequestPost({ request, env }) {
   u.token = token;
   u.token_expires = now() + TTL;
   u.last_login = now();
+  // 记录登录来源：IP / 机器码 / 地区（地区通过 IP 反查）
+  u.last_ip = ip;
+  u.last_machine = machine;
+  u.last_region = await ipRegion(ip, request);
   await putUser(env, name, u);
   // Durable Object 强一致会话：新设备登录立即踢掉旧设备
   let kickedOld = false;
