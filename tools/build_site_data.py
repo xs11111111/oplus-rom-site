@@ -30,7 +30,7 @@ BRAND_KEY = {
 
 _KEEP = (
     "机型", "型号", "版本", "类型", "OTA版本", "安全补丁",
-    "地区", "链接",
+    "地区",
 )
 
 
@@ -52,7 +52,7 @@ def main():
     now = time.strftime("%Y-%m-%d %H:%M:%S")
     meta = {
         "生成时间": now,
-        "说明": "OPLUS(OPPO/一加/真我) 国行 ROM 版本链接库，每天由 OTA 查询自动更新",
+        "说明": "OPLUS(OPPO/一加/真我) 国行 ROM 版本目录（下载链接需登录后按型号+版本通过接口查询）",
         "品牌": {},
         "统计": {"总版本数": len(rows)},
     }
@@ -78,13 +78,10 @@ def main():
                 key=lambda kv: (-kv[1], kv[0][0], kv[0][1]),
             )
         ]
-        # 版本明细（精简字段，链接排前方便前端）
+        # 版本明细（精简字段，不含链接；链接只能通过 /api/link 查询）
         versions = []
         for r in brand_rows:
             v = {k: r.get(k, "") for k in _KEEP}
-            v["链接"] = str(v.get("链接") or "").strip()
-            if not v["链接"]:
-                continue
             versions.append(v)
         versions.sort(
             key=lambda x: (str(x.get("机型")), str(x.get("型号")), str(x.get("版本")))
@@ -112,7 +109,7 @@ def main():
         json.dump(meta, f, ensure_ascii=False, indent=2)
     print("meta.json 已生成")
     total = sum(v for k, v in meta["统计"].items() if k != "总版本数")
-    print(f"完成：{total} 条链接（源库 {len(rows)} 条）")
+    print(f"完成：{total} 条版本目录（源库 {len(rows)} 条，链接需登录后通过接口查询）")
 
 
 if __name__ == "__main__":
