@@ -5,6 +5,18 @@
 //         未上传时回退 GitHub 仓库中的数据库文件。
 import { json, getUser, migrateLegacy, clientIp, getBan } from './_lib.js';
 
+// 限流：每用户每分钟 15 次，每 IP 每分钟 30 次（防匹配链接接口被滥用）
+const RATE_USER_LIMIT = 15;
+const RATE_IP_LIMIT = 30;
+async function checkRate(env, key, limit) {
+  const minute = Math.floor(Date.now() / 60000);
+  const k = 'rl:db:' + key + ':' + minute;
+  const cur = parseInt((await env.USERS_KV.get(k)) || '0', 10);
+  if (cur >= limit) return false;
+  await env.USERS_KV.put(k, String(cur + 1), { expirationTtl: 90 });
+  return true;
+}
+
 const KV_DB_ENC = 'xsroot_db_v1_enc';
 const KV_DB_KEY = 'xsroot_db_v1';
 const DB_NAME = 'OPLUS全部版本信息_CN_标准格式.json';
@@ -76,6 +88,14 @@ export async function onRequestGet({ request, env }) {
   if (!valid) return json(401, { ok: false, error: '登录已失效，请重新登录' });
   const u = await getUser(env, name);
   if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+
+  // 限流：匹配链接接口（数据库读取）防滥用
+  if (name && !(await checkRate(env, 'u:' + name, RATE_USER_LIMIT))) {
+    return json(429, { ok: false, error: '请求过于频繁，请稍后再试' });
+  }
+  if (ip && !(await checkRate(env, 'ip:' + ip, RATE_IP_LIMIT))) {
+    return json(429, { ok: false, error: '请求过于频繁，请稍后再试' });
+  }
 
   // 优先读取加密数据库（AES-GCM），防 KV 泄露
   try {
