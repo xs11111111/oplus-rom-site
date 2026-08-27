@@ -1,0 +1,19 @@
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: no-referrer
+
+/admin.html
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/admin-app.obf2.js
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/app.obf2.js
+  Cache-Control: no-store, no-cache, must-revalidate
+
+/index.html
+  Cache-Control: no-cache
+
+/api/*
+  Cache-Control: no-store
