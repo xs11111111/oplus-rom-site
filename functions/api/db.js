@@ -5,6 +5,7 @@
 //         未上传时回退 GitHub 仓库中的数据库文件。
 import { json, getUser, migrateLegacy, clientIp, getBan } from './_lib.js';
 
+const KV_DB_ENC = 'xsroot_db_v1_enc';
 const KV_DB_KEY = 'xsroot_db_v1';
 const DB_NAME = 'OPLUS全部版本信息_CN_标准格式.json';
 
@@ -17,6 +18,30 @@ function respond(raw) {
       'Cache-Control': 'no-store',
     },
   });
+}
+
+function hexToBytes(hex) {
+  const out = new Uint8Array(hex.length / 2);
+  for (let i = 0; i < out.length; i++) out[i] = parseInt(hex.substr(i * 2, 2), 16);
+  return out;
+}
+
+/// AES-256-GCM 解密（与每日工作流加密格式一致：base64(nonce12 + ciphertext+tag16)）
+async function decryptDb(raw, keyHex) {
+  if (!keyHex || keyHex.length !== 64) return null;
+  try {
+    const bin = Uint8Array.from(atob(raw), (c) => c.charCodeAt(0));
+    if (bin.length < 12 + 16) return null;
+    const nonce = bin.slice(0, 12);
+    const ct = bin.slice(12);
+    const key = await crypto.subtle.importKey(
+      'raw', hexToBytes(keyHex), { name: 'AES-GCM' }, false, ['decrypt']);
+    const plain = await crypto.subtle.decrypt(
+      { name: 'AES-GCM', iv: nonce, tagLength: 128 }, key, ct);
+    return new TextDecoder().decode(plain);
+  } catch (e) {
+    return null;
+  }
 }
 
 export async function onRequestGet({ request, env }) {
@@ -52,6 +77,15 @@ export async function onRequestGet({ request, env }) {
   const u = await getUser(env, name);
   if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
 
+  // 优先读取加密数据库（AES-GCM），防 KV 泄露
+  try {
+    const enc = await env.USERS_KV.get(KV_DB_ENC);
+    if (enc) {
+      const plain = await decryptDb(enc, String(env.DB_ENC_KEY || ''));
+      if (plain) return respond(plain);
+    }
+  } catch (e) { /* 解密失败走回退 */ }
+  // 兼容旧明文键
   try {
     const raw = await env.USERS_KV.get(KV_DB_KEY);
     if (raw) return respond(raw);
