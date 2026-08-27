@@ -9,11 +9,19 @@ ACCOUNT = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "")
 NS = "8f8892fd9545436c9c7b04f965c91db3"
 
 def cf(method, path):
+    import time
     url = f"https://api.cloudflare.com/client/v4/accounts/{ACCOUNT}/storage/kv/namespaces/{NS}/{path}"
-    r = urllib.request.Request(url, method=method)
-    r.add_header("Authorization", "Bearer " + CF_TOKEN)
-    with urllib.request.urlopen(r, timeout=30) as resp:
-        return json.loads(resp.read().decode())
+    last = None
+    for a in range(6):
+        try:
+            r = urllib.request.Request(url, method=method)
+            r.add_header("Authorization", "Bearer " + CF_TOKEN)
+            with urllib.request.urlopen(r, timeout=40) as resp:
+                return json.loads(resp.read().decode())
+        except Exception as e:
+            last = e
+            time.sleep(4)
+    raise last
 
 keys = cf("GET", "keys?prefix=u:&limit=1000").get("result", [])
 users = {}
