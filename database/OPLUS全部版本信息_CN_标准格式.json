@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-08-28 05:59:34",
+ "生成时间": "2026-08-29 03:32:47",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -101862,6 +101862,34 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=690744ff4cc9f643f5a27db560dc0db6&p=a6c78fdd375d888b39ced9ab17cb30629f26fdb4423054f1d0be00ed9e2c5097e8bf618ee32b322fbd6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a90edfb92ce7c01836a4b7c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7476963d000256e61e13947b60616a62",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 _ OPPO A3i Plus",
+   "型号": "PKA110",
+   "类型": "卡刷包",
+   "版本": "PKA11023091_15.0.0.1900(CN01)",
+   "OTA版本": "PKA11023091_11.C.55_1550_202606151739",
+   "安全补丁": "2026-06-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-05e9847e979f0968b397ec5598c0659e/component-ota/26/06/17/502cc67ccdd542698c42f3d33d9a6b53.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 _ OPPO A3i Plus",
+   "型号": "PKA110",
+   "类型": "卡刷包",
+   "版本": "PKA110_15.0.0.1900(CN01)",
+   "OTA版本": "PKA110_11.C.55_1550_202606121752",
+   "安全补丁": "2026-06-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-a851bda59fc5769710f9ee293d9ca3bb/component-ota/26/06/15/cafa317639c24011b3649564e82e75cb.zip",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
