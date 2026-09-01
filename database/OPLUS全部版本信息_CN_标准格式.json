@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-08-29 03:32:47",
+ "生成时间": "2026-09-01 00:59:59",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -101890,6 +101890,76 @@
    "安全补丁": "2026-06-01",
    "地区": "CN",
    "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-a851bda59fc5769710f9ee293d9ca3bb/component-ota/26/06/15/cafa317639c24011b3649564e82e75cb.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X7 Ultra 卫星通信版",
+   "型号": "PHY120",
+   "类型": "卡刷包",
+   "版本": "PHY120_16.0.10.500(CN01)",
+   "OTA版本": "PHY120_11.F.28_2280_202608111930",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=82f0c38453f9445831a4eb2aec66d8f4&p=a6c78fdd375d888b3ace89ab16c937619525f8b31f6554f3d6b603edc27e5390ece930ddb5296572b93bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a953e0476d168017ee7d6df&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8333813cd0f6fe6cfc2aebb61cdd1b60",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K11",
+   "型号": "PJC110",
+   "类型": "卡刷包",
+   "版本": "PJC110_15.0.0.1901(CN01)",
+   "OTA版本": "PJC110_11.F.47_2470_202607031350",
+   "安全补丁": "2026-07-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-f49ce9e18a0153b3771c5b955fedbc63/component-ota/26/07/08/43c052aab69243e09a8237f8ef8ddaae.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 5",
+   "型号": "OPD2506",
+   "类型": "卡刷包",
+   "版本": "OPD2506_16.0.10.500(CN01)",
+   "OTA版本": "OPD2506_11.A.35_0350_202608131536",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=e379887a8d34acc83fe192fbea3f9340&p=a6c78fdd375d888b3dced9aa439b64649675a9b51c6254f084b900e9c57e5090e3e967dce57d3721e83ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a955f6e76d168017ee7d79b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e68b81c761d4aa0b93179361dbb8c17d",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 3 一加 Ace 3 原神刻晴定制机",
+   "型号": "PJE110",
+   "类型": "卡刷包",
+   "版本": "PJE110_16.0.5.1002(CN01)",
+   "OTA版本": "PJE110_11.F.31_2310_202607172126",
+   "安全补丁": "2026-07-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=3bd79ff3edc87cd02d09af8cbaab5269&p=a6c78fdd3752888939ced5ad43cd63619176fce61c3354fe80bf00bec27902c6efb737dee07f3671e832d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a954e7f76d168017ee7d76a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f8b5383d8818619764dd1e6217b159f3",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT5 Pro",
+   "型号": "RMX3888",
+   "类型": "卡刷包",
+   "版本": "RMX3888_16.0.10.500(CN01)",
+   "OTA版本": "RMX3888_11.F.35_2350_202608121732",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=7a8b8a6658048cf3fb3cef4c0634cf49&p=a6c78fdd375d888b3aceddfc4bca60309f22f5e4433354a5d3bc5bea94285094b9eb338eb47b6271b83dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a95360676d168017ee7d6c9&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c7dbd9e0b1ebdfc577c03fc454692292",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
