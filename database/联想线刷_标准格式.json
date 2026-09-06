@@ -1,5 +1,5 @@
 ﻿{
-  "生成时间": "2026-09-01 23:47:09",
+  "生成时间": "2026-09-06 02:18:35",
   "说明": "联想平板线刷 ROM（官方接口每日更新，无 OTA版本/安全补丁，链接为 http 需重定向）",
   "结果": [
     {
@@ -413,11 +413,11 @@
       "机型": "小新平板 Pro 13",
       "型号": "TB376FC",
       "类型": "线刷包",
-      "版本": "TB376_ZUXOS_2.0.10.379",
+      "版本": "TB376_ZUXOS_2.0.10.402",
       "OTA版本": "",
       "安全补丁": "",
       "地区": "CN",
-      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB376_ZUXOS_2.0.10.379_Tool.7z",
+      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB376_ZUXOS_2.0.10.402_Tool.7z",
       "来源": "联想官方接口(getPadFlashingMachine)",
       "状态": "ok",
       "错误": ""
@@ -483,11 +483,11 @@
       "机型": "小新平板Pro GT 13",
       "型号": "TB378FC",
       "类型": "线刷包",
-      "版本": "TB378_ZUXOS_2.0.10.217",
+      "版本": "TB378_ZUXOS_2.0.10.278",
       "OTA版本": "",
       "安全补丁": "",
       "地区": "CN",
-      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB378_ZUXOS_2.0.10.217_Tool.7z",
+      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB378_ZUXOS_2.0.10.278_Tool.7z",
       "来源": "联想官方接口(getPadFlashingMachine)",
       "状态": "ok",
       "错误": ""
@@ -553,11 +553,11 @@
       "机型": "拯救者Y900 11",
       "型号": "TB711FU",
       "类型": "线刷包",
-      "版本": "TB711_ZUXOS_2.0.10.140",
+      "版本": "TB711_ZUXOS_2.0.10.171",
       "OTA版本": "",
       "安全补丁": "",
       "地区": "CN",
-      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB711_ZUXOS_2.0.10.140_Tool.7z",
+      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB711_ZUXOS_2.0.10.171_Tool.7z",
       "来源": "联想官方接口(getPadFlashingMachine)",
       "状态": "ok",
       "错误": ""
@@ -567,11 +567,11 @@
       "机型": "拯救者Y900 13",
       "型号": "TB522FU",
       "类型": "线刷包",
-      "版本": "TB522_ZUXOS_2.0.13.057",
+      "版本": "TB522_ZUXOS_2.0.15.026",
       "OTA版本": "",
       "安全补丁": "",
       "地区": "CN",
-      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB522_ZUXOS_2.0.13.057_Tool.7z",
+      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB522_ZUXOS_2.0.15.026_Tool.7z",
       "来源": "联想官方接口(getPadFlashingMachine)",
       "状态": "ok",
       "错误": ""
