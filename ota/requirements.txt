@@ -1,2 +1,3 @@
-git+https://github.com/R0rt1z2/realme-ota.git
+# realme-ota 已内嵌为本地包 ota/realme_ota（原 GitHub 源 R0rt1z2/realme-ota 于 2026-09-02 被 DMCA 封禁）
 requests
+pycryptodome

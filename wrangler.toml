@@ -7,11 +7,15 @@ binding = "USERS_KV"
 id = "8f8892fd9545436c9c7b04f965c91db3"
 
 [vars]
+# 非敏感构建/运行变量（wrangler pages deploy 会用本文件的 [vars] 覆盖项目 plain_text 环境变量，必须保留）
 ADMIN_USER = "admin"
-ADMIN_PASS = "XsRoot#2026#Admin"
 DL_123_BASE = "https://1817502678.cdn.123clouddisk.com"
-DL_123_UID = "1817502678"
 DL_123_TTL = "300"
+DL_123_UID = "1817502678"
+
+# 敏感配置（密码 / 密钥 / Token）一律使用 Cloudflare Pages Secrets（wrangler pages secret put）：
+#   DL_123_KEY、DB_ENC_KEY、PUB_API_KEY
+# 严禁把敏感值写进本文件提交到仓库。
 
 [durable_objects]
 bindings = [{ name = "SESSION", class_name = "SessionDO", script_name = "xsroot-session" }]

@@ -141,9 +141,8 @@
     vs.forEach(function (v, i) {
       var opt = document.createElement("option");
       opt.value = String(i);
+      // 只显示版本（不显示 OTA 版本 / 安全补丁）
       var label = String(v["版本"] || "");
-      if (v["OTA版本"]) label += " ｜ OTA: " + v["OTA版本"];
-      if (v["安全补丁"]) label += " ｜ " + v["安全补丁"];
       opt.textContent = label;
       sel.appendChild(opt);
     });
@@ -185,15 +184,15 @@
       var item = document.createElement("div");
       item.className = "detail-item";
       var head = '<div class="d-head"><span class="badge ' + (String(r["类型"] || "").indexOf("卡刷") >= 0 ? "card" : "flash") + '">' + esc(r["类型"] || "") + '</span></div>';
-      var ver = '<div class="d-ver">' + esc(r["版本"] || "") + '</div>';
       var rows = '<div class="d-rows">';
       if (r["机型"]) rows += "<div>机型：<b>" + esc(r["机型"]) + "</b></div>";
       if (r["型号"]) rows += "<div>型号：<b>" + esc(r["型号"]) + "</b></div>";
+      if (r["版本"]) rows += "<div>版本：<b>" + esc(r["版本"]) + "</b></div>";
       if (r["OTA版本"]) rows += "<div>OTA版本：<b>" + esc(r["OTA版本"]) + "</b></div>";
       if (r["安全补丁"]) rows += "<div>安全补丁：<b>" + esc(r["安全补丁"]) + "</b></div>";
       if (r["地区"]) rows += "<div>地区：<b>" + esc(r["地区"]) + "</b></div>";
       rows += "</div>";
-      item.innerHTML = head + ver + rows;
+      item.innerHTML = head + rows;
       var links = r["链接"] || [];
       if (!links.length) { item.innerHTML += '<div class="loading">无链接</div>'; }
       links.forEach(function (u, i) {
@@ -202,7 +201,7 @@
         if (isC16(u)) {
           linkBox.innerHTML = '<div class="c16-box"><div class="slider" data-i="' + i + '"><div class="slider-fill"></div><div class="slider-thumb">→</div><div class="slider-text">滑动验证后获取签名链接</div></div><div class="c16-result"></div></div>';
         } else {
-          linkBox.innerHTML = '<div class="d-link"><a class="btn primary" href="' + esc(u) + '" target="_blank" rel="noopener">下载（' + (i + 1) + '）</a><div class="c16-url" style="word-break:break-all;font-size:12px;margin-top:6px">' + esc(u) + '</div></div>';
+          linkBox.innerHTML = '<div class="d-link"><a class="btn primary" href="' + esc(u) + '" target="_blank" rel="noopener">下载 ' + (i + 1) + '</a><button class="btn copy-btn" data-copy="' + esc(u) + '">复制</button><div class="c16-url" style="word-break:break-all;font-size:12px;margin-top:6px">' + esc(u) + '</div></div>';
         }
         item.appendChild(linkBox);
       });
@@ -244,8 +243,27 @@
       var j = await r.json();
       if (!r.ok || !j.ok) { out.innerHTML = "签名失败：" + esc((j && j.error) || r.status); return; }
       var finalUrl = j.location || u;
-      out.innerHTML = '<div class="c16-actions"><a class="btn primary" href="' + esc(finalUrl) + '" target="_blank" rel="noopener">下载签名链接</a></div><div class="c16-url" style="word-break:break-all;font-size:12px;margin-top:6px">' + esc(finalUrl) + '</div>';
+      out.innerHTML = '<div class="c16-actions"><a class="btn primary" href="' + esc(finalUrl) + '" target="_blank" rel="noopener">下载签名链接</a><button class="btn copy-btn" data-copy="' + esc(finalUrl) + '">复制</button></div><div class="c16-url" style="word-break:break-all;font-size:12px;margin-top:6px">' + esc(finalUrl) + '</div>';
     } catch (e) { out.innerHTML = "网络错误：" + esc(e.message); }
+  }
+
+  // ---------- 复制按钮（事件委托） ----------
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest(".copy-btn");
+    if (!btn) return;
+    var url = btn.getAttribute("data-copy") || "";
+    if (!url) return;
+    var done = function () { var old = btn.textContent; btn.textContent = "已复制"; setTimeout(function () { btn.textContent = old; }, 1600); };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(url).then(done, function () { fallbackCopy(url); done(); });
+    } else { fallbackCopy(url); done(); }
+  });
+  function fallbackCopy(text) {
+    var ta = document.createElement("textarea");
+    ta.value = text; ta.style.position = "fixed"; ta.style.opacity = "0";
+    document.body.appendChild(ta); ta.select();
+    try { document.execCommand("copy"); } catch (e) {}
+    document.body.removeChild(ta);
   }
 
   // ---------- 初始化 ----------

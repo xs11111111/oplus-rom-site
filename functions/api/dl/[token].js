@@ -19,36 +19,31 @@ function sign123Url(originURL, privateKey, uid, validSeconds) {
 export async function onRequestGet({ request, env, params }) {
   const token = String(params.token || '');
   if (!token) return json(400, { ok: false, error: '缺少下载令牌' });
-  const dlKey = DL_PREFIX + token;
-  const raw = await env.USERS_KV.get(dlKey);
-  if (!raw) return json(404, { ok: false, error: '下载链接不存在或已销毁' });
-
-  let rec;
-  try { rec = JSON.parse(raw); } catch {
-    await env.USERS_KV.delete(dlKey);
-    return json(404, { ok: false, error: '下载链接无效' });
-  }
-
   const ip = clientIp(request);
-  // 已用过 → 销毁
-  if (rec.used) {
-    await env.USERS_KV.delete(dlKey);
-    return json(404, { ok: false, error: '下载链接已使用' });
-  }
-  // 已过期 → 销毁
-  if (rec.exp < now()) {
-    await env.USERS_KV.delete(dlKey);
-    return json(404, { ok: false, error: '下载链接已过期' });
-  }
-  // IP 不匹配（被转发/盗用）→ 销毁
-  if (rec.ip && rec.ip !== ip) {
-    await env.USERS_KV.delete(dlKey);
-    return json(403, { ok: false, error: '下载链接与请求设备不匹配' });
-  }
 
-  // 先标记已用（下载完即销毁），再签发直链
-  rec.used = true;
-  await env.USERS_KV.put(dlKey, JSON.stringify(rec), { expirationTtl: 300 });
+  // 令牌校验 / 标记已用：走 Durable Object（不写 KV）
+  let rec = null;
+  let code = 404;
+  let errMsg = '下载链接不存在或已销毁';
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=dl_consume', {
+      method: 'POST',
+      body: JSON.stringify({ token, ip }),
+    });
+    const data = await resp.json();
+    if (data.ok) {
+      rec = data;
+    } else {
+      code = data.code || 404;
+      errMsg = data.error || errMsg;
+    }
+  } catch (e) {
+    code = 503;
+    errMsg = '下载校验服务不可用，请重新获取';
+  }
+  if (!rec) return json(code, { ok: false, error: errMsg });
 
   try {
     const base = String(env.DL_123_BASE || '').replace(/\/+$/, '');

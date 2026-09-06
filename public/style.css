@@ -276,3 +276,8 @@ body {
   .brand-card { padding: 14px 10px; }
   .brand-card .b-name { font-size: 18px; }
 }
+
+/* 复制按钮 */
+.copy-btn { margin-left: 8px; background: #F0F3FA; color: #1F2430; border: 1px solid #DDE2EC; border-radius: 8px; padding: 8px 14px; font-size: 13px; cursor: pointer; }
+.copy-btn:hover { background: #E2E8F2; }
+.d-link { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }

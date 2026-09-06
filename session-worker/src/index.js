@@ -1,5 +1,30 @@
-// XSROOT 会话服务（独立 Worker + Durable Object）
-// 强一致会话管理：单账号单设备，新设备登录立即踢掉旧设备
+// Durable Object：三类会话分组管理
+// 分组规则（按 device 前缀）：
+//   - "web-admin-" = 后台
+//   - "web-"       = 网站
+//   - 其余         = 工具（设备机器码）
+// 互斥规则：
+//   - 同一组内最多 1 个会话：同组新登录踢旧会话
+//   - 工具 / 网站 / 后台 三组可同时共存（同一账号可同时登录工具+网站+后台）
+//   - 测试账号（multiDevice）：多设备自由并存，互不踢除
+// 存储键：
+//   s:<username> = { tool, site, admin: {token,device} } 或 { multi:true, tokens:{token:device} }
+//   t:<token>    = username
+
+/// 按 device 前缀分会话组：web-admin-=后台 / web-=网站 / 其余=工具
+function groupOf(device) {
+  const d = String(device || '');
+  if (d.startsWith('web-admin-')) return 'admin';
+  if (d.startsWith('web-')) return 'site';
+  return 'tool';
+}
+
+function randomHex(n) {
+  const b = new Uint8Array(n);
+  crypto.getRandomValues(b);
+  return Array.from(b, (x) => x.toString(16).padStart(2, '0')).join('');
+}
+
 export class SessionDO {
   constructor(ctx) {
     this.ctx = ctx;
@@ -11,21 +36,90 @@ export class SessionDO {
     const body = await request.json().catch(() => ({}));
     const st = this.ctx.storage;
 
+    // ---- 下载签发 / 消费 / 限额（存 DO SQLite，不依赖 KV 写入，避免 KV put 每日限额）----
+    if (action === 'dl_issue') {
+      const user = String(body.user || '').trim();
+      const ip = String(body.ip || '').trim();
+      const path = String(body.path || '');
+      const name = String(body.name || '');
+      const size = Number(body.size || 0);
+      if (!user || !path) return Response.json({ ok: false, error: '参数缺失' });
+      // 每日限额计数（DO 存储）
+      const day = new Date().toISOString().slice(0, 10);
+      const ck = 'dlc:' + user + ':' + day;
+      const cur = parseInt((await st.get(ck)) || '0', 10) + 1;
+      const limit = body.isTest === true ? 10000 : 200;
+      if (cur > limit) return Response.json({ ok: false, code: 429, error: '今日下载次数已达上限' });
+      await st.put(ck, String(cur));
+      const dlToken = randomHex(32);
+      await st.put('dl:' + dlToken, JSON.stringify({
+        path, name, size, ip,
+        exp: Date.now() + 5 * 60 * 1000,
+        used: false,
+      }));
+      return Response.json({ ok: true, token: dlToken, count: cur });
+    }
+
+    if (action === 'dl_consume') {
+      const token = String(body.token || '');
+      const ip = String(body.ip || '').trim();
+      if (!token) return Response.json({ ok: false, code: 400, error: '缺少下载令牌' });
+      const raw = await st.get('dl:' + token);
+      if (!raw) return Response.json({ ok: false, code: 404, error: '下载链接不存在或已销毁' });
+      let rec;
+      try { rec = JSON.parse(raw); } catch {
+        await st.delete('dl:' + token);
+        return Response.json({ ok: false, code: 404, error: '下载链接无效' });
+      }
+      if (rec.used) {
+        await st.delete('dl:' + token);
+        return Response.json({ ok: false, code: 404, error: '下载链接已使用' });
+      }
+      if (rec.exp < Date.now()) {
+        await st.delete('dl:' + token);
+        return Response.json({ ok: false, code: 404, error: '下载链接已过期' });
+      }
+      if (rec.ip && rec.ip !== ip) {
+        await st.delete('dl:' + token);
+        return Response.json({ ok: false, code: 403, error: '下载链接与请求设备不匹配' });
+      }
+      rec.used = true;
+      await st.put('dl:' + token, JSON.stringify(rec));
+      return Response.json({ ok: true, path: rec.path, name: rec.name, size: rec.size });
+    }
+
+    if (action === 'dl_clear') {
+      // 清理某用户当日限额（后台重置用）
+      const user = String(body.user || '').trim();
+      const day = String(body.day || new Date().toISOString().slice(0, 10));
+      if (user) await st.delete('dlc:' + user + ':' + day);
+      return Response.json({ ok: true });
+    }
+
     if (action === 'login') {
       const username = String(body.username || '').trim();
       const token = String(body.token || '');
       const device = String(body.device || '').trim();
       if (!username || !token) return Response.json({ ok: false, error: '参数缺失' });
-      const old = await st.get('s:' + username);
-      const prevToken = old && old.token ? old.token : '';
-      const prevDevice = old && old.device ? old.device : '';
-      const kickedOld = !!(prevToken && prevDevice && prevDevice !== device);
+      // 测试账号（multiDevice）：多设备同时在线，互不踢除
+      if (body.multiDevice === true) {
+        const old = await st.get('s:' + username);
+        const tokens = (old && old.tokens) ? old.tokens : {};
+        tokens[token] = device;
+        await st.put('t:' + token, username);
+        await st.put('s:' + username, { multi: true, tokens, updatedAt: Date.now() });
+        return Response.json({ ok: true, kickedOld: false });
+      }
+      const group = groupOf(device);
+      const s = (await st.get('s:' + username)) || {};
+      const prevSame = s[group];
+      const kickedOld = !!(prevSame && prevSame.token && prevSame.device !== device);
+      // 同组旧会话令牌立即作废；不同组（工具/网站/后台）互不踢除，可共存
+      if (prevSame && prevSame.token) await st.delete('t:' + prevSame.token);
+      s[group] = { token, device, updatedAt: Date.now() };
       await st.put('t:' + token, username);
-      await st.put('s:' + username, {
-        token, device, prevToken, prevDevice, updatedAt: Date.now(),
-      });
-      // 保留旧令牌映射，便于旧设备校验时明确返回「被踢下线」
-      return Response.json({ ok: true, kickedOld, prevToken });
+      await st.put('s:' + username, s);
+      return Response.json({ ok: true, kickedOld, prevToken: prevSame ? prevSame.token : '' });
     }
 
     if (action === 'verify') {
@@ -36,48 +130,99 @@ export class SessionDO {
       if (!username) return Response.json({ ok: true, valid: false, kicked: false });
       const s = await st.get('s:' + username);
       if (!s) return Response.json({ ok: true, valid: false, kicked: false });
-      if (s.token === token) {
-        const kicked = !!(s.device && device && s.device !== device);
+      // 多设备会话：任意在册 token 均有效
+      if (s.multi && s.tokens) {
+        if (s.tokens[token] !== undefined) {
+          return Response.json({ ok: true, valid: true, kicked: false, username });
+        }
+        return Response.json({ ok: true, valid: false, kicked: false });
+      }
+      // 分组校验：token 必须属于当前 device 对应的组
+      const group = groupOf(device);
+      const cur = s[group];
+      if (cur && cur.token === token) {
+        const kicked = !!(cur.device && device && cur.device !== device);
         return Response.json({ ok: true, valid: true, kicked, username });
       }
-      if (s.prevToken === token) {
-        return Response.json({ ok: true, valid: false, kicked: true, username });
+      // token 已注册但组不匹配（同组被新会话顶替等）
+      for (const g of ['tool', 'site', 'admin']) {
+        if (s[g] && s[g].token === token) {
+          return Response.json({ ok: true, valid: false, kicked: true, username });
+        }
       }
-      return Response.json({ ok: true, valid: false, kicked: false });
+      return Response.json({ ok: true, valid: false, kicked: false, username });
     }
 
     if (action === 'clear') {
       const username = String(body.username || '').trim();
       if (username) {
         const s = await st.get('s:' + username);
-        if (s && s.token) await st.delete('t:' + s.token);
-        if (s && s.prevToken) await st.delete('t:' + s.prevToken);
+        if (s) {
+          if (s.multi && s.tokens) {
+            for (const tk of Object.keys(s.tokens)) await st.delete('t:' + tk);
+          } else {
+            for (const g of ['tool', 'site', 'admin']) {
+              if (s[g] && s[g].token) await st.delete('t:' + s[g].token);
+            }
+          }
+        }
         await st.delete('s:' + username);
       }
       return Response.json({ ok: true });
     }
 
     if (action === 'logout') {
-      const username = String(url.searchParams.get('username') || body.username || '').trim();
-      const token = String(url.searchParams.get('token') || body.token || '');
-      if (!username && !token) return Response.json({ ok: false, error: '参数缺失' });
-      const s = username ? await st.get('s:' + username) : null;
-      if (s) {
-        if (s.token) await st.delete('t:' + s.token);
-        if (s.prevToken && s.prevToken !== s.token) await st.delete('t:' + s.prevToken);
-        await st.delete('s:' + username);
-      } else if (token) {
+      // 立即作废指定令牌（分组内移除）
+      const token = String(body.token || url.searchParams.get('token') || '');
+      const username = String(body.username || url.searchParams.get('username') || '').trim();
+      const device = String(body.device || url.searchParams.get('device') || '').trim();
+      let cleared = false;
+      if (token) {
         await st.delete('t:' + token);
+        cleared = true;
       }
-      return Response.json({ ok: true });
+      if (username) {
+        const s = await st.get('s:' + username);
+        if (s) {
+          if (s.multi && s.tokens) {
+            if (token && s.tokens[token] !== undefined) {
+              delete s.tokens[token];
+              await st.put('s:' + username, s);
+              cleared = true;
+            } else if (!token && device) {
+              for (const [tk, dv] of Object.entries(s.tokens)) {
+                if (dv === device) { delete s.tokens[tk]; await st.delete('t:' + tk); cleared = true; }
+              }
+              await st.put('s:' + username, s);
+            }
+          } else {
+            const group = groupOf(device);
+            if (s[group]) {
+              if (s[group].token) await st.delete('t:' + s[group].token);
+              delete s[group];
+              await st.put('s:' + username, s);
+              cleared = true;
+            } else if (!device) {
+              // 未指定 device：清除全部
+              for (const g of ['tool', 'site', 'admin']) {
+                if (s[g] && s[g].token) await st.delete('t:' + s[g].token);
+              }
+              await st.delete('s:' + username);
+              cleared = true;
+            }
+          }
+        }
+      }
+      return Response.json({ ok: true, cleared });
     }
 
     return Response.json({ ok: false, error: 'unknown action' }, { status: 400 });
   }
 }
 
+// Worker 入口（DO 由绑定调用）
 export default {
   async fetch() {
-    return new Response('xsroot-session', { status: 200 });
+    return new Response('xsroot-session');
   },
 };

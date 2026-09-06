@@ -28,7 +28,7 @@ export async function onRequestPost({ request, env }) {
     if (u) {
       delete u.token;
       delete u.token_expires;
-      await putUser(env, username, u);
+      try { await putUser(env, username, u); } catch (e) { /* 忽略 */ }
     }
   }
   return json(200, { ok: true });

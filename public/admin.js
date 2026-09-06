@@ -59,11 +59,18 @@
     var tb = $("userRows"); tb.innerHTML = "";
     users.forEach(function (u) {
       var tr = document.createElement("tr");
+      var onlineBadge = u.is_online
+        ? '<span class="badge ok">在线</span>'
+        : '<span class="badge">离线</span>';
+      var reqIp = u.last_request_ip || "";
+      var reqTime = u.last_request_at ? fmt(u.last_request_at) : "";
       tr.innerHTML =
         "<td><b>" + esc(u.username) + "</b></td>" +
         "<td>" + badgeType(u) + "</td>" +
         "<td>" + badgeStatus(u) + "</td>" +
-        "<td>" + esc(u.last_ip || "—") + "</td>" +
+        "<td>" + onlineBadge + "</td>" +
+        "<td>" + esc(u.last_ip || "—") + (u.last_ip ? " <button class='btn-danger btn-mini' data-banip='" + esc(u.last_ip) + "'>封禁</button>" : "") + "</td>" +
+        "<td>" + (reqIp ? esc(reqIp) + " <button class='btn-danger btn-mini' data-banip='" + esc(reqIp) + "'>封禁</button><div style='font-size:11px;color:var(--muted,#8A93A6)'>" + esc(reqTime) + "</div>" : "—") + "</td>" +
         "<td style='font-size:11px'>" + esc(u.last_machine || "—") + "</td>" +
         "<td>" + esc(u.last_region || "—") + "</td>" +
         "<td>" + fmt(u.created) + "</td>" +
@@ -95,6 +102,18 @@
     });
   }
 
+  async function refreshReqIps() {
+    var r = await call("/api/admin/list_ips", { admin_user: adminUser, admin_token: token });
+    if (!r.data || !r.data.ok) { msg($("reqIpMsg"), (r.data && r.data.error) || "加载失败", false); return; }
+    var tb = $("reqIpRows"); tb.innerHTML = "";
+    (r.data.ips || []).forEach(function (x) {
+      var tr = document.createElement("tr");
+      tr.innerHTML = "<td>" + esc(x.ip) + "</td>" +
+        "<td>" + fmt(x.t) + "</td>" +
+        "<td><button class='btn-danger' data-reqbanip='" + esc(x.ip) + "'>封禁</button></td>";
+      tb.appendChild(tr);
+    });
+  }
   function buildPanel() {
     $("loginCard").classList.add("hidden");
     $("panel").classList.remove("hidden");
@@ -102,6 +121,7 @@
     if (isSuper) $("typeWrap").classList.remove("hidden");
     refresh();
     refreshBans();
+    refreshReqIps();
   }
 
   // ---------- 操作 ----------
@@ -128,6 +148,12 @@
     if (!confirm("确定删除账户 " + name + " ？")) return;
     var r = await call("/api/admin/delete", { admin_user: adminUser, admin_token: token, username: name });
     alert(r.data && r.data.error ? r.data.error : "已删除 " + name);
+    refresh();
+  }
+  async function banIp(ip) {
+    if (!confirm("确定封禁 IP " + ip + " ？（7 天）")) return;
+    var r = await call("/api/admin/ban_ip", { admin_user: adminUser, admin_token: token, ip: ip });
+    alert(r.data && r.data.error ? r.data.error : "已封禁 IP " + ip);
     refresh();
   }
   async function unbanIp(ip) {
@@ -186,9 +212,17 @@
     if (!r.data.error) { $("newUser").value = ""; $("newPass").value = ""; refresh(); }
   };
 
+  $("reqIpRows").addEventListener("click", function (e) {
+    var btn = e.target.closest("button");
+    if (!btn) return;
+    var bip = btn.getAttribute("data-reqbanip");
+    if (bip) banIp(bip);
+  });
   $("userRows").addEventListener("click", function (e) {
     var btn = e.target.closest("button");
     if (!btn) return;
+    var bip = btn.getAttribute("data-banip");
+    if (bip) { banIp(bip); return; }
     var act = btn.getAttribute("data-act"), name = btn.getAttribute("data-user");
     if (act === "ban") banUser(name);
     else if (act === "unban") unbanUser(name);

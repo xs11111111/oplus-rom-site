@@ -88,11 +88,23 @@ export async function migrateLegacy(env) {
   } catch { }
 }
 
-/// 按令牌找用户名（遍历用户键；用户量小，足够快）
+/// 按令牌找用户名：会话令牌统一存 Durable Object（t:<token> -> username），
+/// 不再遍历 KV / 不再依赖 KV 写入（避免 KV put 限额导致登录不可用）
 export async function findUserByToken(env, token) {
   if (!token) return null;
-  const users = await listUsers(env);
-  return nameOfToken(users, token);
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=verify', {
+      method: 'POST',
+      body: JSON.stringify({ token }),
+    });
+    const data = await resp.json();
+    if (data.valid !== true || !data.username) return null;
+    return String(data.username);
+  } catch (e) {
+    return null;
+  }
 }
 
 // ---------- 防火墙：失败计数 / IP + 机器码封禁 ----------
@@ -100,9 +112,11 @@ const FAIL_LIMIT = 5;          // 超过 5 次错误登录
 const BAN_TTL = 7 * 24 * 3600; // 封禁 7 天（秒）
 
 export function clientIp(request) {
-  return request.headers.get('CF-Connecting-IP')
-    || request.headers.get('x-real-ip')
-    || '';
+  // 仅信任 Cloudflare 边缘注入的 CF-Connecting-IP（客户端无法伪造）。
+  // 严禁回退到 x-real-ip / X-Forwarded-For：这些头可被客户端伪造，
+  // 伪造后即可绕过 IP 限速与封禁，甚至把封禁嫁祸到任意 IP。
+  const ip = request.headers.get('CF-Connecting-IP') || '';
+  return ip.trim();
 }
 
 export async function getBan(env, ip, machine) {
@@ -122,15 +136,17 @@ export async function registerFail(env, ip, machine) {
   for (const kind of ['ip', 'mac']) {
     const value = kind === 'ip' ? ip : machine;
     if (!value) continue;
-    const failKey = `fail:${kind}:${value}`;
-    const banKey = `ban:${kind}:${value}`;
-    const cur = parseInt(await env.USERS_KV.get(failKey) || '0', 10) + 1;
-    await env.USERS_KV.put(failKey, String(cur), { expirationTtl: 86400 });
-    if (cur >= FAIL_LIMIT) {
-      await env.USERS_KV.put(banKey, `超过${FAIL_LIMIT}次错误登录`, { expirationTtl: BAN_TTL });
-      await env.USERS_KV.delete(failKey);
-      created.push(banKey);
-    }
+    try {
+      const failKey = `fail:${kind}:${value}`;
+      const banKey = `ban:${kind}:${value}`;
+      const cur = parseInt(await env.USERS_KV.get(failKey) || '0', 10) + 1;
+      await env.USERS_KV.put(failKey, String(cur), { expirationTtl: 86400 });
+      if (cur >= FAIL_LIMIT) {
+        await env.USERS_KV.put(banKey, `超过${FAIL_LIMIT}次错误登录`, { expirationTtl: BAN_TTL });
+        await env.USERS_KV.delete(failKey);
+        created.push(banKey);
+      }
+    } catch (e) { /* KV 写入受限时跳过失败计数，避免登录接口 500 */ }
   }
   return created;
 }
@@ -200,6 +216,26 @@ export function isAdminOf(users, adminUser, adminToken) {
   const u = users[adminUser];
   if (!u || !u.is_admin || !u.token || u.banned) return false;   // 被封禁的管理员立即失去权限
   return u.token === adminToken && (u.token_expires || 0) >= now();
+}
+
+/// 管理员强校验：KV 令牌匹配 + Durable Object 会话有效（防止 token 泄露后异地直接接管后台）
+/// 后台网页登录的 device 固定为 web-admin-<用户名>，与工具（机器码）互斥。
+export async function verifyAdmin(env, adminUser, adminToken) {
+  const u = await getUser(env, adminUser);
+  if (!isAdminOf({ [adminUser]: u }, adminUser, adminToken)) return null;
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=verify', {
+      method: 'POST',
+      body: JSON.stringify({ token: adminToken, device: 'web-admin-' + adminUser }),
+    });
+    const data = await resp.json();
+    if (data.valid !== true) return null;   // 会话已被其他设备踢出 / 令牌已作废
+  } catch (e) {
+    return null;
+  }
+  return u;
 }
 export function md5hex(str) {
   function safeAdd(x, y) {

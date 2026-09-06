@@ -63,7 +63,11 @@ export async function onRequestPost({ request, env }) {
   u.last_ip = ip;
   u.last_machine = machine;
   u.last_region = await ipRegion(ip, request);
-  await putUser(env, name, u);
+  u.last_request_ip = ip;
+  u.last_request_at = now();
+  try {
+    await putUser(env, name, u);
+  } catch (e) { /* KV 写入受限时忽略（登录会话已存入 Durable Object） */ }
   // Durable Object 会话：普通账号新设备登录踢旧设备；测试账号（is_test）多设备可同时在线
   let kickedOld = false;
   try {

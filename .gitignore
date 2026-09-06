@@ -11,3 +11,10 @@ database/*备份*.json
 
 # 下载分发临时产物
 public/downloads/
+
+# 敏感文件：用户备份 / 密钥 / 本地配置
+users_backup.json
+wrangler.local.toml
+pub_api_key.txt
+*.pem
+*.pfx

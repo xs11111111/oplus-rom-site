@@ -28,12 +28,26 @@ export async function onRequestGet({ request, env }) {
   if (!valid) return json(401, { ok: false, error: '令牌无效或已过期' });
   const u = await getUser(env, name);
   if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
-  // 续期：普通账号工具运行中持续验证 → 令牌一直有效；退出后最多残留 24 小时
-  // 测试账号不续期：token 固定 24 小时过期（多设备各自独立）
+  // 低频记录最近请求（后台显示在线/封禁用）：5 分钟一次，避免耗尽 KV 每日 put 额度
+  if (u && ip) {
+    try {
+      const lastAt = u.last_request_at || 0;
+      if (Date.now() - lastAt > 5 * 60 * 1000) {
+        u.last_request_ip = ip;
+        u.last_request_at = Date.now();
+        await putUser(env, name, u);
+      }
+    } catch (e) { /* 记录失败不影响校验 */ }
+  }
+  // 低频续期（10 分钟一次）：会话有效性以 Durable Object 为准，KV 仅兜底
   if (u && !u.is_test && u.token === token) {
     try {
-      u.token_expires = Date.now() + (24 * 3600 * 1000);
-      await putUser(env, name, u);
+      const lastVer = u.last_verify_at || 0;
+      if (Date.now() - lastVer > 10 * 60 * 1000) {
+        u.last_verify_at = Date.now();
+        u.token_expires = Date.now() + (24 * 3600 * 1000);
+        await putUser(env, name, u);
+      }
     } catch (e) { /* 续期失败不影响校验 */ }
   }
   return json(200, { ok: true, username: name });

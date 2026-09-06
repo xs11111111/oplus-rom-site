@@ -133,7 +133,8 @@ export async function onRequestPost({ request, env }) {
   if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
 
   // 限速
-  if (name && !(await checkRate(env, 'u:' + name, RATE_USER_LIMIT))) {
+  const userRateLimit = (u && u.is_test) ? 1000 : RATE_USER_LIMIT;   // 测试账号放宽
+  if (name && !(await checkRate(env, 'u:' + name, userRateLimit))) {
     return json(429, { ok: false, error: '请求过于频繁，请稍后再试（每用户每分钟 30 次）' });
   }
   if (ip && !(await checkRate(env, 'ip:' + ip, RATE_IP_LIMIT))) {

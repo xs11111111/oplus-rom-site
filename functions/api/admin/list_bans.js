@@ -1,11 +1,11 @@
 // POST /api/admin/list_bans —— 查看封禁名单（IP / 机器码）
-import { json, readBody, getUser, isAdminOf, migrateLegacy } from '../_lib.js';
+import { json, readBody, getUser, verifyAdmin, migrateLegacy } from '../_lib.js';
 
 export async function onRequestPost({ request, env }) {
   const body = await readBody(request);
   await migrateLegacy(env);
-  const admin = await getUser(env, body.admin_user);
-  if (!isAdminOf({ [body.admin_user]: admin }, body.admin_user, body.admin_token)) {
+  const admin = await verifyAdmin(env, body.admin_user, body.admin_token);
+  if (!admin) {
     return json(403, { ok: false, error: '管理员验证失败' });
   }
   const ips = [];

@@ -34,36 +34,42 @@ export async function onRequestPost({ request, env }) {
   // 管理员专属文件：仅管理员可下载
   if (file.admin_only && !user.is_admin) return json(403, { ok: false, error: '该文件仅管理员可用' });
 
-  // 每用户每日下载次数限额
-  const day = new Date().toISOString().slice(0, 10);
-  const cntKey = `dlcount:${encodeURIComponent(name)}:${day}`;
-  const cnt = parseInt((await env.USERS_KV.get(cntKey)) || '0', 10);
-  if (cnt >= DAILY_LIMIT) return json(429, { ok: false, error: '今日下载次数已达上限' });
-  await env.USERS_KV.put(cntKey, String(cnt + 1), { expirationTtl: 86400 });
-
-  const dlToken = randomToken();
-  const dlKey = DL_PREFIX + dlToken;
-  const rec = {
-    path: file.path,       // 123 直链相对路径（URL 编码形式，如 /10/files/xxx.zip）
-    name: file.name,
-    size: file.size || 0,
-    user: name,
-    ip,
-    exp: now() + DL_TTL,
-    used: false,
-  };
-  await env.USERS_KV.put(dlKey, JSON.stringify(rec), { expirationTtl: Math.ceil(DL_TTL / 1000) + 60 });
-
   // 下发解压密码（组件/APK 安装包均为加密 zip；密码凭 token 在此获取）
   let zipPass = '';
   try { zipPass = String((await env.USERS_KV.get('zip_pass_v1')) || ''); } catch (e) { /* 忽略 */ }
+
+  // 签发 / 限额计数：全部走 Durable Object（SQLite，不消耗 KV 每日 put 额度）
+  let issued = null;
+  let issueErr = '';
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=dl_issue', {
+      method: 'POST',
+      body: JSON.stringify({
+        user: name, ip,
+        path: file.path,
+        name: file.name,
+        size: file.size || 0,
+        isTest: !!user.is_test,
+      }),
+    });
+    issued = await resp.json();
+  } catch (e) { issueErr = String(e && e.message || e); }
+  if (!issued || !issued.ok) {
+    const code = (issued && issued.code) || 503;
+    return json(code, { ok: false, error: (issued && issued.error) || ('下载签发失败' + (issueErr ? '：' + issueErr : '')) });
+  }
+
   return json(200, {
     ok: true,
-    url: '/api/dl/' + dlToken,
+    url: '/api/dl/' + issued.token,
     file: file.name,
-    size: rec.size,
+    size: file.size || 0,
     expires_in: DL_TTL / 1000,
     pass: zipPass,
+    sha256: String(file.sha256 || ''),
+    version: String(file.version || '1'),
   });
 }
 

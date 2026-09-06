@@ -100,7 +100,7 @@
       <table>
         <thead>
           <tr>
-            <th>账户</th><th>类型</th><th>状态</th><th>登录 IP</th><th>机器码</th>
+            <th>账户</th><th>类型</th><th>状态</th><th>在线</th><th>登录 IP</th><th>最近请求 IP</th><th>机器码</th>
             <th>地区</th><th>创建时间</th><th>最后登录</th><th>封禁原因</th><th>操作</th>
           </tr>
         </thead>
@@ -110,6 +110,14 @@
       <div id="listMsg" class="msg"></div>
     </div>
 
+    <div class="card">
+      <h2>最近请求 IP（全量，含未登录）</h2>
+      <table>
+        <thead><tr><th>IP</th><th>最近请求时间</th><th>操作</th></tr></thead>
+        <tbody id="reqIpRows"></tbody>
+      </table>
+      <div id="reqIpMsg" class="msg"></div>
+    </div>
     <div class="card">
       <h2>防火墙 / 封禁名单（IP 与机器码，错误登录超 5 次自动封禁 7 天）</h2>
       <div class="row">
