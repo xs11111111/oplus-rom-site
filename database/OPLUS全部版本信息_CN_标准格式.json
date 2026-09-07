@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-06 02:18:32",
+ "生成时间": "2026-09-07 23:58:22",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102184,6 +102184,62 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=59f4ee2096b698b0178eb671092e9b19&p=a6c78fdd375d888b3ace8cfc179b6761c272a9e74d3454a4d7bc00bdc779039ae8bc31dbee703371e868d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a99576676d168017ee7de22&taste=0&supportDLTaste=0&mode=1&tr=manual&s=bdd71d25123dade0ed6c273be9480521",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9",
+   "型号": "PLJ110",
+   "类型": "卡刷包",
+   "版本": "PLJ110_16.0.10.502(CN01)",
+   "OTA版本": "PLJ110_11.A.28_1280_202608141316",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=4fbf372e1d357733451996b39df5419c&p=a6c78fdd375d888b3dce88fb47ce63649476aeb3186154a686ea03ed952d52c7ecbc6a89e62c6522b96dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a9e854676d168017ee7e1ff&taste=0&supportDLTaste=0&mode=1&tr=manual&s=365af62a1ad75fe41927e910143f9355",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K12",
+   "型号": "PJR110",
+   "类型": "卡刷包",
+   "版本": "PJR110_16.0.5.1201(CN01)",
+   "OTA版本": "PJR110_11.F.27_2270_202608122027",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=11df4df7405a1d5e39cf00f42525bc4e&p=a6c78fdd375d888b3eced5aa17993263c622fab04e6f54ff87bd00ea97290792e3ed6adeb47c6627b86fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a9e806776d168017ee7e1f8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=9d3f0f598459d48057044114459bf6ee",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13 Pro",
+   "型号": "RMX5002",
+   "类型": "卡刷包",
+   "版本": "RMX5002_16.0.5.1010(CN01)",
+   "OTA版本": "RMX5002_11.F.34_2340_202608222007",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=24541b6a701e93c187602a876b505f53&p=a6c78fdd375d88883aced5fd14ce6432c672abb2486354a586b600bb927a0595efed66dfb27c652eee3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a9e0c3b76d168017ee7e0c3&taste=0&supportDLTaste=0&mode=1&tr=manual&s=35b43d0237aed582b79438ffb661a0d9",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V60 Pro",
+   "型号": "RMX3953",
+   "类型": "卡刷包",
+   "版本": "RMX3953_16.0.5.1200(CN01)",
+   "OTA版本": "RMX3953_11.F.68_2680_202608121323",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=361ccc337fbf7c943950210cea9e851c&p=a6c78fdd375d888b3bceddfa44cc38619079feb74f6354f287bd00bfc5205894b8bf6ad9b3793226bf3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a9e83d476d168017ee7e1fa&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ae7a7b85906d10620b4f0e212d677d18",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
