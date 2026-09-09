@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-08 23:51:40",
+ "生成时间": "2026-09-09 23:48:09",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102282,6 +102282,34 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=e3b803b2e5eaf3a1c78e18608c3e3936&p=a6c78fdd375d888b3bcedbaa42c93937c525f4e2486454ffd1b75bb1962b53c7edbe60d9b67d6223e86ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a97e30376d168017ee7dbf5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c813156ff3e9f3180258a99c75ced7cc",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 Pro",
+   "型号": "PGAM10",
+   "类型": "卡刷包",
+   "版本": "PGAM10_14.0.0.3002(CN01)",
+   "OTA版本": "PGAM10_11.F.44_2440_202607242010",
+   "安全补丁": "2026-07-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-172b4c1d327fbd6a812a1f1dd4979fc5/component-ota/26/07/28/d3deaa6033a541bf9b11bf00f33e750e.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT8",
+   "型号": "RMX6699",
+   "类型": "卡刷包",
+   "版本": "RMX6699_16.0.10.500(CN01)",
+   "OTA版本": "RMX6699_11.A.74_0740_202608102046",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=8c59f0129079a9fe7c5dfd13b0341ab0&p=a6c78fdd375d888b38cedcab11963566c670afb74d3554fed7b703ea977b0592bcbe62dbef7b312fbb6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a97efef92ce7c01836a53b5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e32935186efcce2ec5865fb8ff59ca71",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
