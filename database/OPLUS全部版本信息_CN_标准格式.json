@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-09 23:48:09",
+ "生成时间": "2026-09-10 23:40:19",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102310,6 +102310,48 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=8c59f0129079a9fe7c5dfd13b0341ab0&p=a6c78fdd375d888b38cedcab11963566c670afb74d3554fed7b703ea977b0592bcbe62dbef7b312fbb6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a97efef92ce7c01836a53b5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e32935186efcce2ec5865fb8ff59ca71",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3i",
+   "型号": "PKL110",
+   "类型": "卡刷包",
+   "版本": "PKL110_15.0.0.1900(CN01)",
+   "OTA版本": "PKL110_11.C.58_1580_202608200058",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-99ce53830f3f2792922bbd10e5aec91b/component-ota/26/08/20/39e8edd239f54a84b37c83b9e58ec208.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 12",
+   "型号": "RMX3992",
+   "类型": "卡刷包",
+   "版本": "RMX3992_16.0.5.1210(CN01)",
+   "OTA版本": "RMX3992_11.F.80_2800_202608172146",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=160f44bb5a2b8c9f4abd1e45f8b1ff69&p=a6c78fdd375c888a30cedafb469760679677ffb54f3754f186ba03b8c57e5095b9eb64d9b57f3676bd68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a96879376d168017ee7d9a8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=61c275c0f428e67efde1dde62813623c",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 15",
+   "型号": "RMX5105",
+   "类型": "卡刷包",
+   "版本": "RMX5105_16.0.5.1210(CN01)",
+   "OTA版本": "RMX5105_11.C.31_1310_202608251818",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=1b68eab4c8242572d65382f894602209&p=a6c78fdd375d88883fce88a7459738679f72fde21f6554f3d6b803ba932c0497e2b66289e77a3672bf3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa11f9676d168017ee7e555&taste=0&supportDLTaste=0&mode=1&tr=manual&s=50a712be17cafab8602baea984e28348",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
