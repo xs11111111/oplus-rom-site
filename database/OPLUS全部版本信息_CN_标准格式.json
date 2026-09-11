@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-10 23:40:19",
+ "生成时间": "2026-09-11 23:48:25",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102352,6 +102352,76 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=1b68eab4c8242572d65382f894602209&p=a6c78fdd375d88883fce88a7459738679f72fde21f6554f3d6b803ba932c0497e2b66289e77a3672bf3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa11f9676d168017ee7e555&taste=0&supportDLTaste=0&mode=1&tr=manual&s=50a712be17cafab8602baea984e28348",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 Pro",
+   "型号": "PLN110",
+   "类型": "卡刷包",
+   "版本": "PLN110_16.0.5.1201(CN01)",
+   "OTA版本": "PLN110_11.C.24_1240_202608221921",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=277608211af9e0b06575abb2900f8690&p=a6c78fdd375d88883dce88f942ca6737c379ace14e6e54f68dbe00be9e2e5096bfea33d9e07d352fbe3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa3c6e776d168017ee7e97a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=9b7e78efe27469e8cc68eef3790651f1",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Neo7 SE",
+   "型号": "RMX5080",
+   "类型": "卡刷包",
+   "版本": "RMX5080_16.0.10.500(CN01)",
+   "OTA版本": "RMX5080_11.C.56_1560_202608110042",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=e2fc305f01d076d23645685176ac9a35&p=a6c78fdd375d888831cedffd44cc6437c570fcb74d6454a480b65aea9720059be8ee30ddb2796123b469d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa35dc492ce7c01836a605f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=013dd3befb42a9e01edb9f26b8492b57",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Neo8",
+   "型号": "RMX8899",
+   "类型": "卡刷包",
+   "版本": "RMX8899_16.0.10.500(CN01)",
+   "OTA版本": "RMX8899_11.A.41_0410_202608102006",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=f9942c933f6835567eb9ec54d5f3a3e7&p=a6c78fdd375d888b38ce8bad44cd34619376a8e14d6354a381be5ab8972159c7efbb30dce02d372ebf3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa3c24376d168017ee7e96d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8e67e85b287ae6f83ad3519955c7a2a0",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V60",
+   "型号": "RMX3995",
+   "类型": "卡刷包",
+   "版本": "RMX3995_16.0.5.1210(CN01)",
+   "OTA版本": "RMX3995_11.F.80_2800_202608172148",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=f7b1401b034fc04404d4cfe43cc00bb3&p=a6c78fdd375d888b31ce8ea8149a65609577a8e6186554ff82be03bc952057c4bfb931d9b3783221b432d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa29cd676d168017ee7e7cf&taste=0&supportDLTaste=0&mode=1&tr=manual&s=01d51e0215dccedcac983081fbdab3a8",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V60s",
+   "型号": "RMX3996",
+   "类型": "卡刷包",
+   "版本": "RMX3996_16.0.5.1210(CN01)",
+   "OTA版本": "RMX3996_11.F.80_2800_202608172151",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=c266958d5190dd7148fcdb5a0a161ede&p=a6c78fdd375d888b31ce8eaf459f33669271fce74e3054f186b95ab8c02956c4ecec36dbb22b3976b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa29cd676d168017ee7e7d0&taste=0&supportDLTaste=0&mode=1&tr=manual&s=788cd119848da98f9a49832ddbca0822",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
