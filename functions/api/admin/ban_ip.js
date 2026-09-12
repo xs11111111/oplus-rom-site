@@ -5,6 +5,7 @@ const BAN_TTL = 7 * 24 * 3600;
 
 export async function onRequestPost({ request, env }) {
   const body = await readBody(request);
+
   const admin = await verifyAdmin(env, body.admin_user, body.admin_token);
   if (!admin) return json(403, { ok: false, error: '管理员验证失败' });
   const ip = String(body.ip || '').trim();
