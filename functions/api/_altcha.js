@@ -58,7 +58,7 @@ export async function verifySolution(env, payloadB64) {
     if (p.expires && Date.now() > Number(p.expires)) return { ok: false, error: '验证已过期，请重新验证' };
     const calc = await sha256Hex(String(p.salt || '') + String(p.number));
     if (calc !== String(p.challenge || '')) return { ok: false, error: '解答错误' };
-    return { ok: true, challenge: String(p.challenge || '') };
+    return { ok: true, challenge: String(p.challenge || ''), salt: String(p.salt || '') };
   } catch (e) {
     return { ok: false, error: '验证数据解析失败' };
   }
