@@ -37,6 +37,104 @@ export class SessionDO {
     const st = this.ctx.storage;
 
     // ---- 下载签发 / 消费 / 限额（存 DO SQLite，不依赖 KV 写入，避免 KV put 每日限额）----
+    // ---- 人机验证挑战状态（服务端一次性 + 来源绑定 + 短时效）----
+    //   alt:<salt> = { ip: <ipHash>, exp, used }
+    if (action === 'altcha_issue') {
+      const salt = String(body.salt || '');
+      const ip = String(body.ip || '');
+      const exp = parseInt(body.exp || '0', 10);
+      if (!salt) return Response.json({ ok: false, error: 'salt 缺失' });
+      await st.put('alt:' + salt, { ip, exp, used: false });
+      return Response.json({ ok: true });
+    }
+
+    if (action === 'altcha_check') {
+      const salt = String(body.salt || '');
+      const ip = String(body.ip || '');
+      const consume = body.consume === true;
+      if (!salt) return Response.json({ ok: false, error: 'salt 缺失' });
+      const rec = await st.get('alt:' + salt);
+      if (!rec) return Response.json({ ok: false, error: 'challenge 未签发或已失效' });
+      if (rec.exp && Date.now() > rec.exp) {
+        await st.delete('alt:' + salt);
+        return Response.json({ ok: false, error: '验证已过期，请重新验证' });
+      }
+      if (rec.ip && ip && rec.ip !== ip) {
+        return Response.json({ ok: false, error: '验证与请求来源不一致' });
+      }
+      if (rec.used && consume) return Response.json({ ok: false, error: '验证已使用，请重新验证' });
+      if (consume) {
+        rec.used = true;
+        await st.put('alt:' + salt, rec);
+      }
+      return Response.json({ ok: true });
+    }
+
+    // ---- 审计日志（登录/封禁/增删改密/异常查询等，仅保留最近 500 条）----
+    if (action === 'audit') {
+      let list = (await st.get('audit')) || [];
+      if (!Array.isArray(list)) list = [];
+      list.unshift({
+        ts: Date.now(),
+        kind: String(body.kind || ''),
+        username: String(body.username || ''),
+        ip: String(body.ip || ''),
+        detail: String(body.detail || '').slice(0, 300),
+      });
+      if (list.length > 500) list.length = 500;
+      await st.put('audit', list);
+      return Response.json({ ok: true });
+    }
+
+    if (action === 'audit_list') {
+      const list = (await st.get('audit')) || [];
+      return Response.json({ ok: true, list: Array.isArray(list) ? list : [] });
+    }
+
+    // ---- 超限自动封禁（IP 维度的"拒绝访问"状态）----
+    //   ab:<ip> = { until, strikes, reason }
+    if (action === 'autoban_set') {
+      const ip = String(body.ip || '');
+      if (!ip) return Response.json({ ok: false });
+      const prev = (await st.get('ab:' + ip)) || { strikes: 0 };
+      const strikes = (prev.strikes || 0) + 1;
+      // 阶梯封禁：1 次 10 分钟 → 2 次 1 小时 → 3 次及以上 24 小时
+      const mins = strikes <= 1 ? 10 : strikes === 2 ? 60 : 1440;
+      const rec = { until: Date.now() + mins * 60000, strikes, reason: String(body.reason || '请求次数超限') };
+      await st.put('ab:' + ip, rec);
+      return Response.json({ ok: true, minutes: mins, strikes, until: rec.until });
+    }
+
+    if (action === 'autoban_get') {
+      const ip = String(body.ip || '');
+      if (!ip) return Response.json({ ok: true, banned: false });
+      const rec = await st.get('ab:' + ip);
+      if (!rec) return Response.json({ ok: true, banned: false });
+      if (rec.until && Date.now() > rec.until) {
+        await st.delete('ab:' + ip);
+        return Response.json({ ok: true, banned: false });
+      }
+      return Response.json({ ok: true, banned: true, until: rec.until, reason: rec.reason, strikes: rec.strikes });
+    }
+
+    if (action === 'autoban_clear') {
+      const ip = String(body.ip || '');
+      if (ip) await st.delete('ab:' + ip);
+      return Response.json({ ok: true });
+    }
+
+    if (action === 'autoban_list') {
+      const out = [];
+      const entries = await st.list({ prefix: 'ab:', limit: 500 });
+      for (const kv of entries.keys) {
+        const rec = await st.get(kv.name);
+        if (!rec) continue;
+        if (rec.until && Date.now() > rec.until) { await st.delete(kv.name); continue; }
+        out.push({ ip: kv.name.slice(3), until: rec.until, reason: rec.reason, strikes: rec.strikes });
+      }
+      return Response.json({ ok: true, list: out });
+    }
+
     // ---- 最近请求 IP（后台查看/封禁用）：存 DO，避免每次请求写 KV 耗光日额度 ----
     if (action === 'reqip_add') {
       const ip = String(body.ip || '').trim();
