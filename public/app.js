@@ -163,13 +163,14 @@
   }
   // 去掉前导型号前缀（OPD2101_ / PEEM00_ / PGFM10_ / PHK110_ / PJD110_ ...）
   function stripModelPrefix(s) {
-    // 支持 OPD2101_ / PHK110_ / PEEM00_ / PEEM00FLU_ / PEEM00T_ 等变体
-    return String(s || "").replace(/^[A-Z]{2,6}\d{2,5}[A-Z]{0,4}[_-]/, "");
+    // 支持 OPD2101_ / PHK110_ / PEEM00_ / PEEM00FLU_ / PGP110Ovt_ 等变体（大小写不敏感）
+    return String(s || "").replace(/^[A-Za-z]{2,6}\d{2,5}[A-Za-z]{0,5}[_-]/, "");
   }
   // 识别型号变体（FLU = 摄影师版）
   function variantOf(rec) {
     var s = (String((rec && rec["版本"]) || "") + "|" + String((rec && rec["OTA版本"]) || "")).toUpperCase();
-    if (/[A-Z]{2,6}\d{2,5}FLU/.test(s) || /_FLU|FLU_/.test(s)) return "FLU";
+    if (/[A-Z]{2,6}\d{2,5}FLU/.test(s) || /_FLU|FLU_/.test(s)) return "FLU";        // 摄影师版
+    if (/[A-Z]{2,6}\d{2,5}OVT/.test(s) || /_OVT|OVT_/.test(s)) return "OVT";        // 定制版（CN01Mxxx）
     return "";
   }
   // 规范化 key：去掉型号前缀/日期后缀/(CN01)，但**保留变体标识**（避免把不同变体合并）
@@ -240,13 +241,16 @@
     }
     groups.sort(function (a, b) {
       var ra = verRank(a), rb = verRank(b);
-      for (var i = 0; i < 3; i++) {
+      var nseg = Math.max(ra.length, rb.length);
+      for (var i = 0; i < nseg; i++) {
         if ((ra[i] || 0) !== (rb[i] || 0)) return (rb[i] || 0) - (ra[i] || 0);
       }
-      // 同一版本号：标准版在前，摄影师版在后
-      var fa = variantOf(a[0]) === "FLU" ? 1 : 0;
-      var fb = variantOf(b[0]) === "FLU" ? 1 : 0;
-      return fa - fb;
+      // 同一版本号排序：标准版 → 定制版(Ovt) → 摄影师版(FLU)
+      function vorder(g) {
+        var v = variantOf(g[0]);
+        return v === "OVT" ? 1 : v === "FLU" ? 2 : 0;
+      }
+      return vorder(a) - vorder(b);
     });
 
     groups.forEach(function (g) {
@@ -279,12 +283,11 @@
       var variant = "";
       var vv = variantOf(g[0]);
       var bk = baseVerKey(g[0]["版本"]);
-      var hasBoth = false;
-      if (variantMap[bk]) {
-        hasBoth = variantMap[bk].FLU === true && variantMap[bk].STD === true;
-      }
+      var vm = variantMap[bk] || {};
+      var others = Object.keys(vm).filter(function (k) { return k !== (vv || "STD"); });
       if (vv === "FLU") variant = "摄影师版";
-      else if (hasBoth) variant = "标准版";
+      else if (vv === "OVT") variant = "定制版";
+      else if (others.length) variant = "标准版";
 
       el.innerHTML = '<div class="vi-name">' + esc(main) +
                        (variant ? '<span class="vi-tag">' + esc(variant) + '</span>' : "") +
