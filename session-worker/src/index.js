@@ -37,6 +37,25 @@ export class SessionDO {
     const st = this.ctx.storage;
 
     // ---- 下载签发 / 消费 / 限额（存 DO SQLite，不依赖 KV 写入，避免 KV put 每日限额）----
+    // ---- 最近请求 IP（后台查看/封禁用）：存 DO，避免每次请求写 KV 耗光日额度 ----
+    if (action === 'reqip_add') {
+      const ip = String(body.ip || '').trim();
+      if (!ip) return Response.json({ ok: false });
+      let list = (await st.get('reqips')) || [];
+      if (!Array.isArray(list)) list = [];
+      const idx = list.findIndex((x) => x && x.ip === ip);
+      if (idx >= 0) list.splice(idx, 1);
+      list.unshift({ ip, t: Date.now() });
+      if (list.length > 100) list.length = 100;
+      await st.put('reqips', list);
+      return Response.json({ ok: true });
+    }
+
+    if (action === 'reqip_list') {
+      const list = (await st.get('reqips')) || [];
+      return Response.json({ ok: true, list: Array.isArray(list) ? list : [] });
+    }
+
     // ---- 限流计数（小时/分钟窗口，存 DO SQLite，不消耗 KV put 额度）----
     if (action === 'rate') {
       const key = String(body.key || '');
