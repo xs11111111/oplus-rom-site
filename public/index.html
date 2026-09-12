@@ -4,8 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>OPLUS ROM 查询 · OPPO / 一加 / 真我 国行固件版本库</title>
-  <meta name="description" content="OPPO、一加、真我国行 ROM 卡刷/线刷版本链接查询（登录后按型号+版本获取链接）。">
+  <meta name="description" content="OPPO、一加、真我国行 ROM 卡刷/线刷版本链接查询（免登录，人机验证后按型号+版本获取下载链接）。">
   <link rel="stylesheet" href="style.css">
+  <script type="module" src="vendor/altcha.min.js"></script>
 </head>
 <body>
   <header class="top">
@@ -13,70 +14,45 @@
       <h1>OPLUS ROM 查询</h1>
       <p class="sub">OPPO · 一加 · 真我 国行固件版本库（卡刷 / 线刷），数据每天自动更新</p>
       <p class="meta" id="updatedAt">数据加载中…</p>
-      <div style="margin-top:10px">
-        <button class="btn" id="loginToggle">登 录</button>
-        <span class="meta" id="loginState" style="margin-left:10px"></span>
-      </div>
     </div>
   </header>
 
-  <main class="wrap">
-    <section id="stepBrand" class="step">
-      <h2><span class="num">1</span>选择品牌</h2>
-      <div id="brandList" class="brand-list"><div class="loading">加载中…</div></div>
-    </section>
-
-    <section id="stepModel" class="step hidden">
-      <h2><span class="num">2</span>选择机型</h2>
-      <p class="crumb" id="crumbModel"></p>
-      <input id="modelSearch" type="search" class="big-input"
-             placeholder="输入机型或型号搜索，如：一加 13、PJZ110"
-             autocomplete="off" spellcheck="false">
-      <div id="modelResults" class="model-results"></div>
-    </section>
-
-    <section id="stepType" class="step hidden">
-      <h2><span class="num">3</span>选择包类型</h2>
-      <p class="crumb" id="crumbType"></p>
-      <div id="typeList" class="type-list"></div>
-    </section>
-
-    <section id="stepVersion" class="step hidden">
-      <h2><span class="num">4</span>选择版本</h2>
-      <p class="crumb" id="crumbVersion"></p>
-      <select id="versionSelect" class="big-select">
-        <option value="">请选择版本…</option>
-      </select>
-      <div style="margin-top:14px">
-        <button class="btn primary" id="getLinkBtn">获取下载链接</button>
+  <main class="wrap layout">
+    <!-- 左侧：品牌（最上方）+ 该品牌全部机型（竖直向下） -->
+    <aside class="sidebar">
+      <div class="side-block">
+        <div class="side-title"><span>品牌</span></div>
+        <div id="brandList" class="brand-col"><div class="loading">加载中…</div></div>
       </div>
+      <div class="side-block side-grow">
+        <div class="side-title"><span>机型</span><span id="modelCount" class="side-count"></span></div>
+        <input id="modelSearch" type="search" class="side-search"
+               placeholder="搜索机型 / 型号，如：一加 13、PJZ110"
+               autocomplete="off" spellcheck="false">
+        <div id="modelList" class="model-col"><div class="loading">请先选择品牌</div></div>
+      </div>
+    </aside>
+
+    <!-- 右侧：人机验证 + 版本列表（双击版本查看下载链接） -->
+    <section class="content">
+      <div class="content-head" id="contentHead">请在左侧选择机型</div>
+      <div class="captcha-box" id="captchaBox">
+        <altcha-widget id="captcha"
+                       challengeurl="/api/altcha/challenge"
+                       verifyurl="/api/altcha/verify"
+                       hidefooter></altcha-widget>
+        <span class="captcha-state" id="captchaState">首次查询前请完成人机验证（点击开始验证）</span>
+      </div>
+      <div id="versionList" class="version-col"></div>
+      <div id="detailPanel" class="detail-wrap hidden"></div>
     </section>
-
-    <section id="detail" class="step hidden">
-      <h2><span class="num">5</span>下载链接</h2>
-      <div id="detailList"></div>
-    </section>
-
-    <footer class="foot">
-
-      <p id="footBrands"></p>
-    </footer>
   </main>
 
-  <!-- 登录弹窗 -->
-  <div id="loginModal" class="hidden" style="position:fixed;inset:0;background:rgba(10,14,24,.55);z-index:99;display:flex;align-items:center;justify-content:center">
-    <div class="card" style="width:340px;padding:22px">
-      <h2 style="font-size:16px;margin-bottom:14px">登录后获取下载链接</h2>
-      <input id="loginUser" class="big-input" placeholder="账号" autocomplete="username" style="margin-bottom:10px">
-      <input id="loginPass" type="password" class="big-input" placeholder="密码" autocomplete="current-password" style="margin-bottom:10px">
-      <div style="color:var(--muted);font-size:12px;margin-bottom:12px">提示：同一账号同时只能一台设备在线，登录网页会把 ROOT 工具踢下线。</div>
-      <div style="display:flex;gap:10px">
-        <button class="btn primary" id="loginOk" style="flex:1">登 录</button>
-        <button class="btn" id="loginCancel">取 消</button>
-      </div>
-      <div id="loginMsg" style="color:#e5484d;font-size:12px;margin-top:10px"></div>
+  <footer class="foot">
+    <div class="wrap">
+      <p id="footBrands"></p>
     </div>
-  </div>
+  </footer>
 
   <div id="toast" class="toast hidden"></div>
   <script src="app.js"></script>
