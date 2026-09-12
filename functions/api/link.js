@@ -119,15 +119,51 @@ export async function onRequestPost({ request, env }) {
   if (ban) return json(403, { ok: false, banned: true, error: '设备或网络已被禁止' });
   await migrateLegacy(env);
 
-  // 人机验证（ALTCHA 开源 PoW）：必须携带服务端签发的有效解答
-  const altcha = String(body.altcha || '').trim();
-  if (!altcha) {
-    return json(403, { ok: false, needCaptcha: true, error: '请先完成人机验证' });
-  }
-  const vres = await verifySolution(env, altcha);
-  if (!vres.ok) {
-    return json(403, { ok: false, needCaptcha: true, error: '人机验证失败：' + vres.error });
-  }
+  // 调用来源：
+  //   tool = ROOT 工具（必须携带有效登录令牌，且该工具会话在线）
+  //   其它 = 网站页面（免登录，但必须通过 ALTCHA 人机验证）
+  const clientTag = String(body.client || request.headers.get('X-Client') || '').trim().toLowerCase();
+  const isTool = clientTag === 'tool';
+
+  // 登录用户名（工具来源才有值）；限速与测试账号放宽都用它
+  let name = '';
+  let u = null;
+
+  if (isTool) {
+    const tk = String(body.token || '').trim();
+    if (!tk) {
+      return json(401, { ok: false, needLogin: true, error: '请先登录 ROOT 工具后再查询' });
+    }
+    let valid = false, kicked = false, uname = '';
+    try {
+      const sid = env.SESSION.idFromName('global');
+      const stub = env.SESSION.get(sid);
+      const resp = await stub.fetch('https://session/do?action=verify', {
+        method: 'POST',
+        body: JSON.stringify({ token: tk, device: machine }),
+      });
+      const d = await resp.json();
+      valid = d.valid === true;
+      kicked = d.kicked === true;
+      uname = String(d.username || '');
+    } catch (e) { /* DO 不可用时按无效处理 */ }
+    if (kicked) return json(403, { ok: false, kicked: true, error: '账号已在其他设备登录，本机登录已关闭' });
+    if (!valid) return json(401, { ok: false, needLogin: true, error: '登录状态无效或已过期，请重新登录 ROOT 工具' });
+    name = uname;
+    u = await getUser(env, uname);
+    if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+    // 工具来源：已通过登录校验，不再要求人机验证
+  } else {
+
+    // 网站来源：必须通过 ALTCHA 人机验证
+    const altcha = String(body.altcha || '').trim();
+    if (!altcha) {
+      return json(403, { ok: false, needCaptcha: true, error: '请先完成人机验证' });
+    }
+    const vres = await verifySolution(env, altcha);
+    if (!vres.ok) {
+      return json(403, { ok: false, needCaptcha: true, error: '人机验证失败：' + vres.error });
+    }
   // 一次性使用：同一解答只能换取一次链接（每次查询都必须重新做验证）
   try {
     const id = env.SESSION.idFromName('global');
@@ -146,32 +182,9 @@ export async function onRequestPost({ request, env }) {
     }
   } catch (e) { /* DO 不可用时放行，由限流兜底 */ }
 
-  // 免登录开放查询：不带 token 也允许（按 IP 限速）；
-  // 带 token 时仍走强一致会话校验，享受更宽松的用户级限速。
-  let name = '';
-  let u = null;
-  if (token) {
-    let valid = false;
-    let kicked = false;
-    try {
-      const id = env.SESSION.idFromName('global');
-      const stub = env.SESSION.get(id);
-      const resp = await stub.fetch('https://session/do?action=verify', {
-        method: 'POST',
-        body: JSON.stringify({ token, device: machine }),
-      });
-      const data = await resp.json();
-      valid = data.valid === true;
-      kicked = data.kicked === true;
-      name = String(data.username || '');
-    } catch (e) { /* DO 不可用时按令牌无效处理 */ }
-    if (kicked) return json(403, { ok: false, kicked: true, error: '账号已在其他设备登录，本机登录已关闭' });
-    if (!valid) return json(401, { ok: false, error: '登录已失效，请重新登录' });
-    u = await getUser(env, name);
-    if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
   }
 
-  // 限速：登录用户按用户维度（测试账号放宽），匿名按 IP 维度
+  // 限速：登录用户（工具来源）按用户维度，匿名（网站）按 IP 维度
   const userRateLimit = (u && u.is_test) ? 1000 : RATE_USER_LIMIT;
   if (name && !(await checkRate(env, 'u:' + name, userRateLimit))) {
     return json(429, { ok: false, error: '请求过于频繁，请稍后再试（每账号每小时 30 条）' });
