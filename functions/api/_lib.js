@@ -10,11 +10,10 @@ export function json(status, obj) {
   return new Response(JSON.stringify(obj), {
     status,
     headers: {
+      // 站点与接口同源，无需 CORS；不再下发通配来源，避免被任意网站跨站调用
       'Content-Type': 'application/json; charset=utf-8',
-      'Access-Control-Allow-Origin': '*',
-      'Access-Control-Allow-Methods': 'POST, GET, OPTIONS',
-      'Access-Control-Allow-Headers': 'Content-Type, Authorization',
       'Cache-Control': 'no-store',
+      'X-Content-Type-Options': 'nosniff',
     },
   });
 }
@@ -45,6 +44,55 @@ export async function saveUsers(env, users) {
 // ---------- 新版：每用户独立 KV 键（避免整表读改写互相覆盖） ----------
 export function userKey(name) {
   return USER_PREFIX + encodeURIComponent(name);
+}
+
+// ---------- Durable Object 调用助手（会话 / 限流 / 挑战状态 / 审计 / 自动封禁） ----------
+export async function doCall(env, action, body) {
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=' + action, {
+      method: 'POST',
+      body: JSON.stringify(body || {}),
+    });
+    return await resp.json();
+  } catch (e) {
+    return { ok: false, error: String((e && e.message) || e) };
+  }
+}
+
+export async function sha256Hex(str) {
+  const d = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(String(str)));
+  return Array.from(new Uint8Array(d), (b) => b.toString(16).padStart(2, '0')).join('');
+}
+
+/// 审计日志（写 DO，失败不影响主流程）
+export async function auditLog(env, kind, username, ip, detail) {
+  try { await doCall(env, 'audit', { kind, username, ip, detail }); } catch (e) { }
+}
+
+/// 自动封禁：查询某 IP 是否处于"拒绝访问"状态
+export async function autoBanGet(env, ip) {
+  if (!ip) return null;
+  const r = await doCall(env, 'autoban_get', { ip });
+  return (r && r.banned) ? r : null;
+}
+
+/// 自动封禁：触发封禁（阶梯：10 分钟 → 1 小时 → 24 小时）
+export async function autoBanSet(env, ip, reason) {
+  if (!ip) return null;
+  const r = await doCall(env, 'autoban_set', { ip, reason });
+  if (r && r.ok) { try { await auditLog(env, 'autoban', '', ip, `${reason}（${r.minutes} 分钟，第 ${r.strikes} 次）`); } catch (e) { } }
+  return r;
+}
+
+/// 通用请求限流：超限即自动封禁该来源（返回 false 表示应拒绝）
+export async function guardRate(env, ip, kind, limit, windowSec) {
+  if (!ip) return true;
+  const r = await doCall(env, 'rate', { key: kind + ':' + ip, limit, windowSec });
+  if (r && r.ok === true) return true;
+  await autoBanSet(env, ip, `${kind} 请求次数超限（${limit} 次/${windowSec >= 3600 ? (windowSec / 3600) + ' 小时' : (windowSec / 60) + ' 分钟'}）`);
+  return false;
 }
 
 // ---------- D1（结构化数据，避免 KV 每日 1000 次 put 限额） ----------
@@ -274,6 +322,75 @@ export async function clearFails(env, ip, machine) {
   if (machine) await env.USERS_KV.delete('fail:mac:' + machine);
 }
 
+// ---------- 令牌哈希（数据库只存哈希，泄露也无法直接使用） ----------
+export async function hashToken(token) {
+  if (!token) return '';
+  return await sha256Hex('xsroot-tok|' + String(token));
+}
+
+/// 账号维度锁定（与 IP 解耦，防"换 IP 继续爆破"） ----------
+export const ACC_FAIL_LIMIT = 5;            // 账号连续失败 5 次
+export const ACC_LOCK_MS = 15 * 60 * 1000;  // 锁定 15 分钟
+
+/// 读取账号失败记录（D1 fails 表，kind='acc'）
+export async function getAccFail(env, username) {
+  const name = String(username || '').trim().toLowerCase();
+  if (!name) return { count: 0, updated: 0 };
+  const d = db(env);
+  if (d) {
+    try {
+      const row = await d.prepare("SELECT count, updated FROM fails WHERE kind = 'acc' AND value = ?").bind(name).first();
+      return { count: (row && row.count) || 0, updated: (row && row.updated) || 0 };
+    } catch (e) { /* 回退 */ }
+  }
+  try {
+    const raw = await env.USERS_KV.get('fail:acc:' + name);
+    return { count: parseInt(raw || '0', 10) || 0, updated: 0 };
+  } catch (e) { return { count: 0, updated: 0 }; }
+}
+
+/// 账号是否处于锁定期
+export async function accountLocked(env, username) {
+  const f = await getAccFail(env, username);
+  if (f.count < ACC_FAIL_LIMIT) return null;
+  if (!f.updated || Date.now() - f.updated > ACC_LOCK_MS) return null;   // 已过期
+  return { until: f.updated + ACC_LOCK_MS, count: f.count };
+}
+
+/// 记一次账号失败
+export async function registerAccFail(env, username) {
+  const name = String(username || '').trim().toLowerCase();
+  if (!name) return;
+  const d = db(env);
+  if (d) {
+    try {
+      const row = await d.prepare("SELECT count FROM fails WHERE kind = 'acc' AND value = ?").bind(name).first();
+      const cur = ((row && row.count) || 0) + 1;
+      await d.prepare(
+        "INSERT INTO fails (kind, value, count, updated) VALUES ('acc', ?, ?, ?) " +
+        "ON CONFLICT(kind, value) DO UPDATE SET count = excluded.count, updated = excluded.updated"
+      ).bind(name, cur, Date.now()).run();
+      return;
+    } catch (e) { /* 回退 */ }
+  }
+  try {
+    const key = 'fail:acc:' + name;
+    const cur = parseInt(await env.USERS_KV.get(key) || '0', 10) + 1;
+    await env.USERS_KV.put(key, String(cur), { expirationTtl: 3600 });
+  } catch (e) { }
+}
+
+/// 登录成功后清空账号失败计数
+export async function clearAccFail(env, username) {
+  const name = String(username || '').trim().toLowerCase();
+  if (!name) return;
+  const d = db(env);
+  if (d) {
+    try { await d.prepare("DELETE FROM fails WHERE kind = 'acc' AND value = ?").bind(name).run(); } catch (e) { }
+  }
+  try { await env.USERS_KV.delete('fail:acc:' + name); } catch (e) { }
+}
+
 /// 封禁写入（D1 优先，KV 回退）
 export async function putBan(env, kind, value, reason, ttlSec) {
   const expires = ttlSec ? Date.now() + ttlSec * 1000 : null;
@@ -387,18 +504,21 @@ export function nameOfToken(users, token) {
   return null;
 }
 
-export function isAdminOf(users, adminUser, adminToken) {
+export function isAdminOf(users, adminUser, adminToken, tokenHash) {
   if (!adminUser || !adminToken) return false;
   const u = users[adminUser];
   if (!u || !u.is_admin || !u.token || u.banned) return false;   // 被封禁的管理员立即失去权限
-  return u.token === adminToken && (u.token_expires || 0) >= now();
+  // 库中存的是令牌哈希；兼容旧数据（明文）
+  const match = tokenHash ? (u.token === tokenHash) : (u.token === adminToken);
+  return match && (u.token_expires || 0) >= now();
 }
 
 /// 管理员强校验：KV 令牌匹配 + Durable Object 会话有效（防止 token 泄露后异地直接接管后台）
 /// 后台网页登录的 device 固定为 web-admin-<用户名>，与工具（机器码）互斥。
 export async function verifyAdmin(env, adminUser, adminToken) {
   const u = await getUser(env, adminUser);
-  if (!isAdminOf({ [adminUser]: u }, adminUser, adminToken)) return null;
+  const tokenHash = await hashToken(adminToken);
+  if (!isAdminOf({ [adminUser]: u }, adminUser, adminToken, tokenHash)) return null;
   try {
     const id = env.SESSION.idFromName('global');
     const stub = env.SESSION.get(id);
