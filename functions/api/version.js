@@ -1,24 +1,17 @@
-// 客户端版本强制更新检查：返回服务器当前要求的最新版本号。
-// 发布新版流程：更新 DEFAULT_VERSION -> 重新部署 -> 旧版客户端启动即提示"请更新"。
-// 也可通过 KV 键 xsroot_version 覆盖（后台/手动设置），优先级高于默认常量。
-const DEFAULT_VERSION = "1.0.2";
+// GET /api/version —— 客户端（含未登录的启动检查）查询最新版本号
+// 安全处理：不再无限制暴露；同一来源每小时最多查询 20 次，超限自动封禁
+import { json, clientIp, guardRate } from './_lib.js';
 
-const HEADERS = {
-  "Content-Type": "application/json; charset=utf-8",
-  "Cache-Control": "no-store",
-  "Access-Control-Allow-Origin": "*",
-};
-
-export async function onRequestGet({ env }) {
-  try {
-    const stored = await env.USERS_KV.get("xsroot_version");
-    const version = (stored && stored.trim()) || DEFAULT_VERSION;
-    return new Response(JSON.stringify({ ok: true, version }), { status: 200, headers: HEADERS });
-  } catch (e) {
-    return new Response(JSON.stringify({ ok: true, version }), { status: 200, headers: HEADERS });
+export async function onRequestGet({ request, env }) {
+  const ip = clientIp(request);
+  if (ip && !(await guardRate(env, ip, 'version', 20, 3600))) {
+    return json(403, { ok: false, banned: true, error: '访问被拒绝：请求过于频繁' });
   }
+  let version = '1.0.0';
+  try { version = (await env.USERS_KV.get('xsroot_version')) || version; } catch (e) { }
+  return json(200, { ok: true, version });
 }
 
 export async function onRequestOptions() {
-  return new Response(null, { status: 204, headers: HEADERS });
+  return json(204, {});
 }
