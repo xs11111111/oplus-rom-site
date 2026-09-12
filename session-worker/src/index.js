@@ -37,6 +37,32 @@ export class SessionDO {
     const st = this.ctx.storage;
 
     // ---- 下载签发 / 消费 / 限额（存 DO SQLite，不依赖 KV 写入，避免 KV put 每日限额）----
+    // ---- 限流计数（小时/分钟窗口，存 DO SQLite，不消耗 KV put 额度）----
+    if (action === 'rate') {
+      const key = String(body.key || '');
+      const limit = parseInt(body.limit || '0', 10) || 0;
+      const windowSec = parseInt(body.windowSec || '3600', 10) || 3600;
+      if (!key) return Response.json({ ok: false, error: 'key 缺失' });
+      const bucket = Math.floor(Date.now() / (windowSec * 1000));
+      const k = 'rl:' + key + ':' + bucket;
+      const cur = parseInt((await st.get(k)) || '0', 10);
+      if (cur >= limit) return Response.json({ ok: false, count: cur, limit });
+      const next = cur + 1;
+      await st.put(k, String(next));
+      return Response.json({ ok: true, count: next, limit });
+    }
+
+    // ---- 人机验证（ALTCHA）challenge 重放防重：记录已用过的 challenge ----
+    if (action === 'altcha_use') {
+      const ch = String(body.challenge || '');
+      if (!ch) return Response.json({ ok: false, error: 'challenge 缺失' });
+      const k = 'alt:' + ch;
+      const used = await st.get(k);
+      if (used) return Response.json({ ok: false, reused: true });
+      await st.put(k, String(Date.now()));
+      return Response.json({ ok: true });
+    }
+
     if (action === 'dl_issue') {
       const user = String(body.user || '').trim();
       const ip = String(body.ip || '').trim();
