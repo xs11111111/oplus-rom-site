@@ -83,8 +83,10 @@ jobs:
 
       - name: Commit & push
         run: |
-          git config user.name "ota-bot"
-          git config user.email "ota-bot@users.noreply.github.com"
+          # 提交身份使用仓库所有者（GitHub noreply 邮箱），
+          # 否则 Vercel Hobby 会判定"提交者非团队成员"而拒绝自动部署
+          git config user.name "xs807"
+          git config user.email "206671780+xs807@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then
             echo "无变化，跳过提交"
