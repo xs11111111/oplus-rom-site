@@ -1,5 +1,5 @@
 // POST /api/admin/delete —— 管理员删除账户（不能删除自己）
-import { json, readBody, getUser, verifyAdmin, migrateLegacy } from '../_lib.js';
+import { json, readBody, getUser, verifyAdmin, migrateLegacy, deleteUser } from '../_lib.js';
 
 export async function onRequestPost({ request, env }) {
   const body = await readBody(request);
@@ -17,7 +17,7 @@ export async function onRequestPost({ request, env }) {
   if (target.is_admin && !admin.is_super) {
     return json(403, { ok: false, error: '仅超级管理员可删除管理员' });
   }
-  try { await env.USERS_KV.delete('u:' + encodeURIComponent(name)); } catch (e) { return json(503, { ok: false, error: '服务器存储繁忙（KV 每日写入额度已满），请稍后再试' }); }
+  await deleteUser(env, name);
   // 清除其会话（Durable Object）
   try {
     const id = env.SESSION.idFromName('global');
