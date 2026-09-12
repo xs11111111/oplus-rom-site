@@ -60,15 +60,15 @@ export async function onRequestPost({ request, env }) {
     const status = resp.status;
     const location = resp.headers.get("location") || "";
     if (status === 302 && location) {
-      return Response.json({ ok: true, status, location });
+      return Response.json({ ok: true, location });
     }
     if (status === 200) {
-      return Response.json({ ok: true, status, location: url });
+      return Response.json({ ok: true, location: url });
     }
-    return Response.json({ ok: false, status, error: "未返回重定向链接" });
+    return Response.json({ ok: false, error: "未获取到签名链接，请稍后重试" });
   } catch (e) {
     return Response.json(
-      { ok: false, error: String((e && e.message) || e) },
+      { ok: false, error: "获取签名链接失败，请稍后重试" },
       { status: 500 }
     );
   }
