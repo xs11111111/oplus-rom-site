@@ -4,16 +4,25 @@
 //         任一字段与任一候选版本串相等即命中；type 可限 卡刷包/线刷包。
 // 限流：每用户 30 次/分，每 IP 60 次/分。
 import { json, readBody, getUser, migrateLegacy, clientIp, getBan } from './_lib.js';
+import { verifySolution } from './_altcha.js';
 
-const RATE_USER_LIMIT = 30;
-const RATE_IP_LIMIT = 60;
+const RATE_USER_LIMIT = 30;      // 登录用户：每小时 30 条
+const RATE_IP_LIMIT = 30;        // 同一 IP：每小时最多 30 条（含匿名）
 async function checkRate(env, key, limit) {
-  const minute = Math.floor(Date.now() / 60000);
-  const k = 'rl:link:' + key + ':' + minute;
-  const cur = parseInt((await env.USERS_KV.get(k)) || '0', 10);
-  if (cur >= limit) return false;
-  await env.USERS_KV.put(k, String(cur + 1), { expirationTtl: 90 });
-  return true;
+  // 计数走 Durable Object（SQLite），避免消耗 KV 每日 put 额度
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=rate', {
+      method: 'POST',
+      body: JSON.stringify({ key: 'link:' + key, limit, windowSec: 3600 }),
+    });
+    const data = await resp.json();
+    return data.ok === true;
+  } catch (e) {
+    // DO 不可用时放行（避免误伤正常用户）
+    return true;
+  }
 }
 
 const KV_DB_ENC = 'xsroot_db_v1_enc';
@@ -102,7 +111,6 @@ export async function onRequestPost({ request, env }) {
     : [];
   const type = String(body.type || '').trim();
 
-  if (!token) return json(401, { ok: false, error: '登录已失效，请重新登录' });
   if (!model) return json(400, { ok: false, error: '缺少型号 model' });
   if (versions.length === 0) return json(400, { ok: false, error: '缺少版本 versions' });
 
@@ -111,34 +119,48 @@ export async function onRequestPost({ request, env }) {
   if (ban) return json(403, { ok: false, banned: true, error: '设备或网络已被禁止' });
   await migrateLegacy(env);
 
-  // 令牌校验：与 /api/verify 同一套强一致会话逻辑
-  let valid = false;
-  let kicked = false;
-  let name = '';
-  try {
-    const id = env.SESSION.idFromName('global');
-    const stub = env.SESSION.get(id);
-    const resp = await stub.fetch('https://session/do?action=verify', {
-      method: 'POST',
-      body: JSON.stringify({ token, device: machine }),
-    });
-    const data = await resp.json();
-    valid = data.valid === true;
-    kicked = data.kicked === true;
-    name = String(data.username || '');
-  } catch (e) { /* DO 不可用时按令牌无效处理 */ }
-  if (kicked) return json(403, { ok: false, kicked: true, error: '账号已在其他设备登录，本机登录已关闭' });
-  if (!valid) return json(401, { ok: false, error: '登录已失效，请重新登录' });
-  const u = await getUser(env, name);
-  if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+  // 人机验证（ALTCHA 开源 PoW）：必须携带服务端签发的有效解答
+  const altcha = String(body.altcha || '').trim();
+  if (!altcha) {
+    return json(403, { ok: false, needCaptcha: true, error: '请先完成人机验证' });
+  }
+  const vres = await verifySolution(env, altcha);
+  if (!vres.ok) {
+    return json(403, { ok: false, needCaptcha: true, error: '人机验证失败：' + vres.error });
+  }
 
-  // 限速
-  const userRateLimit = (u && u.is_test) ? 1000 : RATE_USER_LIMIT;   // 测试账号放宽
+  // 免登录开放查询：不带 token 也允许（按 IP 限速）；
+  // 带 token 时仍走强一致会话校验，享受更宽松的用户级限速。
+  let name = '';
+  let u = null;
+  if (token) {
+    let valid = false;
+    let kicked = false;
+    try {
+      const id = env.SESSION.idFromName('global');
+      const stub = env.SESSION.get(id);
+      const resp = await stub.fetch('https://session/do?action=verify', {
+        method: 'POST',
+        body: JSON.stringify({ token, device: machine }),
+      });
+      const data = await resp.json();
+      valid = data.valid === true;
+      kicked = data.kicked === true;
+      name = String(data.username || '');
+    } catch (e) { /* DO 不可用时按令牌无效处理 */ }
+    if (kicked) return json(403, { ok: false, kicked: true, error: '账号已在其他设备登录，本机登录已关闭' });
+    if (!valid) return json(401, { ok: false, error: '登录已失效，请重新登录' });
+    u = await getUser(env, name);
+    if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+  }
+
+  // 限速：登录用户按用户维度（测试账号放宽），匿名按 IP 维度
+  const userRateLimit = (u && u.is_test) ? 1000 : RATE_USER_LIMIT;
   if (name && !(await checkRate(env, 'u:' + name, userRateLimit))) {
-    return json(429, { ok: false, error: '请求过于频繁，请稍后再试（每用户每分钟 30 次）' });
+    return json(429, { ok: false, error: '请求过于频繁，请稍后再试（每账号每小时 30 条）' });
   }
   if (ip && !(await checkRate(env, 'ip:' + ip, RATE_IP_LIMIT))) {
-    return json(429, { ok: false, error: '请求过于频繁，请稍后再试（每 IP 每分钟 60 次）' });
+    return json(429, { ok: false, error: '同一 IP 每小时最多获取 30 条链接，请稍后再试' });
   }
 
   const text = await loadDbText(env);
