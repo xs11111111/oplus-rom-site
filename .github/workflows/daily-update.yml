@@ -47,20 +47,37 @@ jobs:
         run: |
           pip install -q cryptography
           python - <<'EOF'
-          import os, base64, urllib.request
+          import os, json, base64, urllib.request
           from cryptography.hazmat.primitives.ciphers.aead import AESGCM
           ns = "8f8892fd9545436c9c7b04f965c91db3"
           key = bytes.fromhex(os.environ["DB_ENC_KEY"])
-          data = open("database/OPLUS全部版本信息_CN_标准格式.json", encoding="utf-8-sig").read().encode("utf-8")
+          # OPLUS 主库 + 联想库合并后再上传（联想若不合并，网站能显示版本但查不到链接）
+          op = json.load(open("database/OPLUS全部版本信息_CN_标准格式.json", encoding="utf-8-sig"))
+          rows = op.get("结果", op) if isinstance(op, dict) else op
+          try:
+              ln = json.load(open("database/联想线刷_标准格式.json", encoding="utf-8-sig"))
+              lrows = ln.get("结果", ln) if isinstance(ln, dict) else ln
+              extra = [r for r in lrows if str(r.get("品牌") or "").strip() == "联想"]
+              rows = list(rows) + extra
+              print("merge lenovo:", len(extra), "-> total:", len(rows))
+          except Exception as e:
+              print("lenovo merge skipped:", e)
+          out = {
+              "生成时间": op.get("生成时间") if isinstance(op, dict) else "",
+              "说明": op.get("说明") if isinstance(op, dict) else "",
+              "结果": rows,
+          }
+          text = json.dumps(out, ensure_ascii=False)
+          data = text.encode("utf-8")
           nonce = os.urandom(12)
-          ct = AESGCM(key).encrypt(nonce, data, None)
-          b64 = base64.b64encode(nonce + ct).decode()
-          url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID']}/storage/kv/namespaces/{ns}/values/xsroot_db_v1_enc"
-          req = urllib.request.Request(url, data=b64.encode(), method="PUT")
-          req.add_header("Authorization", "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"])
-          req.add_header("Content-Type", "text/plain")
-          with urllib.request.urlopen(req, timeout=180) as r:
-              print("KV encrypted upload:", r.status)
+          b64 = base64.b64encode(nonce + AESGCM(key).encrypt(nonce, data, None)).decode()
+          for k, body in (("xsroot_db_v1_enc", b64), ("xsroot_db_v1", text)):
+              url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID']}/storage/kv/namespaces/{ns}/values/{k}"
+              req = urllib.request.Request(url, data=body.encode(), method="PUT")
+              req.add_header("Authorization", "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"])
+              req.add_header("Content-Type", "text/plain")
+              with urllib.request.urlopen(req, timeout=180) as r:
+                  print("KV upload", k, r.status)
           EOF
 
       - name: Deploy to EdgeOne Pages (国内)
