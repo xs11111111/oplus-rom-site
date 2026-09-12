@@ -8,18 +8,16 @@ export async function onRequest(context) {
     const url = new URL(request.url);
     if (url.pathname.startsWith('/api/')) {
       // 记录最近请求 IP（含未登录请求），后台可查看/封禁
+      // 存 Durable Object：不再每次请求写 KV（KV 免费版每天仅 1000 次 put）
       try {
         const ip = request.headers.get('CF-Connecting-IP') || '';
         if (ip) {
-          const rk = 'req_ips_v1';
-          const raw = await env.USERS_KV.get(rk);
-          let list = [];
-          try { list = JSON.parse(raw || '[]'); } catch (e) { /* 忽略损坏 */ }
-          const idx = list.findIndex(x => x.ip === ip);
-          if (idx >= 0) list.splice(idx, 1);
-          list.unshift({ ip, t: Date.now() });
-          if (list.length > 100) list.length = 100;
-          await env.USERS_KV.put(rk, JSON.stringify(list));
+          const id = env.SESSION.idFromName('global');
+          const stub = env.SESSION.get(id);
+          await stub.fetch('https://session/do?action=reqip_add', {
+            method: 'POST',
+            body: JSON.stringify({ ip }),
+          });
         }
       } catch (e) { /* 记录失败不影响请求 */ }
       const origin = request.headers.get('Origin') || '';
