@@ -1,5 +1,5 @@
 // POST /api/admin/list_bans —— 查看封禁名单（IP / 机器码）
-import { json, readBody, getUser, verifyAdmin, migrateLegacy } from '../_lib.js';
+import { json, readBody, getUser, verifyAdmin, migrateLegacy, listBans } from '../_lib.js';
 
 export async function onRequestPost({ request, env }) {
   const body = await readBody(request);
@@ -8,17 +8,8 @@ export async function onRequestPost({ request, env }) {
   if (!admin) {
     return json(403, { ok: false, error: '管理员验证失败' });
   }
-  const ips = [];
-  const macs = [];
-  let cursor;
-  do {
-    const page = await env.USERS_KV.list({ prefix: 'ban:', cursor });
-    for (const k of page.keys) {
-      const raw = await env.USERS_KV.get(k.name);
-      if (k.name.startsWith('ban:ip:')) ips.push({ ip: k.name.slice(7), reason: raw || '' });
-      if (k.name.startsWith('ban:mac:')) macs.push({ machine: k.name.slice(8), reason: raw || '' });
-    }
-    cursor = page.cursor;
-  } while (cursor);
+  const all = await listBans(env);
+  const ips = all.filter((b) => b.kind === 'ip').map((b) => ({ ip: b.value, reason: b.reason || '' }));
+  const macs = all.filter((b) => b.kind === 'mac').map((b) => ({ machine: b.value, reason: b.reason || '' }));
   return json(200, { ok: true, ips, macs });
 }
