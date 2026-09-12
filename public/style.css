@@ -467,3 +467,141 @@ main.wrap.layout { max-width: 1180px; }
 /* 条目尾部类型文字 */
 .version-item .vi-types { color: var(--muted); font-size: 12px; margin-left: 10px; }
 .version-item .vi-sub { justify-content: space-between; }
+
+/* ============ 品牌横向 + 机型靠左 ============ */
+.brand-row {
+  flex-direction: row;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.brand-row .brand-item {
+  flex: 0 1 auto;
+  padding: 6px 12px;
+  border-radius: 20px;
+}
+.brand-row .brand-item .bi-name { font-size: 14px; }
+.brand-row .brand-item .bi-stat {
+  font-size: 11px;
+  background: rgba(255,255,255,.08);
+  border-radius: 10px;
+  padding: 0 6px;
+  margin-left: 6px;
+}
+.model-col { align-items: flex-start; }
+.model-item {
+  width: 100%;
+  text-align: left;
+  padding-left: 6px;
+}
+.model-item .mi-name { text-align: left; }
+.model-item .mi-sub { text-align: left; }
+
+/* ============ 版本条目：尾部类型按钮 ============ */
+.version-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.version-item .vi-name { font-size: 14px; flex: 1 1 auto; min-width: 0; word-break: break-all; }
+.version-item .vi-types { display: flex; gap: 6px; flex: 0 0 auto; }
+.type-chip {
+  border: 1px solid var(--line);
+  background: var(--card2);
+  color: var(--text);
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 12.5px;
+  cursor: pointer;
+  transition: all .12s;
+  white-space: nowrap;
+}
+.type-chip:hover { border-color: var(--acc); background: rgba(79,124,255,.18); }
+.type-chip.flash { border-color: rgba(35,178,109,.55); color: #7ff0bb; }
+.type-chip.flash:hover { background: rgba(35,178,109,.2); }
+.type-chip.card { border-color: rgba(47,123,255,.55); color: #9dc0ff; }
+.type-chip.card:hover { background: rgba(47,123,255,.2); }
+
+/* ============ 详情弹窗 ============ */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(6, 9, 18, .68);
+  backdrop-filter: blur(2px);
+  z-index: 120;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+.modal.hidden { display: none; }
+.modal-card {
+  width: min(680px, 100%);
+  max-height: 88vh;
+  overflow: auto;
+  background: var(--card);
+  border: 1px solid var(--acc);
+  border-radius: 16px;
+  padding: 16px 18px 20px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55);
+}
+.modal-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line);
+}
+.modal-head .mt-model { color: var(--muted); font-size: 12.5px; margin-left: 8px; }
+.modal-close { padding: 4px 12px; font-size: 12.5px; }
+.dt-captcha {
+  margin: 14px 0 10px;
+  padding: 10px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+}
+.dt-captcha.hl { border-color: var(--warn); box-shadow: 0 0 0 3px rgba(240,166,60,.18); }
+.dt-actions { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.dt-links { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+.dt-links .detail-item { background: var(--card2); border: 1px solid var(--line); border-radius: 10px; padding: 10px 12px; }
+
+/* 品牌横向紧凑排布（一行放下 4 个品牌） */
+.brand-row { gap: 5px; }
+.brand-row .brand-item {
+  padding: 4px 9px;
+  border-radius: 16px;
+  gap: 4px;
+}
+.brand-row .brand-item .bi-name { font-size: 13px; font-weight: 600; }
+.brand-row .brand-item .bi-stat {
+  font-size: 10px;
+  padding: 0 5px;
+  margin-left: 2px;
+  opacity: .85;
+}
+
+/* 品牌栏：顶部横向一行 */
+.brand-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 8px 12px;
+  margin: 16px 0 0;
+}
+.brand-bar-label { color: var(--muted); font-size: 12.5px; letter-spacing: .5px; }
+.brand-row { display: flex; flex-direction: row; flex-wrap: wrap; gap: 6px; }
+.brand-row .brand-item { flex: 0 1 auto; }
+main.wrap .layout { padding-top: 12px; }
+@media (max-width: 900px) {
+  .brand-bar { border-radius: 12px; }
+}
