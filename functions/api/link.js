@@ -3,7 +3,7 @@
 //   匹配：型号精确（忽略大小写），记录的 版本/版本名/OS版本/文件名/OTA版本
 //         任一字段与任一候选版本串相等即命中；type 可限 卡刷包/线刷包。
 // 限流：每用户 30 次/分，每 IP 60 次/分。
-import { json, readBody, getUser, migrateLegacy, clientIp, getBan } from './_lib.js';
+import { json, readBody, getUser, migrateLegacy, clientIp, getBan, doCall, sha256Hex, guardRate } from './_lib.js';
 import { verifySolution } from './_altcha.js';
 
 const RATE_USER_LIMIT = 30;      // 登录用户：每小时 30 条
@@ -164,33 +164,31 @@ export async function onRequestPost({ request, env }) {
     if (!vres.ok) {
       return json(403, { ok: false, needCaptcha: true, error: '人机验证失败：' + vres.error });
     }
-  // 一次性使用：同一解答只能换取一次链接（每次查询都必须重新做验证）
-  try {
-    const id = env.SESSION.idFromName('global');
-    const stub = env.SESSION.get(id);
-    const usedResp = await stub.fetch('https://session/do?action=altcha_use', {
-      method: 'POST',
-      body: JSON.stringify({ challenge: vres.challenge }),
-    });
-    const usedData = await usedResp.json();
-    if (!usedData.ok) {
+    // 服务端状态校验（替代纯客户端校验）：
+    //   挑战必须是本站签发、未过期、来源一致，且只能使用一次
+    const ipHashA = ip ? await sha256Hex(ip + '|xsroot-altcha') : '';
+    const chk = await doCall(env, 'altcha_check', { salt: vres.salt, ip: ipHashA, consume: true });
+    if (!chk || chk.ok !== true) {
       return json(403, {
         ok: false,
         needCaptcha: true,
-        error: usedData.reused ? '人机验证已使用，请重新验证后再获取' : '人机验证无效，请重新验证',
+        error: (chk && chk.error) || '验证无效，请重新验证',
       });
     }
-  } catch (e) { /* DO 不可用时放行，由限流兜底 */ }
-
   }
 
   // 限速：登录用户（工具来源）按用户维度，匿名（网站）按 IP 维度
   const userRateLimit = (u && u.is_test) ? 1000 : RATE_USER_LIMIT;
-  if (name && !(await checkRate(env, 'u:' + name, userRateLimit))) {
+  if (name && !(await guardRate(env, name, 'link_u', userRateLimit, 3600))) {
     return json(429, { ok: false, error: '请求过于频繁，请稍后再试（每账号每小时 30 条）' });
   }
-  if (ip && !(await checkRate(env, 'ip:' + ip, RATE_IP_LIMIT))) {
-    return json(429, { ok: false, error: '同一 IP 每小时最多获取 30 条链接，请稍后再试' });
+  if (ip && !(await guardRate(env, ip, 'link_ip', RATE_IP_LIMIT, 3600))) {
+    // 超限即自动封禁该来源（阶梯：10 分钟 → 1 小时 → 24 小时）
+    return json(403, {
+      ok: false,
+      banned: true,
+      error: '访问被拒绝：请求次数超过限制，请稍后再试',
+    });
   }
 
   const text = await loadDbText(env);
