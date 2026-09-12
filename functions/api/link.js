@@ -128,6 +128,23 @@ export async function onRequestPost({ request, env }) {
   if (!vres.ok) {
     return json(403, { ok: false, needCaptcha: true, error: '人机验证失败：' + vres.error });
   }
+  // 一次性使用：同一解答只能换取一次链接（每次查询都必须重新做验证）
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const usedResp = await stub.fetch('https://session/do?action=altcha_use', {
+      method: 'POST',
+      body: JSON.stringify({ challenge: vres.challenge }),
+    });
+    const usedData = await usedResp.json();
+    if (!usedData.ok) {
+      return json(403, {
+        ok: false,
+        needCaptcha: true,
+        error: usedData.reused ? '人机验证已使用，请重新验证后再获取' : '人机验证无效，请重新验证',
+      });
+    }
+  } catch (e) { /* DO 不可用时放行，由限流兜底 */ }
 
   // 免登录开放查询：不带 token 也允许（按 IP 限速）；
   // 带 token 时仍走强一致会话校验，享受更宽松的用户级限速。
