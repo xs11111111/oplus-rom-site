@@ -157,20 +157,41 @@
   }
 
   // ---------- 版本（同版本聚合，尾部类型可点击） ----------
-  function normVer(s) {
-    s = String(s || "").trim();
-    if (!s) return "";
-    s = s.replace(/[_-]\d{12,}$/, "");
-    s = s.replace(/[_-]\d{6}$/, "");
-    s = s.replace(/^[A-Z]{2,5}\d{3,4}[_-]/, "");
-    s = s.replace(/[（(][A-Za-z0-9]{2,6}[)）]$/, "");
-    return s.toLowerCase();
+  // 去掉尾部日期/时间戳
+  function stripTail(s) {
+    return String(s || "").replace(/[_-]\d{12,}$/, "").replace(/[_-]\d{6}$/, "");
+  }
+  // 去掉前导型号前缀（OPD2101_ / PEEM00_ / PGFM10_ / PHK110_ / PJD110_ ...）
+  function stripModelPrefix(s) {
+    // 支持 OPD2101_ / PHK110_ / PEEM00_ / PEEM00FLU_ / PEEM00T_ 等变体
+    return String(s || "").replace(/^[A-Z]{2,6}\d{2,5}[A-Z]{0,4}[_-]/, "");
+  }
+  // 识别型号变体（FLU = 摄影师版）
+  function variantOf(rec) {
+    var s = (String((rec && rec["版本"]) || "") + "|" + String((rec && rec["OTA版本"]) || "")).toUpperCase();
+    if (/[A-Z]{2,6}\d{2,5}FLU/.test(s) || /_FLU|FLU_/.test(s)) return "FLU";
+    return "";
+  }
+  // 规范化 key：去掉型号前缀/日期后缀/(CN01)，但**保留变体标识**（避免把不同变体合并）
+  function baseVerKey(s) {
+    var v = stripModelPrefix(stripTail(s));
+    v = v.replace(/[（(][A-Za-z0-9]{2,6}[)）]$/, "");
+    return v.toLowerCase();
+  }
+  function normVer(s, rec) {
+    var k = baseVerKey(s);
+    var vv = variantOf(rec);
+    return (vv ? vv + "|" : "") + k;
+  }
+  // 显示用版本号：去掉型号前缀和日期后缀，保留 (CN01) 这类标识
+  function displayVer(s) {
+    return stripModelPrefix(stripTail(s));
   }
   function groupVersions(list) {
     var map = {}, order = [];
     list.forEach(function (v) {
-      var k = normVer(v["版本"]);
-      if (!k) k = "ota:" + String(v["OTA版本"] || "") + "|" + String(v["版本"] || "");
+      var k = normVer(v["版本"], v);
+      if (!k || k === "|") k = "ota:" + String(v["OTA版本"] || "") + "|" + String(v["版本"] || "") + "|" + variantOf(v);
       if (!map[k]) { map[k] = []; order.push(k); }
       map[k].push(v);
     });
@@ -195,21 +216,45 @@
     var box = $("versionList");
     box.innerHTML = "";
     var groups = groupVersions(curVersions);
+    // 统计同一版本号下存在的变体（用于标注「标准版 / 摄影师版」）
+    var variantMap = {};
+    groups.forEach(function (g) {
+      var bk = baseVerKey(g[0]["版本"]);
+      if (!variantMap[bk]) variantMap[bk] = {};
+      variantMap[bk][variantOf(g[0]) || "STD"] = true;
+    });
     $("contentHead").innerHTML = '<b>' + esc(curModelName) + '</b> <span class="ch-sub">' + esc(curModel) +
       " · " + groups.length + ' 个版本（点击尾部「线刷包 / 卡刷包」查看详情与链接）</span>';
     if (!groups.length) {
       box.innerHTML = '<div class="loading">该机型暂无版本记录</div>';
       return;
     }
+    // 版本列表排序：按版本号数字段降序（新版本在前，保证连贯）
+    function verRank(g) {
+      var v = String((g[0] || {})["版本"] || "");
+      var m = v.match(/\d+\.\d+\.\d+(?:\.\d+)?/);
+      if (m) return m[0].split(".").map(function (x) { return parseInt(x, 10); });
+      var m2 = v.match(/(\d+)[_\.]([A-Z])\.(\d+)/);           // 11.F.32 形式
+      if (m2) return [parseInt(m2[1], 10), m2[2].charCodeAt(0) - 65, parseInt(m2[3], 10)];
+      return [0, 0, 0];
+    }
+    groups.sort(function (a, b) {
+      var ra = verRank(a), rb = verRank(b);
+      for (var i = 0; i < 3; i++) {
+        if ((ra[i] || 0) !== (rb[i] || 0)) return (rb[i] || 0) - (ra[i] || 0);
+      }
+      return 0;
+    });
+
     groups.forEach(function (g) {
       var el = document.createElement("div");
       el.className = "version-item";
-      // 主版本：优先不带日期后缀，取最长（最完整）
+      // 主版本：优先不带日期后缀，取最长（最完整），并统一去掉型号前缀
       var cands = g.map(function (v) { return String(v["版本"] || ""); }).filter(Boolean);
       var noDate = cands.filter(function (s) { return !/[_-]\d{6}$/.test(s); });
       var pool = (noDate.length ? noDate : cands).slice();
       pool.sort(function (a, b) { return b.length - a.length; });
-      var main = pool[0] || "";
+      var main = displayVer(pool[0] || "");
 
       // 按类型分组（线刷包 / 卡刷包）
       var byType = {};
@@ -227,7 +272,20 @@
         return '<button class="type-chip ' + cls + '">' + esc(t) + '</button>';
       }).join("");
 
-      el.innerHTML = '<div class="vi-name">' + esc(main) + '</div>' +
+      // 变体标识：摄影师版（FLU）/ 与其并存时的标准版
+      var variant = "";
+      var vv = variantOf(g[0]);
+      var bk = baseVerKey(g[0]["版本"]);
+      var hasBoth = false;
+      if (variantMap[bk]) {
+        hasBoth = variantMap[bk].FLU === true && variantMap[bk].STD === true;
+      }
+      if (vv === "FLU") variant = "摄影师版";
+      else if (hasBoth) variant = "标准版";
+
+      el.innerHTML = '<div class="vi-name">' + esc(main) +
+                       (variant ? '<span class="vi-tag">' + esc(variant) + '</span>' : "") +
+                     '</div>' +
                      '<div class="vi-types">' + chips + '</div>';
       Array.prototype.slice.call(el.querySelectorAll(".type-chip")).forEach(function (btn, i) {
         var t = order[i];
