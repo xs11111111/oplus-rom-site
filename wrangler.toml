@@ -6,6 +6,13 @@ pages_build_output_dir = "public"
 binding = "USERS_KV"
 id = "8f8892fd9545436c9c7b04f965c91db3"
 
+# 结构化数据（账号 / 封禁 / 失败计数）走 D1，避免 KV 每日 1000 次 put 限额
+# 位置 APAC（新加坡），读走边缘副本、写走主库
+[[d1_databases]]
+binding = "xsroot_users_db"
+database_name = "xsroot-users-db"
+database_id = "78fc71dd-0616-461a-b066-19162cb04ab7"
+
 [vars]
 # 非敏感构建/运行变量（wrangler pages deploy 会用本文件的 [vars] 覆盖项目 plain_text 环境变量，必须保留）
 ADMIN_USER = "admin"
