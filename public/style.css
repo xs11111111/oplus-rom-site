@@ -605,3 +605,59 @@ main.wrap .layout { padding-top: 12px; }
 @media (max-width: 900px) {
   .brand-bar { border-radius: 12px; }
 }
+
+/* ============ 布局再靠左 + 版本条目两行 ============ */
+main.wrap {
+  max-width: 1320px;
+  padding-left: 8px;
+  padding-right: 12px;
+}
+main.wrap .layout {
+  grid-template-columns: 268px minmax(0, 1fr);
+  gap: 12px;
+}
+.brand-bar {
+  padding: 7px 8px;
+  gap: 8px;
+}
+.side-block { padding: 10px 8px 10px 6px; }
+.side-title { padding-left: 2px; }
+.side-search { padding: 7px 8px; }
+.model-item { padding: 6px 6px 6px 3px; }
+.model-item .mi-name { font-size: 13px; }
+
+/* 版本条目：第一行版本号，第二行类型按钮（过长时不再挤成一行） */
+.version-item {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 7px;
+  padding: 9px 11px;
+}
+.version-item .vi-name {
+  width: 100%;
+  line-height: 1.45;
+}
+.version-item .vi-types {
+  display: flex;
+  gap: 6px;
+  justify-content: flex-end;
+  flex-wrap: wrap;
+}
+@media (max-width: 900px) {
+  main.wrap { padding-left: 8px; padding-right: 8px; }
+  main.wrap .layout { grid-template-columns: 1fr; }
+  .version-item .vi-types { justify-content: flex-start; }
+}
+
+/* 变体标签（摄影师版等） */
+.version-item .vi-tag {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 1px 7px;
+  font-size: 11px;
+  color: #ffd28a;
+  border: 1px solid rgba(240,166,60,.55);
+  background: rgba(240,166,60,.14);
+  border-radius: 999px;
+  vertical-align: middle;
+}
