@@ -1,4 +1,4 @@
-import { json, getUser, putUser, migrateLegacy, clientIp, getBan } from './_lib.js';
+import { json, getUser, putUser, migrateLegacy, clientIp, getBan, hashToken } from './_lib.js';
 
 export async function onRequestGet({ request, env }) {
   const url = new URL(request.url);
@@ -40,7 +40,7 @@ export async function onRequestGet({ request, env }) {
     } catch (e) { /* 记录失败不影响校验 */ }
   }
   // 低频续期（10 分钟一次）：会话有效性以 Durable Object 为准，KV 仅兜底
-  if (u && !u.is_test && u.token === token) {
+  if (u && !u.is_test && (u.token === token || u.token === (await hashToken(token)))) {
     try {
       const lastVer = u.last_verify_at || 0;
       if (Date.now() - lastVer > 10 * 60 * 1000) {
