@@ -47,18 +47,95 @@ export function userKey(name) {
   return USER_PREFIX + encodeURIComponent(name);
 }
 
+// ---------- D1（结构化数据，避免 KV 每日 1000 次 put 限额） ----------
+// 账号 / 封禁 / 失败计数 走 D1；D1 不可用时自动回退 KV（保证不中断）
+const D1_COLS = ["salt", "hash", "is_admin", "is_super", "is_test", "banned", "ban_reason", "banned_at",
+  "created", "last_login", "last_ip", "last_machine", "last_region",
+  "last_request_ip", "last_request_at", "last_verify_at", "token", "token_expires"];
+const BOOL_COLS = ["is_admin", "is_super", "is_test", "banned"];
+
+function db(env) { return env && env.xsroot_users_db ? env.xsroot_users_db : null; }
+
+function rowToUser(row) {
+  const u = {};
+  D1_COLS.forEach((c) => {
+    let v = row[c];
+    if (v === null || v === undefined) return;
+    if (BOOL_COLS.includes(c)) v = !!v;
+    u[c] = v;
+  });
+  return u;
+}
+function userToRow(u) {
+  return D1_COLS.map((c) => {
+    let v = u ? u[c] : undefined;
+    if (v === undefined || v === null || v === "") return null;
+    if (BOOL_COLS.includes(c)) return v ? 1 : 0;
+    if (typeof v === "boolean") return v ? 1 : 0;
+    return v;
+  });
+}
+
 export async function getUser(env, name) {
+  const d = db(env);
+  if (d) {
+    try {
+      const row = await d.prepare("SELECT * FROM users WHERE username = ?").bind(name).first();
+      if (row) return rowToUser(row);
+      // D1 无记录 → 从 KV 懒迁移一次（旧数据自动搬过来，无需停机）
+      const raw = await env.USERS_KV.get(userKey(name));
+      if (raw) {
+        try {
+          const u = JSON.parse(raw);
+          await putUser(env, name, u);
+          return u;
+        } catch (e) { /* 忽略损坏数据 */ }
+      }
+      return null;
+    } catch (e) { /* 回退 KV */ }
+  }
   const raw = await env.USERS_KV.get(userKey(name));
   if (!raw) return null;
   try { return JSON.parse(raw); } catch { return null; }
 }
 
 export async function putUser(env, name, user) {
+  const vals = userToRow(user);
+  const d = db(env);
+  if (d) {
+    try {
+      const placeholders = D1_COLS.map(() => "?").join(", ");
+      const updates = D1_COLS.map((c) => c + " = excluded." + c).join(", ");
+      await d.prepare(
+        "INSERT INTO users (username, " + D1_COLS.join(", ") + ") VALUES (?, " + placeholders + ") " +
+        "ON CONFLICT(username) DO UPDATE SET " + updates
+      ).bind(name, ...vals).run();
+      return true;
+    } catch (e) { /* 回退 KV */ }
+  }
   await env.USERS_KV.put(userKey(name), JSON.stringify(user));
+  return true;
+}
+
+export async function deleteUser(env, name) {
+  const d = db(env);
+  if (d) {
+    try { await d.prepare("DELETE FROM users WHERE username = ?").bind(name).run(); } catch (e) { }
+  }
+  try { await env.USERS_KV.delete(userKey(name)); } catch (e) { }
+  return true;
 }
 
 export async function listUsers(env) {
   const out = {};
+  const d = db(env);
+  if (d) {
+    try {
+      const { results } = await d.prepare("SELECT * FROM users").all();
+      for (const row of (results || [])) out[row.username] = rowToUser(row);
+      return out;
+    } catch (e) { /* 回退 KV */ }
+  }
   let cursor;
   do {
     const page = await env.USERS_KV.list({ prefix: USER_PREFIX, cursor });
@@ -75,14 +152,17 @@ export async function listUsers(env) {
 }
 
 /// 把旧版整表数据迁移为每用户独立键（幂等，可重复执行）
+/// 旧版整表 KV 数据 → D1（幂等；D1 不可用时保持原样）
 export async function migrateLegacy(env) {
+  const d = db(env);
+  if (!d) return;
   const raw = await env.USERS_KV.get(USERS_KEY);
   if (!raw) return;
   try {
     const users = JSON.parse(raw);
     for (const [name, u] of Object.entries(users)) {
       const cur = await getUser(env, name);
-      if (!cur) await putUser(env, name, u);   // 已存在的用户不覆盖
+      if (!cur) await putUser(env, name, u);
     }
     await env.USERS_KV.delete(USERS_KEY);
   } catch { }
@@ -120,23 +200,53 @@ export function clientIp(request) {
 }
 
 export async function getBan(env, ip, machine) {
+  const d = db(env);
+  if (d) {
+    try {
+      const now = Date.now();
+      const out = { ip: false, machine: false, reason: '' };
+      if (ip) {
+        const r = await d.prepare("SELECT reason, expires FROM bans WHERE kind = 'ip' AND value = ?").bind(ip).first();
+        if (r && (!r.expires || r.expires > now)) { out.ip = true; out.reason = r.reason || ''; }
+      }
+      if (machine) {
+        const r = await d.prepare("SELECT reason, expires FROM bans WHERE kind = 'mac' AND value = ?").bind(machine).first();
+        if (r && (!r.expires || r.expires > now)) { out.machine = true; out.reason = out.reason || r.reason || ''; }
+      }
+      return (out.ip || out.machine) ? out : null;
+    } catch (e) { /* 回退 KV */ }
+  }
   const ipBan = ip ? await env.USERS_KV.get('ban:ip:' + ip) : null;
   const macBan = machine ? await env.USERS_KV.get('ban:mac:' + machine) : null;
   if (!ipBan && !macBan) return null;
-  return {
-    ip: !!ipBan,
-    machine: !!macBan,
-    reason: ipBan || macBan || '',
-  };
+  return { ip: !!ipBan, machine: !!macBan, reason: ipBan || macBan || '' };
 }
 
 /// 记录一次失败；达到 5 次自动封禁，返回本次新产生的封禁键列表
 export async function registerFail(env, ip, machine) {
   const created = [];
+  const d = db(env);
   for (const kind of ['ip', 'mac']) {
     const value = kind === 'ip' ? ip : machine;
     if (!value) continue;
     try {
+      if (d) {
+        const row = await d.prepare("SELECT count FROM fails WHERE kind = ? AND value = ?").bind(kind, value).first();
+        const cur = ((row && row.count) || 0) + 1;
+        await d.prepare(
+          "INSERT INTO fails (kind, value, count, updated) VALUES (?, ?, ?, ?) " +
+          "ON CONFLICT(kind, value) DO UPDATE SET count = excluded.count, updated = excluded.updated"
+        ).bind(kind, value, cur, Date.now()).run();
+        if (cur >= FAIL_LIMIT) {
+          await d.prepare(
+            "INSERT INTO bans (kind, value, reason, expires, created) VALUES (?, ?, ?, ?, ?) " +
+            "ON CONFLICT(kind, value) DO UPDATE SET reason = excluded.reason, expires = excluded.expires"
+          ).bind(kind, value, '超过' + FAIL_LIMIT + '次错误登录', Date.now() + BAN_TTL * 1000, Date.now()).run();
+          await d.prepare("DELETE FROM fails WHERE kind = ? AND value = ?").bind(kind, value).run();
+          created.push('ban:' + kind + ':' + value);
+        }
+        continue;
+      }
       const failKey = `fail:${kind}:${value}`;
       const banKey = `ban:${kind}:${value}`;
       const cur = parseInt(await env.USERS_KV.get(failKey) || '0', 10) + 1;
@@ -146,14 +256,80 @@ export async function registerFail(env, ip, machine) {
         await env.USERS_KV.delete(failKey);
         created.push(banKey);
       }
-    } catch (e) { /* KV 写入受限时跳过失败计数，避免登录接口 500 */ }
+    } catch (e) { /* 写入受限时跳过失败计数，避免登录接口 500 */ }
   }
   return created;
 }
 
 export async function clearFails(env, ip, machine) {
+  const d = db(env);
+  if (d) {
+    try {
+      if (ip) await d.prepare("DELETE FROM fails WHERE kind = 'ip' AND value = ?").bind(ip).run();
+      if (machine) await d.prepare("DELETE FROM fails WHERE kind = 'mac' AND value = ?").bind(machine).run();
+      return;
+    } catch (e) { /* 回退 KV */ }
+  }
   if (ip) await env.USERS_KV.delete('fail:ip:' + ip);
   if (machine) await env.USERS_KV.delete('fail:mac:' + machine);
+}
+
+/// 封禁写入（D1 优先，KV 回退）
+export async function putBan(env, kind, value, reason, ttlSec) {
+  const expires = ttlSec ? Date.now() + ttlSec * 1000 : null;
+  const d = db(env);
+  if (d) {
+    try {
+      await d.prepare(
+        "INSERT INTO bans (kind, value, reason, expires, created) VALUES (?, ?, ?, ?, ?) " +
+        "ON CONFLICT(kind, value) DO UPDATE SET reason = excluded.reason, expires = excluded.expires"
+      ).bind(kind, value, reason, expires, Date.now()).run();
+      return true;
+    } catch (e) { /* 回退 KV */ }
+  }
+  await env.USERS_KV.put('ban:' + kind + ':' + value, reason, ttlSec ? { expirationTtl: ttlSec } : undefined);
+  return true;
+}
+
+/// 解除封禁（D1 + KV 都清）
+export async function removeBan(env, kind, value) {
+  const d = db(env);
+  if (d) {
+    try { await d.prepare("DELETE FROM bans WHERE kind = ? AND value = ?").bind(kind, value).run(); } catch (e) { }
+  }
+  try { await env.USERS_KV.delete('ban:' + kind + ':' + value); } catch (e) { }
+  return true;
+}
+
+/// 列出封禁（D1 优先）
+export async function listBans(env) {
+  const d = db(env);
+  if (d) {
+    try {
+      const now = Date.now();
+      const { results } = await d.prepare("SELECT kind, value, reason, expires FROM bans").all();
+      const out = [];
+      for (const r of (results || [])) {
+        if (r.expires && r.expires <= now) continue;
+        out.push({ kind: r.kind, value: r.value, reason: r.reason });
+      }
+      return out;
+    } catch (e) { /* 回退 KV */ }
+  }
+  const out = [];
+  for (const kind of ['ip', 'mac']) {
+    const prefix = 'ban:' + kind + ':';
+    let cursor;
+    do {
+      const page = await env.USERS_KV.list({ prefix, cursor });
+      for (const k of page.keys) {
+        const v = await env.USERS_KV.get(k.name);
+        out.push({ kind, value: k.name.slice(prefix.length), reason: v || '' });
+      }
+      cursor = page.cursor;
+    } while (cursor);
+  }
+  return out;
 }
 
 function hexToBytes(hex) {
