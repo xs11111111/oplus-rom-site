@@ -243,7 +243,10 @@
       for (var i = 0; i < 3; i++) {
         if ((ra[i] || 0) !== (rb[i] || 0)) return (rb[i] || 0) - (ra[i] || 0);
       }
-      return 0;
+      // 同一版本号：标准版在前，摄影师版在后
+      var fa = variantOf(a[0]) === "FLU" ? 1 : 0;
+      var fb = variantOf(b[0]) === "FLU" ? 1 : 0;
+      return fa - fb;
     });
 
     groups.forEach(function (g) {
