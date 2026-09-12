@@ -1,6 +1,6 @@
-import { json, readBody, getUser, putUser, hashPassword, verifyPassword, makeToken, now, migrateLegacy, clientIp, getBan, registerFail, clearFails } from './_lib.js';
+import { json, readBody, getUser, putUser, hashPassword, verifyPassword, makeToken, now, migrateLegacy, clientIp, getBan, registerFail, clearFails, accountLocked, registerAccFail, clearAccFail, auditLog, hashToken } from './_lib.js';
 
-const TTL = 24 * 3600 * 1000;  // 登录令牌 24 小时；工具运行中每 20 秒 verify 自动续期，退出/关闭后即失效
+const TTL = 8 * 3600 * 1000;   // 登录令牌 8 小时；工具/网站运行中每次 verify 自动滑动续期，退出后即失效
 
 /// 通过 IP 查询地区：优先 Cloudflare 国家码，再尝试 ip-api.com 详细省市（3 秒超时兜底）
 async function ipRegion(ip, request) {
@@ -43,20 +43,34 @@ export async function onRequestPost({ request, env }) {
   await migrateLegacy(env);
 
   // 首次启动：创建管理员（读取环境变量 ADMIN_USER / ADMIN_PASS）
+  // 账号维度锁定（与 IP 解耦）——换 IP 也不能继续爆破同一账号
+  const locked = await accountLocked(env, name);
+  if (locked) {
+    await auditLog(env, 'login_locked', name, ip, `账号锁定中，剩余 ${Math.ceil((locked.until - Date.now()) / 60000)} 分钟`);
+    return json(401, { ok: false, error: '用户名或密码错误' });   // 统一文案，不泄露锁定状态
+  }
+
   const u = await getUser(env, name);
   if (!u || !(await verifyPassword(pwd, u.salt, u.hash))) {
-    // 失败计数：超过 5 次封禁 IP + 机器码
+    // 账号维度 + IP/机器码维度 双计数
+    await registerAccFail(env, name);
     const created = await registerFail(env, ip, machine);
+    await auditLog(env, 'login_fail', name, ip, created.length ? 'IP/机器码达到封禁阈值' : '密码或账号错误');
     if (created.length > 0) {
       return json(403, { ok: false, banned: true, error: '错误次数过多，设备/网络已被禁止' });
     }
     return json(401, { ok: false, error: '用户名或密码错误' });
   }
-  if (u.banned) return json(403, { ok: false, error: '账户已被封禁' });
+  if (u.banned) {
+    await auditLog(env, 'login_banned', name, ip, '账户已被封禁');
+    return json(403, { ok: false, error: '账户已被封禁' });
+  }
 
   await clearFails(env, ip, machine);
+  await clearAccFail(env, name);
   const token = makeToken();
-  u.token = token;
+  // 数据库只存令牌哈希（泄露也无法直接使用）；明文令牌仅返回给客户端
+  u.token = await hashToken(token);
   u.token_expires = now() + TTL;
   u.last_login = now();
   // 记录登录来源：IP / 机器码 / 地区（地区通过 IP 反查）
@@ -80,6 +94,7 @@ export async function onRequestPost({ request, env }) {
     const data = await resp.json();
     kickedOld = data.kickedOld === true;
   } catch (e) { /* DO 不可用时退化为不踢（登录仍成功） */ }
+  await auditLog(env, 'login_ok', name, ip, '登录成功');
   return json(200, { ok: true, token, username: name, is_admin: !!u.is_admin, is_super: !!u.is_super, expires: u.token_expires, kicked_old: kickedOld });
 }
 
