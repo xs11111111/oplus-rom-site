@@ -27,6 +27,33 @@
     t._tm = setTimeout(function () { t.classList.add("hidden"); }, 3200);
   }
 
+  // ---------- 网络容错 ----------
+  // Cloudflare Pages 在部署传播/边缘异常时，可能对未就绪的 /api/* 返回首页 HTML，
+  // 直接 r.json() 会抛出 "Unexpected token '<'"。这里统一做：解析失败 → 自动重试 → 友好提示。
+  async function fetchJson(url, options, retries) {
+    if (typeof retries !== "number") retries = 1;
+    for (var attempt = 0; attempt <= retries; attempt++) {
+      try {
+        var r = await fetch(url, options);
+        var text = await r.text();
+        try {
+          return { ok: true, status: r.status, data: JSON.parse(text), raw: text };
+        } catch (e) {
+          // 非 JSON（通常是部署切换瞬间返回的首页 HTML）→ 短暂等待后重试
+          if (attempt < retries) { await new Promise(function (s) { setTimeout(s, 1200); }); continue; }
+          return { ok: false, status: r.status, notJson: true, raw: text.slice(0, 120) };
+        }
+      } catch (e) {
+        if (attempt < retries) { await new Promise(function (s) { setTimeout(s, 1200); }); continue; }
+        return { ok: false, error: e.message };
+      }
+    }
+  }
+  function apiProblemText(res) {
+    if (res.notJson) return "服务器暂时不可用（可能正在更新），请稍后重试";
+    return "网络错误：" + (res.error || "未知错误");
+  }
+
   // ---------- 数据 ----------
   async function loadMeta() {
     if (metaCache) return metaCache;
@@ -360,11 +387,18 @@
     btn.disabled = true;
     out.innerHTML = '<div class="loading">查询下载链接中…</div>';
     try {
-      var r = await fetch(SERVER + "/api/link", {
+      var res = await fetchJson(SERVER + "/api/link", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ model: model, versions: versions, type: type, altcha: captchaPayload })
-      });
-      var j = await r.json();
+      }, 2);
+      if (!res.ok) {
+        if (res.notJson) captchaPayload = "";
+        resetCaptcha();
+        out.innerHTML = '<div class="loading">' + esc(apiProblemText(res)) + '</div>';
+        return;
+      }
+      var r = { status: res.status };
+      var j = res.data;
       if (r.status === 429) { out.innerHTML = '<div class="loading">服务器繁忙，请稍后再试</div>'; return; }
       if (!j || j.needCaptcha) {
         captchaPayload = "";
@@ -459,11 +493,13 @@
   async function resolveC16(u, out) {
     if (!u) { out.innerHTML = "链接缺失"; return; }
     try {
-      var r = await fetch(SERVER + "/api/c16-redirect", {
+      var res = await fetchJson(SERVER + "/api/c16-redirect", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ url: u })
-      });
-      var j = await r.json();
+      }, 2);
+      if (!res.ok) { out.innerHTML = '<div class="loading">' + esc(apiProblemText(res)) + '</div>'; return; }
+      var r = { status: res.status };
+      var j = res.data;
       if (r.status === 429) { out.innerHTML = '<div class="loading">服务器繁忙，请稍后再试</div>'; return; }
       if (!r.ok || !j.ok) { out.innerHTML = "签名失败：" + esc((j && j.error) || r.status); return; }
       var finalUrl = j.location || u;
