@@ -6,12 +6,19 @@ import { json, getUser, migrateLegacy, clientIp, getBan } from './_lib.js';
 const RATE_USER_LIMIT = 15;
 const RATE_IP_LIMIT = 30;
 async function checkRate(env, key, limit) {
-  const minute = Math.floor(Date.now() / 60000);
-  const k = 'rl:db:' + key + ':' + minute;
-  const cur = parseInt((await env.USERS_KV.get(k)) || '0', 10);
-  if (cur >= limit) return false;
-  await env.USERS_KV.put(k, String(cur + 1), { expirationTtl: 90 });
-  return true;
+  // 计数走 Durable Object，避免消耗 KV 每日 put 额度
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const resp = await stub.fetch('https://session/do?action=rate', {
+      method: 'POST',
+      body: JSON.stringify({ key: 'db:' + key, limit, windowSec: 60 }),
+    });
+    const data = await resp.json();
+    return data.ok === true;
+  } catch (e) {
+    return true;
+  }
 }
 
 const KV_DB_ENC = 'xsroot_db_v1_enc';
