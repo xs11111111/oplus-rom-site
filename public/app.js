@@ -76,7 +76,7 @@
     var st = $("dtState");
     if (!st) return;
     if (captchaPayload) {
-      st.textContent = "人机验证已通过 ✓（5 分钟内有效）";
+      st.textContent = "人机验证已通过 ✓（本次有效）";
       st.className = "captcha-state ok";
     } else {
       st.textContent = "请先完成人机验证，再获取下载链接";
@@ -88,7 +88,8 @@
   async function initBrands() {
     try {
       var meta = await loadMeta();
-      $("updatedAt").textContent = "数据更新时间：" + (meta["生成时间"] || "");
+      var upd = $("updatedAt");
+      if (upd) upd.textContent = "数据更新时间：" + (meta["生成时间"] || "");
       var brands = meta["品牌"] || {};
       var box = $("brandList"); box.innerHTML = "";
       Object.keys(brands).forEach(function (b) {
@@ -365,19 +366,30 @@
       });
       var j = await r.json();
       if (r.status === 429) { out.innerHTML = '<div class="loading">服务器繁忙，请稍后再试</div>'; return; }
-      if (j && j.needCaptcha) {
+      if (!j || j.needCaptcha) {
         captchaPayload = "";
-        syncCaptchaState();
-        out.innerHTML = '<div class="loading">' + esc(j.error || "人机验证失效，请重新验证") + '</div>';
+        resetCaptcha();
+        out.innerHTML = '<div class="loading">' + esc((j && j.error) || "人机验证失效，请重新验证") + '</div>';
         return;
       }
       if (!r.ok || !j.ok) { out.innerHTML = '<div class="loading">查询失败：' + esc((j && j.error) || r.status) + '</div>'; return; }
       renderLinks(j.results || []);
+      // 每次获取链接后都重置人机验证（下一次查询需重新验证）
+      captchaPayload = "";
+      resetCaptcha();
     } catch (e) {
       out.innerHTML = '<div class="loading">网络错误：' + esc(e.message) + '</div>';
     } finally {
       btn.disabled = false;
     }
+  }
+
+  // 重置人机验证组件状态（恢复为「未验证」）
+  function resetCaptcha() {
+    try {
+      if (captchaWidget && typeof captchaWidget.reset === "function") captchaWidget.reset();
+    } catch (e) { }
+    syncCaptchaState();
   }
 
   function isC16(u) {
