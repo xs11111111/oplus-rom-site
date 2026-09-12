@@ -397,7 +397,7 @@
         out.innerHTML = '<div class="loading">' + esc(apiProblemText(res)) + '</div>';
         return;
       }
-      var r = { status: res.status };
+      var r = { status: res.status, ok: res.status >= 200 && res.status < 300 };
       var j = res.data;
       if (r.status === 429) { out.innerHTML = '<div class="loading">服务器繁忙，请稍后再试</div>'; return; }
       if (!j || j.needCaptcha) {
@@ -498,7 +498,7 @@
         body: JSON.stringify({ url: u })
       }, 2);
       if (!res.ok) { out.innerHTML = '<div class="loading">' + esc(apiProblemText(res)) + '</div>'; return; }
-      var r = { status: res.status };
+      var r = { status: res.status, ok: res.status >= 200 && res.status < 300 };
       var j = res.data;
       if (r.status === 429) { out.innerHTML = '<div class="loading">服务器繁忙，请稍后再试</div>'; return; }
       if (!r.ok || !j.ok) { out.innerHTML = "签名失败：" + esc((j && j.error) || r.status); return; }
