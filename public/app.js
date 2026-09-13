@@ -86,6 +86,10 @@
       w.setAttribute("challengeurl", "/api/altcha/challenge");
       w.setAttribute("verifyurl", "/api/altcha/verify");
       w.setAttribute("hidefooter", "");
+      // ALTCHA 2.x：不设 auto 时只显示可点复选框（需用户手动点击）；
+      // 这里设成 onload 让弹窗打开即自动取题解题。
+      // 注意：必须在 appendChild 之前设置，元素挂载后再改该属性不会触发。
+      w.setAttribute("auto", "onload");
       w.addEventListener("verified", function (e) {
         var p = "";
         try { p = (e && e.detail && (e.detail.payload || e.detail)) || w.value || ""; } catch (err) { p = ""; }
