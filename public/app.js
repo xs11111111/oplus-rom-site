@@ -456,8 +456,10 @@
         var linkBox = document.createElement("div");
         linkBox.style.marginTop = "8px";
         if (isC16(u)) {
-          linkBox.innerHTML = '<div class="c16-box"><div class="slider" data-u="' + esc(u) +
-            '"><div class="slider-fill"></div><div class="slider-thumb">→</div><div class="slider-text">滑动验证后获取签名链接</div></div><div class="c16-result"></div></div>';
+          // ColorOS16 链接：点「获取下载链接」后直接自动拿签名直链（已取消滑动验证）
+          linkBox.innerHTML = '<div class="c16-box"><div class="c16-result">' +
+            '<div class="loading">正在获取签名链接…</div></div></div>';
+          resolveC16(u, linkBox.querySelector(".c16-result"));
         } else {
           linkBox.innerHTML = '<div class="d-link"><a class="btn primary" href="' + esc(u) +
             '" target="_blank" rel="noopener">下载 ' + (i + 1) + '</a><button class="btn copy-btn" data-copy="' + esc(u) +
@@ -466,31 +468,6 @@
         item.appendChild(linkBox);
       });
       out.appendChild(item);
-    });
-    bindSliders();
-  }
-
-  function bindSliders() {
-    document.querySelectorAll(".slider").forEach(function (sl) {
-      if (sl._bound) return; sl._bound = true;
-      var drag = false, startX = 0;
-      var box = sl.parentElement, out = box.querySelector(".c16-result");
-      sl.addEventListener("mousedown", function (e) { drag = true; startX = e.clientX; });
-      window.addEventListener("mousemove", function (e) {
-        if (!drag) return;
-        var dx = Math.max(0, Math.min(e.clientX - startX, sl.clientWidth - 46));
-        sl.querySelector(".slider-fill").style.width = dx + "px";
-        sl.querySelector(".slider-thumb").style.left = dx + "px";
-      });
-      window.addEventListener("mouseup", function () {
-        if (!drag) return; drag = false;
-        var fill = sl.querySelector(".slider-fill"), thumb = sl.querySelector(".slider-thumb");
-        if ((parseFloat(fill.style.width) || 0) > (sl.clientWidth - 100)) {
-          sl.classList.add("done");
-          sl.querySelector(".slider-text").textContent = "验证通过，正在获取签名链接…";
-          resolveC16(sl.getAttribute("data-u"), out);
-        } else { fill.style.width = "0px"; thumb.style.left = "0px"; }
-      });
     });
   }
 
