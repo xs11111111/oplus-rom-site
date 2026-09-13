@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-11 23:48:25",
+ "生成时间": "2026-09-13 23:54:36",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102422,6 +102422,20 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=c266958d5190dd7148fcdb5a0a161ede&p=a6c78fdd375d888b31ce8eaf459f33669271fce74e3054f186b95ab8c02956c4ecec36dbb22b3976b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa29cd676d168017ee7e7d0&taste=0&supportDLTaste=0&mode=1&tr=manual&s=788cd119848da98f9a49832ddbca0822",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13",
+   "型号": "RMX3952",
+   "类型": "卡刷包",
+   "版本": "RMX3952_16.0.5.700(CN01)",
+   "OTA版本": "RMX3952_11.F.76_2760_202604012354",
+   "安全补丁": "2026-04-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=8192c64651d66f558bcaeff4a5c18b86&p=a6c78fdd3751888a3aced8fa4acc67639070ffb34b6e54ff87be5bb0917b0091b8be6a88b57b332ee938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69eb2dd59e207b01827c1f99&taste=0&supportDLTaste=0&mode=1&tr=manual&s=47017571dc5ac07f87645bde872f8643",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
