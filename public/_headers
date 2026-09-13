@@ -1,4 +1,6 @@
 /*
+# 注意：worker-src 必须含 blob: 与 data:（ALTCHA 的 PoW 计算 worker 用 blob/data URL 创建）。
+# 若把 worker-src 去掉或收紧，人机验证会在点击后一直转圈、永远无法通过。
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
