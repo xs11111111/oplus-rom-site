@@ -28,3 +28,7 @@
 # 组件包必须每次回源校验：否则同名文件更新后 CDN 会继续下发旧包（曾导致工具一直下到旧核心）
 /downloads/*
   Cache-Control: no-store, no-cache, must-revalidate
+
+# 机型/版本数据每天更新：强制回源校验，避免 CDN 继续下发旧数据
+/data/*
+  Cache-Control: no-cache
