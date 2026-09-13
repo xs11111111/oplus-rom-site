@@ -24,3 +24,7 @@
 
 /api/*
   Cache-Control: no-store
+
+# 组件包必须每次回源校验：否则同名文件更新后 CDN 会继续下发旧包（曾导致工具一直下到旧核心）
+/downloads/*
+  Cache-Control: no-store, no-cache, must-revalidate
