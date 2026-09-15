@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-15 00:12:12",
+ "生成时间": "2026-09-15 23:57:35",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102464,6 +102464,34 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=d9aa6386ae3c02daff8e106b7ff7b146&p=a6c78fdd375d888b3dcedfaa409b3960c378fae1193354f280ed00bf962855c3bcbc30d3e62e3374bb3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa794ec76d168017ee7ec73&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f21bec485ae0ba45270ce787587a37c4",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X7",
+   "型号": "PHZ110",
+   "类型": "卡刷包",
+   "版本": "PHZ110_16.0.10.500(CN01)",
+   "OTA版本": "PHZ110_11.F.35_2350_202608122034",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=2e845172c6741cb442d7fd3e0ad9536c&p=a6c78fdd375d888b3acedfac4a9d316d9174f5e0496454f180bf5abcc57c04c3e2bd64dee6703520b43ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa8ac6192ce7c01836a6596&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f81505dd0ed8ee31d5baa2d04d91ef60",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 3 Pro",
+   "型号": "OPD2401",
+   "类型": "卡刷包",
+   "版本": "OPD2401_16.0.5.1201(CN01)",
+   "OTA版本": "OPD2401_11.F.26_2260_202608061906",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=9966ea0dec2a62804dd5dd07b91159e4&p=a6c78fdd375d888b39ced8fb11ca63639477f5b4496054a58dbc5ab8c77a5294bfee6b8def2d3722bd3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aa0fb3992ce7c01836a5cad&taste=0&supportDLTaste=0&mode=1&tr=manual&s=956b4ef7953ccaa13a6297954e01edb9",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
