@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-18 23:52:04",
+ "生成时间": "2026-09-19 23:53:19",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102618,6 +102618,20 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=0336b019f778f40483e1bc523d3f30d6&p=a6c78fdd375d888b38cedbfd409c3660c378a8b0493054f086ef5bb19e7d059beeea31dab37a3574b53cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aacf8fa76d168017ee7f2d4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a92dac769ca15ee3b76749c626dff29b",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加平板 Pro",
+   "型号": "OPD2404",
+   "类型": "卡刷包",
+   "版本": "OPD2404_16.0.5.1201(CN01)",
+   "OTA版本": "OPD2404_11.F.30_2300_202608140040",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=316f00c3663fbe6844161ccc87026275&p=a6c78fdd375d888b3ece8ba716ca32329224afe5193554a2d4bd5bb9c5200590bcb967d2b5783620b938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aad008876d168017ee7f2eb&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a43defe9c7cd02aa31f83015c88f83a6",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
