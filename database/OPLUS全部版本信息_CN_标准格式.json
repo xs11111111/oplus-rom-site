@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-19 23:53:19",
+ "生成时间": "2026-09-20 23:49:58",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102632,6 +102632,48 @@
    "安全补丁": "2026-08-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=316f00c3663fbe6844161ccc87026275&p=a6c78fdd375d888b3ece8ba716ca32329224afe5193554a2d4bd5bb9c5200590bcb967d2b5783620b938d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6aad008876d168017ee7f2eb&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a43defe9c7cd02aa31f83015c88f83a6",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A56s",
+   "型号": "PFTM20",
+   "类型": "卡刷包",
+   "版本": "PFTM20_14.0.0.3000(CN01)",
+   "OTA版本": "PFTM20_11.F.73_2730_202607271832",
+   "安全补丁": "2026-07-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-bc1e2461f0ab483eb7c3eb9f0dc1dde6/component-ota/26/07/29/5b04524802bb4ef794dc7a5bfe991d66.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A97",
+   "型号": "PFTM10",
+   "类型": "卡刷包",
+   "版本": "PFTM10_14.0.0.3000(CN01)",
+   "OTA版本": "PFTM10_11.F.73_2730_202607271830",
+   "安全补丁": "2026-07-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-7643f15ba6e4c0fee053a26757379e06/component-ota/26/07/29/bf3256ee8aeb45c7a80bf2d121e17ef5.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K10x",
+   "型号": "PGGM10",
+   "类型": "卡刷包",
+   "版本": "PGGM10_14.0.0.3100(CN01)",
+   "OTA版本": "PGGM10_11.F.85_2850_202609012100",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-a7785c2ea9cba6efd1d3f6c766d01275/component-ota/26/09/03/5760758634f341148f6f1dbda5c6baab.zip",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
