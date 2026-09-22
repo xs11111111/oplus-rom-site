@@ -1,5 +1,5 @@
 ﻿{
-  "生成时间": "2026-09-20 23:50:01",
+  "生成时间": "2026-09-22 00:31:02",
   "说明": "联想平板线刷 ROM（官方接口每日更新，无 OTA版本/安全补丁，链接为 http 需重定向）",
   "结果": [
     {
@@ -427,11 +427,11 @@
       "机型": "小新平板11",
       "型号": "TB335FC",
       "类型": "线刷包",
-      "版本": "TB335FC_ZUXOS_1.5.10.233",
+      "版本": "TB335FC_ZUXOS_1.5.10.321",
       "OTA版本": "",
       "安全补丁": "",
       "地区": "CN",
-      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB335FC_ZUXOS_1.5.10.233_Tool.7z",
+      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB335FC_ZUXOS_1.5.10.321_Tool.7z",
       "来源": "联想官方接口(getPadFlashingMachine)",
       "状态": "ok",
       "错误": ""

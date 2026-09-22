@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-09-20 23:49:58",
+ "生成时间": "2026-09-22 00:30:59",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102674,6 +102674,76 @@
    "安全补丁": "2026-09-01",
    "地区": "CN",
    "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-a7785c2ea9cba6efd1d3f6c766d01275/component-ota/26/09/03/5760758634f341148f6f1dbda5c6baab.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A2x",
+   "型号": "PJS110",
+   "类型": "卡刷包",
+   "版本": "PJS110_14.0.0.3000(CN01)",
+   "OTA版本": "PJS110_11.C.47_1470_202607202239",
+   "安全补丁": "2026-07-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-a586e570ed8722169b849220efd5abb9/component-ota/26/07/22/3083d843e3594e8bad98dc488dde6637.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A72",
+   "型号": "PDYM20",
+   "类型": "卡刷包",
+   "版本": "PDYM20_11_F.44",
+   "OTA版本": "PDYM20_11.F.44_2440_202604211238",
+   "安全补丁": "2025-03-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-97c376e6ee5686f9f524688f03b1481f/component-ota/26/04/21/6402c1f171b9433c9e0da0fa7c054cb5.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT7 Pro",
+   "型号": "RMX5010",
+   "类型": "卡刷包",
+   "版本": "RMX5010_16.0.10.500(CN01)",
+   "OTA版本": "RMX5010_11.F.68_2680_202608101939",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=7524ca673f56321257e3051c35cd3688&p=a6c78fdd375d888b38cedbfe17cb60649479afb21c3754f2d4ec5bbf917e07c6b9b8638de57b3424ba3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ab0fe3292ce7c01836a6d97&taste=0&supportDLTaste=0&mode=1&tr=manual&s=761eca362254f01b3d01ae4f144cc587",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V70",
+   "型号": "RMX3946",
+   "类型": "卡刷包",
+   "版本": "RMX3946_16.0.5.1210(CN01)",
+   "OTA版本": "RMX3946_11.C.68_1680_202608250317",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=b044e9fe93b1b0c2828433b71eef6568&p=a6c78fdd375d888938ce8eaa43ca6364c270fbe1436654a680ec5abf927d51c6ecec338eee7f3424b53bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ab0d98876d168017ee7f5d0&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3c2d3dd1aae449ac2272a65d0091e0ea",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V70s",
+   "型号": "RMX3948",
+   "类型": "卡刷包",
+   "版本": "RMX3948_16.0.5.1210(CN01)",
+   "OTA版本": "RMX3948_11.C.68_1680_202608250318",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=2f78011d4faabdf6b61ef9e6f95ec81b&p=a6c78fdd375d888938ce88af4397346dc326aeb31b6354fe8cb700edc47b0395e3bf66dce5796123eb38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ab0d98692ce7c01836a6d54&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cc85dd0d5fc451290e021f4811bce84b",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
