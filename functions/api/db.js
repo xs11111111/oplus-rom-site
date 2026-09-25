@@ -23,7 +23,7 @@ async function checkRate(env, key, limit) {
 
 const KV_DB_ENC = 'xsroot_db_v1_enc';
 const KV_DB_KEY = 'xsroot_db_v1';
-const DB_NAME = 'OPLUS全部版本信息_CN_标准格式.json';
+const DB_NAME = '_server_db.json';   // 合并库（OPLUS + 联想 + vivo/iQOO）
 
 function hexToBytes(hex) {
   const out = new Uint8Array(hex.length / 2);
