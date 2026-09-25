@@ -36,8 +36,14 @@ jobs:
       - name: Lenovo ROM update (每日联想)
         run: python ota/update_lenovo.py
 
+      - name: vivo / iQOO OTA update (每日 vivo/iQOO)
+        run: python ota/update_vivo.py --threads 4
+
       - name: Build site data
         run: python tools/build_site_data.py
+
+      - name: Build merged server database (OPLUS + 联想 + vivo/iQOO)
+        run: python tools/build_server_db.py
 
       - name: Upload database to KV (网站 /api/db, AES-GCM 加密存储)
         env:
@@ -47,37 +53,20 @@ jobs:
         run: |
           pip install -q cryptography
           python - <<'EOF'
-          import os, json, base64, urllib.request
+          import os, base64, urllib.request
           from cryptography.hazmat.primitives.ciphers.aead import AESGCM
           ns = "8f8892fd9545436c9c7b04f965c91db3"
           key = bytes.fromhex(os.environ["DB_ENC_KEY"])
-          # OPLUS 主库 + 联想库合并后再上传（联想若不合并，网站能显示版本但查不到链接）
-          op = json.load(open("database/OPLUS全部版本信息_CN_标准格式.json", encoding="utf-8-sig"))
-          rows = op.get("结果", op) if isinstance(op, dict) else op
-          try:
-              ln = json.load(open("database/联想线刷_标准格式.json", encoding="utf-8-sig"))
-              lrows = ln.get("结果", ln) if isinstance(ln, dict) else ln
-              extra = [r for r in lrows if str(r.get("品牌") or "").strip() == "联想"]
-              rows = list(rows) + extra
-              print("merge lenovo:", len(extra), "-> total:", len(rows))
-          except Exception as e:
-              print("lenovo merge skipped:", e)
-          out = {
-              "生成时间": op.get("生成时间") if isinstance(op, dict) else "",
-              "说明": op.get("说明") if isinstance(op, dict) else "",
-              "结果": rows,
-          }
-          text = json.dumps(out, ensure_ascii=False)
-          data = text.encode("utf-8")
+          data = open("database/_server_db.json", encoding="utf-8-sig").read().encode("utf-8")
           nonce = os.urandom(12)
-          b64 = base64.b64encode(nonce + AESGCM(key).encrypt(nonce, data, None)).decode()
-          for k, body in (("xsroot_db_v1_enc", b64), ("xsroot_db_v1", text)):
-              url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID']}/storage/kv/namespaces/{ns}/values/{k}"
-              req = urllib.request.Request(url, data=body.encode(), method="PUT")
-              req.add_header("Authorization", "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"])
-              req.add_header("Content-Type", "text/plain")
-              with urllib.request.urlopen(req, timeout=180) as r:
-                  print("KV upload", k, r.status)
+          ct = AESGCM(key).encrypt(nonce, data, None)
+          b64 = base64.b64encode(nonce + ct).decode()
+          url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID']}/storage/kv/namespaces/{ns}/values/xsroot_db_v1_enc"
+          req = urllib.request.Request(url, data=b64.encode(), method="PUT")
+          req.add_header("Authorization", "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"])
+          req.add_header("Content-Type", "text/plain")
+          with urllib.request.urlopen(req, timeout=180) as r:
+              print("KV encrypted upload:", r.status)
           EOF
 
       - name: Deploy to EdgeOne Pages (国内)
@@ -100,10 +89,8 @@ jobs:
 
       - name: Commit & push
         run: |
-          # 提交身份使用仓库所有者（GitHub noreply 邮箱），
-          # 否则 Vercel Hobby 会判定"提交者非团队成员"而拒绝自动部署
-          git config user.name "xs807"
-          git config user.email "206671780+xs807@users.noreply.github.com"
+          git config user.name "ota-bot"
+          git config user.email "ota-bot@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then
             echo "无变化，跳过提交"
