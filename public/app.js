@@ -64,7 +64,8 @@
   }
   async function loadBrand(brand) {
     if (dataCache[brand]) return dataCache[brand];
-    var map = { "OPPO": "oppo.json", "一加": "oneplus.json", "真我": "realme.json", "联想": "lenovo.json" };
+    var map = { "OPPO": "oppo.json", "一加": "oneplus.json", "真我": "realme.json",
+                "联想": "lenovo.json", "vivo": "vivo.json", "iQOO": "iqoo.json" };
     var r = await fetch("data/" + (map[brand] || "oppo.json"));
     if (!r.ok) throw new Error("数据加载失败");
     var j = await r.json();
