@@ -1,0 +1,271 @@
+{
+ "_说明": "vivo/iQOO OTA 种子：base_versions 必须是该机型真实在售版本号，脚本会用第一个成功的版本查询并自动把结果写成下次的种子。新增机型只需补 device(V型号) + model_sw(PD型号) + 一个真实版本号。",
+ "设备": [
+  {
+   "market": "iQOO 13",
+   "device": "V2408A",
+   "model_sw": "PD2408",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.19.7.W10"
+   ],
+   "brand": "iQOO",
+   "base": "16.1.19.7.W10",
+   "last_ok": "2026-09-25 15:52:01",
+   "isfull": true
+  },
+  {
+   "market": "iQOO Pad 2",
+   "device": "PA2170",
+   "model_sw": "DPD2106",
+   "type": "tablet",
+   "android": 14,
+   "base_versions": [
+    "8.7.30"
+   ],
+   "brand": "iQOO",
+   "isfull": false,
+   "base": "8.7.30",
+   "last_ok": "2026-09-25 15:52:06"
+  },
+  {
+   "market": "vivo X100",
+   "device": "V2309A",
+   "model_sw": "PD2309",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "vivo X100 Pro",
+   "device": "V2324A",
+   "model_sw": "PD2324",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "vivo X Fold3 Pro",
+   "device": "V2337A",
+   "model_sw": "PD2337",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.2.18.1.W10"
+   ],
+   "brand": "vivo",
+   "base": "16.2.18.1.W10",
+   "last_ok": "2026-09-25 15:52:02",
+   "isfull": true
+  },
+  {
+   "market": "vivo X200",
+   "device": "V2415A",
+   "model_sw": "PD2415",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "vivo X200 Pro",
+   "device": "V2405A",
+   "model_sw": "PD2405",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "vivo X200 Pro mini",
+   "device": "V2419A",
+   "model_sw": "PD2419",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "vivo X Fold5",
+   "device": "V2436A",
+   "model_sw": "PD2436",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "vivo X300",
+   "device": "V2509A",
+   "model_sw": "PD2509",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "vivo X300 Pro",
+   "device": "V2502A",
+   "model_sw": "PD2502",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "vivo S20 Pro",
+   "device": "V2430A",
+   "model_sw": "PD2430",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "vivo",
+   "isfull": true
+  },
+  {
+   "market": "iQOO 12",
+   "device": "V2307A",
+   "model_sw": "PD2307",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "iQOO",
+   "isfull": true
+  },
+  {
+   "market": "iQOO 12 Pro",
+   "device": "V2329A",
+   "model_sw": "PD2329",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "iQOO",
+   "isfull": true
+  },
+  {
+   "market": "iQOO 15",
+   "device": "V2505A",
+   "model_sw": "PD2505",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "iQOO",
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo9S Pro",
+   "device": "V2339FA",
+   "model_sw": "PD2339",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "iQOO",
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo10",
+   "device": "V2425A",
+   "model_sw": "PD2425",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "iQOO",
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo10 Pro",
+   "device": "V2426A",
+   "model_sw": "PD2426",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "iQOO",
+   "isfull": true
+  },
+  {
+   "market": "iQOO Z9 Turbo",
+   "device": "V2352A",
+   "model_sw": "PD2352",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.1.16.5.W10",
+    "16.1.19.7.W10",
+    "15.1.16.5.W10"
+   ],
+   "brand": "iQOO",
+   "isfull": true
+  }
+ ]
+}
