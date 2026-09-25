@@ -1,5 +1,5 @@
 {
- "_说明": "vivo/iQOO OTA 种子：base_versions 必须是该机型真实在售版本号，脚本会用第一个成功的版本查询并自动把结果写成下次的种子。新增机型只需补 device(V型号) + model_sw(PD型号) + 一个真实版本号。",
+ "_说明": "vivo/iQOO OTA 种子：base_versions 必须是该机型真实在售版本号，脚本会用第一个成功的版本查询并自动把结果写成下次的种子。",
  "设备": [
   {
    "market": "iQOO 13",
@@ -12,7 +12,7 @@
    ],
    "brand": "iQOO",
    "base": "16.1.19.7.W10",
-   "last_ok": "2026-09-25 15:52:01",
+   "last_ok": "2026-09-25 16:02:53",
    "isfull": true
   },
   {
@@ -25,7 +25,7 @@
     "8.7.30"
    ],
    "brand": "iQOO",
-   "isfull": false,
+   "isfull": true,
    "base": "8.7.30",
    "last_ok": "2026-09-25 15:52:06"
   },
@@ -68,7 +68,7 @@
    ],
    "brand": "vivo",
    "base": "16.2.18.1.W10",
-   "last_ok": "2026-09-25 15:52:02",
+   "last_ok": "2026-09-25 16:02:53",
    "isfull": true
   },
   {
@@ -176,12 +176,12 @@
    "type": "phone",
    "android": 16,
    "base_versions": [
-    "16.1.16.5.W10",
-    "16.1.19.7.W10",
-    "15.1.16.5.W10"
+    "16.2.20.3.W10"
    ],
    "brand": "iQOO",
-   "isfull": true
+   "isfull": true,
+   "base": "16.2.20.3.W10",
+   "last_ok": "2026-09-25 16:03:11"
   },
   {
    "market": "iQOO 12 Pro",
@@ -190,12 +190,12 @@
    "type": "phone",
    "android": 16,
    "base_versions": [
-    "16.1.16.5.W10",
-    "16.1.19.7.W10",
-    "15.1.16.5.W10"
+    "16.2.20.3.W10"
    ],
    "brand": "iQOO",
-   "isfull": true
+   "isfull": true,
+   "base": "16.2.20.3.W10",
+   "last_ok": "2026-09-25 16:03:12"
   },
   {
    "market": "iQOO 15",
@@ -265,6 +265,1167 @@
     "15.1.16.5.W10"
    ],
    "brand": "iQOO",
+   "isfull": true
+  },
+  {
+   "market": "vivo Y36 / vivo Y36m / vivo Y36i / vivo Y36s",
+   "brand": "vivo",
+   "device": "V2318A",
+   "model_sw": "PD2318",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.0.30.0.W50.V000L1",
+    "13.0.29.0.W50.V000L1",
+    "13.0.28.2.W50.V000L1",
+    "13.0.28.1.W50.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X Note",
+   "brand": "vivo",
+   "device": "V2170A",
+   "model_sw": "PD2170",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.12.20.W10.V000L1",
+    "15.3.12.10.W10.V000L1",
+    "14.2.10.16.W10.V000L1",
+    "14.2.10.15.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S16 Pro",
+   "brand": "vivo",
+   "device": "V2245A",
+   "model_sw": "PD2245",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.1.16.2.W10.V000L1",
+    "14.1.15.0.W10.V000L1",
+    "14.1.14.0.W10.V000L1",
+    "14.1.13.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S15",
+   "brand": "vivo",
+   "device": "V2203A",
+   "model_sw": "PD2203",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.2.1.26.W10.V000L1",
+    "14.2.1.22.W10.V000L1",
+    "14.2.1.18.W10.V000L1",
+    "14.2.1.14.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S15 Pro",
+   "brand": "vivo",
+   "device": "V2207A",
+   "model_sw": "PD2207",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.2.10.0.W10.V000L1",
+    "14.2.9.6.W10.V000L1",
+    "14.2.8.7.W10.V000L1",
+    "14.2.8.2.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S15e",
+   "brand": "vivo",
+   "device": "V2190A",
+   "model_sw": "PD2190",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.2.8.6.W10.V000L1",
+    "13.2.8.2.W10.V000L1",
+    "13.2.8.0.W10.V000L1",
+    "13.2.7.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S16",
+   "brand": "vivo",
+   "device": "V2244A",
+   "model_sw": "PD2244",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.1.11.2.W10.V000L1",
+    "14.1.11.1.W10.V000L1",
+    "14.1.9.2.W10.V000L1",
+    "14.1.9.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S16e",
+   "brand": "vivo",
+   "device": "V2239A",
+   "model_sw": "PD2239",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.2.11.1.W10.V000L1",
+    "13.2.10.10.W10.V000L1",
+    "13.2.10.5.W10.V000L1",
+    "13.2.10.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S17",
+   "brand": "vivo",
+   "device": "V2283A",
+   "model_sw": "PD2283",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.1.7.1.W10.V000L1",
+    "14.1.6.0.W10.V000L1",
+    "14.1.5.0.W10.V000L1",
+    "14.1.4.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S17 Pro",
+   "brand": "vivo",
+   "device": "V2284A",
+   "model_sw": "PD2284",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.1.16.1.W10.V000L1",
+    "14.1.15.2.W10.V000L1",
+    "14.1.14.0.W10.V000L1",
+    "14.1.13.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S17e",
+   "brand": "vivo",
+   "device": "V2285A",
+   "model_sw": "PD2285",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.10.0.W10.V000L1",
+    "14.1.17.0.W10.V000L1",
+    "14.1.16.0.W10.V000L1",
+    "14.1.15.3.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S17t",
+   "brand": "vivo",
+   "device": "V2282A",
+   "model_sw": "PD2282",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.1.13.0.W10.V000L1",
+    "14.1.12.0.W10.V000L1",
+    "14.1.11.0.W10.V000L1",
+    "14.1.10.6.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S18",
+   "brand": "vivo",
+   "device": "V2323A",
+   "model_sw": "PD2323",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.0.15.23.W10.V000L1",
+    "14.0.15.13.W10.V000L1",
+    "14.0.15.5.W10.V000L1",
+    "14.0.14.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S18 Pro",
+   "brand": "vivo",
+   "device": "V2344A",
+   "model_sw": "PD2344",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.6.11.W10.V000L1",
+    "14.0.11.6.W10.V000L1",
+    "14.0.11.0.W10.V000L1",
+    "14.0.10.3.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S18e",
+   "brand": "vivo",
+   "device": "V2334A",
+   "model_sw": "PD2334",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.2.15.0.W10"
+   ],
+   "isfull": true,
+   "base": "16.2.15.0.W10",
+   "last_ok": "2026-09-25 16:04:00"
+  },
+  {
+   "market": "vivo S19",
+   "brand": "vivo",
+   "device": "V2364A",
+   "model_sw": "PD2364",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.7.0.W10.V000L1",
+    "14.0.15.7.W10.V000L1",
+    "14.0.15.0.W10.V000L1",
+    "14.0.14.6.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S19 Pro",
+   "brand": "vivo",
+   "device": "V2362A",
+   "model_sw": "PD2362",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.6.20.W10.V000L1",
+    "15.1.6.13.W10.V000L1",
+    "14.0.16.0.W10.V000L1",
+    "14.0.15.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo S20",
+   "brand": "vivo",
+   "device": "V2429A",
+   "model_sw": "PD2429",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.0.13.9.W10.V000L1",
+    "15.0.13.2.W10.V000L1",
+    "15.0.13.1.W10.V000L1",
+    "15.0.12.18.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo T2",
+   "brand": "vivo",
+   "device": "V2199GA",
+   "model_sw": "PD2199",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.2.4.4.W10.V000L1",
+    "14.2.3.3.W10.V000L1",
+    "14.2.3.2.W10.V000L1",
+    "14.2.3.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo T2x",
+   "brand": "vivo",
+   "device": "V2188A",
+   "model_sw": "PD2188",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.1.10.5.W10.V000L1",
+    "13.1.10.4.W10.V000L1",
+    "13.1.10.3.W10.V000L1",
+    "13.1.10.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X Flip",
+   "brand": "vivo",
+   "device": "V2256A",
+   "model_sw": "PD2256",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.12.5.W10.V000L1",
+    "15.2.12.1.W10.V000L1",
+    "15.2.11.5.W10.V000L1",
+    "15.2.11.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X Fold",
+   "brand": "vivo",
+   "device": "V2178A",
+   "model_sw": "PD2178",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.8.2.W10.V000L1",
+    "15.3.7.5.W10.V000L1",
+    "15.3.7.3.W10.V000L1",
+    "15.3.6.11.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X Fold+",
+   "brand": "vivo",
+   "device": "V2229A",
+   "model_sw": "PD2229",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.8.2.W10.V000L1",
+    "15.3.7.18.W10.V000L1",
+    "15.3.7.15.W10.V000L1",
+    "15.3.7.10.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X Fold2",
+   "brand": "vivo",
+   "device": "V2266A",
+   "model_sw": "PD2266",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.10.1.W10.V000L1",
+    "15.2.9.4.W10.V000L1",
+    "15.2.9.3.W10.V000L1",
+    "15.2.8.5.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X Fold3",
+   "brand": "vivo",
+   "device": "V2303A",
+   "model_sw": "PD2303",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "16.2.18.1.W10"
+   ],
+   "isfull": true,
+   "base": "16.2.18.1.W10",
+   "last_ok": "2026-09-25 16:04:25"
+  },
+  {
+   "market": "vivo X100 Ultra",
+   "brand": "vivo",
+   "device": "V2366GA",
+   "model_sw": "PD2366",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.14.5.W10.V000L1",
+    "15.1.13.4.W10.V000L1",
+    "15.1.12.17.W10.V000L1",
+    "15.1.12.16.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X200 Ultra",
+   "brand": "vivo",
+   "device": "V2454A",
+   "model_sw": "PD2454",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.0.10.24.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X80",
+   "brand": "vivo",
+   "device": "V2183A",
+   "model_sw": "PD2183",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.10.25.W10.V000L1",
+    "14.2.7.12.W10.V000L1",
+    "14.2.7.10.W10.V000L1",
+    "14.2.6.7.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X80 Pro",
+   "brand": "vivo",
+   "device": "V2185A",
+   "model_sw": "PD2185",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.14.2.W10.V000L1",
+    "15.3.13.0.W10.V000L1",
+    "14.2.8.1.W10.V000L1",
+    "14.2.7.21.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X80 Pro 天玑 9000 版",
+   "brand": "vivo",
+   "device": "V2186A",
+   "model_sw": "PD2186",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.14.1.W10.V000L1",
+    "15.3.13.2.W10.V000L1",
+    "15.3.12.2.W10.V000L1",
+    "14.2.14.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X90",
+   "brand": "vivo",
+   "device": "V2241A",
+   "model_sw": "PD2241",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.7.6.W10.V000L1",
+    "15.2.6.23.W10.V000L1",
+    "15.2.6.17.W10.V000L1",
+    "14.1.14.3.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X90 Pro",
+   "brand": "vivo",
+   "device": "V2242A",
+   "model_sw": "PD2242",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.7.4.W10.V000L1",
+    "15.2.6.15.W10.V000L1",
+    "14.1.19.3.W10.V000L1",
+    "14.1.18.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo X90 Pro+",
+   "brand": "vivo",
+   "device": "V2227A",
+   "model_sw": "PD2227",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.8.1.W10.V000L1",
+    "15.2.7.6.W10.V000L1",
+    "15.2.7.1.W10.V000L1",
+    "15.2.6.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y10 (t1 版)",
+   "brand": "vivo",
+   "device": "V2168A",
+   "model_sw": "PD2168",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "11.0.21.2.W50.V000L1",
+    "11.0.20.0.W50.V000L1",
+    "11.0.18.0.W50.V000L1",
+    "11.0.17.0.W50.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y10 (t2 版)",
+   "brand": "vivo",
+   "device": "V2180A",
+   "model_sw": "PD2180",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "11.0.11.13.W10.V000L1",
+    "11.0.11.11.W10.V000L1",
+    "11.0.11.5.W10.V000L1",
+    "11.0.11.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y100",
+   "brand": "vivo",
+   "device": "V2313A",
+   "model_sw": "PD2313",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.1.17.1.W10.V000L1",
+    "14.1.16.0.W10.V000L1",
+    "14.1.15.0.W10.V000L1",
+    "14.1.14.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y35+ / vivo Y35m+",
+   "brand": "vivo",
+   "device": "V2279A",
+   "model_sw": "PD2279",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.0.20.0.W10.V000L1",
+    "13.0.19.19.W10.V000L1",
+    "13.0.19.14.W10.V000L1",
+    "13.0.19.8.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y78t",
+   "brand": "vivo",
+   "device": "V2312BA",
+   "model_sw": "PD2312",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.0.13.15.W10.V000L1",
+    "13.0.13.10.W10.V000L1",
+    "13.0.13.5.W10.V000L1",
+    "13.0.13.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y100t",
+   "brand": "vivo",
+   "device": "V2314DA",
+   "model_sw": "PD2314",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.10.3.W10.V000L1",
+    "14.1.17.3.W10.V000L1",
+    "14.1.16.0.W10.V000L1",
+    "14.1.15.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y11",
+   "brand": "vivo",
+   "device": "V2236A",
+   "model_sw": "PD2236",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "12.0.8.0.W10.V000L1",
+    "12.0.7.44.W10.V000L1",
+    "12.0.7.41.W10.V000L1",
+    "12.0.7.37.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y12",
+   "brand": "vivo",
+   "device": "V2317A",
+   "model_sw": "PD2317",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.0.11.5.W10.V000L1",
+    "13.0.11.0.W10.V000L1",
+    "13.0.10.2.W10.V000L1",
+    "13.0.10.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y200",
+   "brand": "vivo",
+   "device": "V2343A",
+   "model_sw": "PD2343",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.0.14.2.W10.V000L1",
+    "14.0.13.0.W10.V000L1",
+    "14.0.12.0.W10.V000L1",
+    "14.0.11.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y200 GT / vivo Y200 Pro 企业定制版",
+   "brand": "vivo",
+   "device": "V2361GA",
+   "model_sw": "PD2361",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.8.1.W10.V000L1",
+    "15.1.8.0.W10.V000L1",
+    "15.1.7.3.W10.V000L1",
+    "14.0.13.2.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y300 / vivo Y300c",
+   "brand": "vivo",
+   "device": "V2435A",
+   "model_sw": "PD2435",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.0.14.7.W10.V000L1",
+    "15.0.14.5.W10.V000L1",
+    "15.0.14.0.W10.V000L1",
+    "15.0.13.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y300 Pro",
+   "brand": "vivo",
+   "device": "V2410A",
+   "model_sw": "PD2410",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.11.0.W10.V000L1",
+    "15.0.9.4.W10.V000L1",
+    "15.0.8.9.W10.V000L1",
+    "15.0.8.8.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y300 Pro+",
+   "brand": "vivo",
+   "device": "V2456A",
+   "model_sw": "PD2456",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.0.8.10.W10.V000L1",
+    "15.0.8.3.W10.V000L1",
+    "15.0.7.14.W10.V000L1",
+    "15.0.7.13.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y300i",
+   "brand": "vivo",
+   "device": "V2444A",
+   "model_sw": "PD2444",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.0.13.16.W10.V000L1",
+    "15.0.13.7.W10.V000L1",
+    "15.0.13.6.W10.V000L1",
+    "15.0.13.2.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Z10x",
+   "brand": "vivo",
+   "device": "V2445A",
+   "model_sw": "PD2445",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.0.10.1.W10.V000L1",
+    "15.0.9.4.W10.V000L1",
+    "15.0.8.10.W10.V000L1",
+    "15.0.8.4.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y32",
+   "brand": "vivo",
+   "device": "V2158A",
+   "model_sw": "PD2158",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "11.0.14.17.W10.V000L1",
+    "11.0.14.15.W10.V000L1",
+    "11.0.14.10.W10.V000L1",
+    "11.0.14.5.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y35 / vivo Y35m",
+   "brand": "vivo",
+   "device": "V2230A",
+   "model_sw": "PD2230",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.0.34.0.W50.V000L1",
+    "13.0.33.0.W50.V000L1",
+    "13.0.32.1.W50.V000L1",
+    "13.0.32.0.W50.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y36c / vivo Y37",
+   "brand": "vivo",
+   "device": "V2357A",
+   "model_sw": "PD2357",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.0.17.0.W50.V000L1",
+    "14.0.16.0.W50.V000L1",
+    "14.0.15.1.W10.V000L1",
+    "14.0.15.0.W50.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y36t",
+   "brand": "vivo",
+   "device": "V2327A",
+   "model_sw": "PD2327",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.0.14.11.W10.V000L1",
+    "14.0.14.0.W10.V000L1",
+    "14.0.13.2.W10.V000L1",
+    "14.0.13.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y37c",
+   "brand": "vivo",
+   "device": "V2442A",
+   "model_sw": "PD2442",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.0.10.8.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y77",
+   "brand": "vivo",
+   "device": "V2219A",
+   "model_sw": "PD2219",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.1.15.11.W10.V000L1",
+    "13.1.15.9.W10.V000L1",
+    "13.1.15.0.W10.V000L1",
+    "13.1.14.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y77t / vivo Y78 / vivo Y78m",
+   "brand": "vivo",
+   "device": "V2278A",
+   "model_sw": "PD2278",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.0.25.9.W10.V000L1",
+    "13.0.25.8.W10.V000L1",
+    "13.0.24.5.W10.V000L1",
+    "13.0.24.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y78+ / vivo Y78+ (t1)",
+   "brand": "vivo",
+   "device": "V2271A",
+   "model_sw": "PD2271",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.1.13.0.W10.V000L1",
+    "14.1.12.2.W10.V000L1",
+    "14.1.11.3.W10.V000L1",
+    "14.1.11.2.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO 10",
+   "brand": "iQOO",
+   "device": "V2217A",
+   "model_sw": "PD2217",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.4.15.1.W10.V000L1",
+    "15.4.14.0.W10.V000L1",
+    "14.3.8.5.W10.V000L1",
+    "14.3.8.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO 11",
+   "brand": "iQOO",
+   "device": "V2243A",
+   "model_sw": "PD2243",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.12.0.W10.V000L1",
+    "15.2.11.4.W10.V000L1",
+    "15.2.10.2.W10.V000L1",
+    "15.2.9.2.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO 11 Pro",
+   "brand": "iQOO",
+   "device": "V2254A",
+   "model_sw": "PD2254",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.7.6.W10.V000L1",
+    "15.2.7.0.W10.V000L1",
+    "15.2.6.2.W10.V000L1",
+    "15.2.5.19.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO 11S",
+   "brand": "iQOO",
+   "device": "V2304A",
+   "model_sw": "PD2304",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.10.10.W10.V000L1",
+    "15.2.10.7.W10.V000L1",
+    "15.2.10.0.W10.V000L1",
+    "15.2.9.28.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO 9",
+   "brand": "iQOO",
+   "device": "V2171A",
+   "model_sw": "PD2171",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.11.1.W10.V000L1",
+    "14.2.13.3.W10.V000L1",
+    "14.2.12.3.W10.V000L1",
+    "14.2.12.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo6",
+   "brand": "iQOO",
+   "device": "V2196A",
+   "model_sw": "PD2196",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.11.4.W10.V000L1",
+    "14.2.12.5.W10.V000L1",
+    "14.2.12.2.W10.V000L1",
+    "14.2.11.5.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo7",
+   "brand": "iQOO",
+   "device": "V2231A",
+   "model_sw": "PD2231",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.3.8.2.W10.V000L1",
+    "15.3.7.6.W10.V000L1",
+    "15.3.7.0.W10.V000L1",
+    "14.2.13.12.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo7 SE",
+   "brand": "iQOO",
+   "device": "V2238A",
+   "model_sw": "PD2238",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.12.2.W10.V000L1",
+    "15.2.11.3.W10.V000L1",
+    "14.1.19.2.W10.V000L1",
+    "14.1.19.1.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo7 竞速版",
+   "brand": "iQOO",
+   "device": "V2232A",
+   "model_sw": "PD2232",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.10.35.W10.V000L1",
+    "15.2.10.20.W10.V000L1",
+    "15.2.10.10.W10.V000L1",
+    "14.1.11.17.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo8",
+   "brand": "iQOO",
+   "device": "V2301A",
+   "model_sw": "PD2301",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.11.2.W10.V000L1",
+    "14.1.13.6.W10.V000L1",
+    "14.1.13.2.W10.V000L1",
+    "14.1.13.0.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo8 Pro",
+   "brand": "iQOO",
+   "device": "V2302A",
+   "model_sw": "PD2302",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.2.6.15.W10.V000L1",
+    "14.1.9.18.W10.V000L1",
+    "14.1.9.15.W10.V000L1",
+    "14.1.9.10.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo9",
+   "brand": "iQOO",
+   "device": "V2338A",
+   "model_sw": "PD2338",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.11.2.W10.V000L1",
+    "15.1.10.2.W10.V000L1",
+    "15.1.10.0.W10.V000L1",
+    "15.1.9.13.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Neo9S Pro+",
+   "brand": "iQOO",
+   "device": "V2403A",
+   "model_sw": "PD2403",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.15.5.W10.V000L1",
+    "15.1.14.12.W10.V000L1",
+    "15.1.14.10.W10.V000L1",
+    "15.1.14.4.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO U5",
+   "brand": "iQOO",
+   "device": "V2165A",
+   "model_sw": "PD2165",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "12.0.19.17.W10.V000L1",
+    "12.0.19.13.W10.V000L1",
+    "12.0.19.11.W10.V000L1",
+    "12.0.19.5.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y300 GT",
+   "brand": "iQOO",
+   "device": "V2452GA",
+   "model_sw": "PD2452",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.11.0.W10.V000L1",
+    "15.0.9.4.W10.V000L1",
+    "15.0.8.9.W10.V000L1",
+    "15.0.8.8.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Z10 Turbo Pro",
+   "brand": "iQOO",
+   "device": "V2453A",
+   "model_sw": "PD2453",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.0.6.1.W10.V000L1",
+    "15.0.5.11.W10.V000L1",
+    "15.0.5.10.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Z6",
+   "brand": "iQOO",
+   "device": "V2220A",
+   "model_sw": "PD2220",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.2.8.1.W10.V000L1",
+    "14.2.7.0.W10.V000L1",
+    "14.2.6.9.W10.V000L1",
+    "14.2.6.8.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Z7",
+   "brand": "iQOO",
+   "device": "V2270A",
+   "model_sw": "PD2270",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.1.10.0.W10.V000L1",
+    "14.1.9.0.W10.V000L1",
+    "14.1.8.0.W10.V000L1",
+    "14.1.7.4.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Z7x",
+   "brand": "iQOO",
+   "device": "V2272A",
+   "model_sw": "PD2272",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "13.0.13.20.W10.V000L1",
+    "13.0.13.16.W10.V000L1",
+    "13.0.13.12.W10.V000L1",
+    "13.0.13.11.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y37 Pro",
+   "brand": "vivo",
+   "device": "V2354A",
+   "model_sw": "PD2354",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.0.14.5.W10.V000L1",
+    "14.0.14.2.W10.V000L1",
+    "14.0.13.9.W10.V000L1",
+    "14.0.13.8.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "vivo Y200t",
+   "brand": "vivo",
+   "device": "V2353DA",
+   "model_sw": "PD2353",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "14.0.11.4.W10.V000L1",
+    "14.0.10.1.W10.V000L1",
+    "14.0.9.0.W10.V000L1",
+    "14.0.8.7.W10.V000L1"
+   ],
+   "isfull": true
+  },
+  {
+   "market": "iQOO Z9 Turbo+",
+   "brand": "iQOO",
+   "device": "V2417A",
+   "model_sw": "PD2417",
+   "type": "phone",
+   "android": 16,
+   "base_versions": [
+    "15.1.8.4.W10.V000L1",
+    "15.1.8.1.W10.V000L1",
+    "15.1.7.15.W10.V000L1",
+    "15.1.7.9.W10.V000L1"
+   ],
    "isfull": true
   }
  ]
