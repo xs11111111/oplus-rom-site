@@ -19,6 +19,8 @@ BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(BASE, "database", "OPLUS全部版本信息_CN_标准格式.json")
 # 联想：独立数据源（无 OTA版本/安全补丁，线刷为主），与 OPLUS 合并输出
 LENOVO_DB = os.path.join(BASE, "database", "联想线刷_标准格式.json")
+# vivo / iQOO：独立数据源（vivo 官方 OTA 全量包 / 增量包）
+VIVO_DB = os.path.join(BASE, "database", "VIVO_iQOO_CN_标准格式.json")
 OUT = os.path.join(BASE, "public", "data")
 
 BRAND_KEY = {
@@ -26,6 +28,8 @@ BRAND_KEY = {
     "一加": "oneplus",
     "真我": "realme",
     "联想": "lenovo",
+    "vivo": "vivo",
+    "iQOO": "iqoo",
 }
 
 _KEEP = (
@@ -45,6 +49,15 @@ def main():
                 ldata = json.load(f)
             lrows = ldata.get("结果", ldata) if isinstance(ldata, dict) else ldata
             rows = rows + [r for r in lrows if str(r.get("品牌") or "").strip() == "联想"]
+        except Exception:
+            pass
+    if os.path.exists(VIVO_DB):
+        try:
+            with open(VIVO_DB, encoding="utf-8-sig") as f:
+                vdata = json.load(f)
+            vrows = vdata.get("结果", vdata) if isinstance(vdata, dict) else vdata
+            rows = rows + [r for r in vrows
+                           if str(r.get("品牌") or "").strip() in ("vivo", "iQOO")]
         except Exception:
             pass
 
