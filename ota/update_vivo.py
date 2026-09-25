@@ -302,7 +302,12 @@ def main() -> int:
             except Exception as e:
                 r = {"ok": False, "error": str(e)}
             if not r.get("ok"):
-                print(f"  [跳过] {name}：{str(r.get('error'))[:100]}")
+                err = str(r.get("error") or "")
+                if "210" in err:
+                    # retcode 210 = 服务器没有可推送的更新（该机型当前没有待升级版本）
+                    print(f"  [已最新] {name}：服务器无更新推送（库里已有最新包）")
+                else:
+                    print(f"  [跳过] {name}：{err[:100]}")
                 failed.append(name)
                 continue
             ver = r["version"]
