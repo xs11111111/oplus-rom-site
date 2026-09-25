@@ -225,7 +225,7 @@ def query_seed(seed: dict, pool=None) -> dict:
     for v in list(own) + list(pool or []) + KNOWN_POOL:
         if v and v not in cands:
             cands.append(v)
-    cands = cands[:10]                      # 控制请求量
+    cands = cands[:7]                       # 控制请求量（自带种子优先，其后才是版本池）
 
     modes = [True, False] if seed.get("isfull", True) else [False, True]
     last = ""
