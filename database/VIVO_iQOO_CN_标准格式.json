@@ -1,5 +1,5 @@
 {
- "生成时间": "2026-09-29 01:33:07",
+ "生成时间": "2026-09-30 01:05:21",
  "说明": "vivo / iQOO 国行 OTA 全量包（官方 sysupgrade.vivo.com.cn 接口）",
  "结果": [
   {
@@ -57864,6 +57864,29 @@
    "SHA256": "900c3bdcf0b32326fc04dc5200b831029366bea3599996583b4da6d05bda6c53",
    "链接": "https://sysuptxdl.vivo.com.cn/upgrade/oem/files/202609202347197aec22f5e534aafd0a6fe6adcd40c688.zip",
    "更新说明": "https://sysdesc.vivo.com.cn/upgrade/h5/2026/09/2026092817220847492274-2/index.html",
+   "来源": "vivo官方OTA接口",
+   "基础版本": "",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "vivo",
+   "机型": "vivo X Fold3 Pro",
+   "型号": "V2337A",
+   "类型": "卡刷包",
+   "版本": "16.2.18.6.W10",
+   "版本名": "16.2.18.6.W10.V000L1",
+   "OTA版本": "16.2.18.6.W10.V000L1",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "系统": "Funtouch 16.0",
+   "Android版本": "16",
+   "包类型": "AB",
+   "文件名": "202609092046225f10203f190341854f969673bc247160.zip",
+   "大小(字节)": "9514062330",
+   "SHA256": "6ff4bc57a97f750f958bdb11f2dcd54586e726b668da511d754212d4d2cc0f79",
+   "链接": "https://sysuptxdl.vivo.com.cn/upgrade/oem/files/202609092046225f10203f190341854f969673bc247160.zip",
+   "更新说明": "https://sysdesc.vivo.com.cn/upgrade/h5/2026/09/202609181054240007963-2/index.html",
    "来源": "vivo官方OTA接口",
    "基础版本": "",
    "状态": "ok",
