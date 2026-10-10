@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-10-01 01:02:34",
+ "生成时间": "2026-10-10 01:31:37",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102828,6 +102828,62 @@
    "安全补丁": "2026-09-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=de4d7d88c27b2bd6bd36b624c78b3e0b&p=a6c78fdd375c888b3bcedbab479934379126f5e8186254f3d7b600bb962d0593beed31dbb529392fbf3ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6abccea492ce7c01836a7b58&taste=0&supportDLTaste=0&mode=1&tr=manual&s=9d96d85cd7fac2f4717c9ede7bb716fd",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K13 Turbo Pro",
+   "型号": "PLE110",
+   "类型": "卡刷包",
+   "版本": "PLE110_16.0.10.600(CN01)",
+   "OTA版本": "PLE110_11.C.58_1580_202609030035",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=96e36ef9347e99f4cdfd201674d3c865&p=a6c78fdd375c888a3aced4ae429b6064c424ffe5423554ff8dec5bb0902b529aedb830d8ee7e3175ef6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ac8667e76d168017ee80682&taste=0&supportDLTaste=0&mode=1&tr=manual&s=2e35e3a9b095b000b3b1d7b22ae9b194",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 2V",
+   "型号": "PHP110",
+   "类型": "卡刷包",
+   "版本": "PHP110_16.0.5.1301(CN01)",
+   "OTA版本": "PHP110_11.H.12_3120_202609081744",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=cba1f5752a0d4dd4b2cb5ba71c0d2a11&p=a6c78fdd375c888b39ce8eab45cc32649073ffb74c3254a6d4b803b894285794e2b83088e07f6523ba3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ac9864c76d168017ee8086f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b53d64e8d287f3ee80d47df7a7b827fd",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Turbo 6",
+   "型号": "PLU110",
+   "类型": "卡刷包",
+   "版本": "PLU110_16.0.10.600(CN01)",
+   "OTA版本": "PLU110_11.A.55_0550_202609111240",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=4e47f2f79fb5171ea0c156be6621b6df&p=a6c78fdd375c888b3dcedeac109c38679221fbe44c6f54ffd1b75becc3795292bbbd6ad8e52c3121bd3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ac8a29492ce7c01836a7ed1&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7281b9c797f2905944a5b01f96a354d0",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo5",
+   "型号": "RMX3706",
+   "类型": "卡刷包",
+   "版本": "RMX3706_16.0.5.1310(CN01)",
+   "OTA版本": "RMX3706_11.H.44_3440_202609111902",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=285883e15c28a7e0b4a8b64f7afde663&p=a6c78fdd375c888b3dcedfac449d3267c324a8e51c3754f1d6e803bac02c5197bfba6bdcb5783875b43cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ac89c3f92ce7c01836a7eca&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cc71e34bf455f6c3165e337779e6df50",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
