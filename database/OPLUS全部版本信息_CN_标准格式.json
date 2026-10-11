@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-10-10 01:31:37",
+ "生成时间": "2026-10-11 00:42:11",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102884,6 +102884,20 @@
    "安全补丁": "2026-09-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=285883e15c28a7e0b4a8b64f7afde663&p=a6c78fdd375c888b3dcedfac449d3267c324a8e51c3754f1d6e803bac02c5197bfba6bdcb5783875b43cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ac89c3f92ce7c01836a7eca&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cc71e34bf455f6c3165e337779e6df50",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 Pro+",
+   "型号": "PFZM10",
+   "类型": "卡刷包",
+   "版本": "PFZM10_15.0.0.2002(CN01)",
+   "OTA版本": "PFZM10_11.H.30_3300_202609091132",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-e333488b03363c35e7e79608157fb31e/component-ota/26/09/10/d6781278955d4fd080e9168c2564fe87.zip",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
