@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-10-13 02:52:59",
+ "生成时间": "2026-10-14 00:51:34",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -102996,6 +102996,20 @@
    "安全补丁": "2026-09-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=c7b2633a0f9c4f99ffc1091b19239445&p=a6c78fdd375c888b3fce8fab459667679171fee2196754a280bd5ab99f2f5993eeb8378eee79332ebe39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6accc37c92ce7c01836a8643&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a1d9ef71b3e024149ca5cdbf46d4086e",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13 Pro 至尊版",
+   "型号": "RMX3989",
+   "类型": "卡刷包",
+   "版本": "RMX3989_16.0.5.1302(CN01)",
+   "OTA版本": "RMX3989_11.F.30_2300_202609151048",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=c1b76b313c54d5526b7b2e81768fd7d4&p=a6c78fdd375c888b3cced9a741ce3332c524ffe9186554f683eb00ec927b579aecb96ad3e62b6525ef6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6accb1b492ce7c01836a862a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=77ee5b59e529964353e36ee5950d3e5c",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
