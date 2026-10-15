@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-10-14 00:51:34",
+ "生成时间": "2026-10-15 00:17:38",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -103010,6 +103010,62 @@
    "安全补丁": "2026-09-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=c1b76b313c54d5526b7b2e81768fd7d4&p=a6c78fdd375c888b3cced9a741ce3332c524ffe9186554f683eb00ec927b579aecb96ad3e62b6525ef6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6accb1b492ce7c01836a862a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=77ee5b59e529964353e36ee5950d3e5c",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 15",
+   "型号": "PLK110",
+   "类型": "卡刷包",
+   "版本": "PLK110_16.0.10.502(CN01)",
+   "OTA版本": "PLK110_11.A.75_0750_202609100021",
+   "安全补丁": "2026-08-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=101811bfe690af22062acceef2889b45&p=a6c78fdd375c888b39ce89fb46cd65369172ffe64e3454a6d0eb03b0967e0095e8bd65d9e47c3324bf6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6acf37827d8131017f156cd7&taste=0&supportDLTaste=0&mode=1&tr=manual&s=67dcc9f2d9d0e088278b71a7fbfaafd2",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Turbo 6X",
+   "型号": "PYS110",
+   "类型": "卡刷包",
+   "版本": "PYS110_16.0.5.1301(CN01)",
+   "OTA版本": "PYS110_11.A.44_0440_202609212138",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=9107ac1f8a5d938f5d930a68b89f978b&p=a6c78fdd375c88883bced8ac119831609f75abb74d3354f3d7b800bc9e2a0595b9bc37d9b67f6175eb33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6acf3fbe7d8131017f156d07&taste=0&supportDLTaste=0&mode=1&tr=manual&s=be31e7ea9ae0006f12bf85fdded431fe",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13 Pro+",
+   "型号": "RMX3920",
+   "类型": "卡刷包",
+   "版本": "RMX3920_16.0.5.1302(CN01)",
+   "OTA版本": "RMX3920_11.F.30_2300_202609151046",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=481f4bec87ce06a7a8d46a3ca5d0fb2f&p=a6c78fdd375c888b3cce8ffe169763679623f5b54a6554a185ea00b1977d509abebc348fe0796227b86ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6acf3e9a350d39017fff0e7e&taste=0&supportDLTaste=0&mode=1&tr=manual&s=729c07534c7407e88bee9b816baaf444",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo5 SE",
+   "型号": "RMX3700",
+   "类型": "卡刷包",
+   "版本": "RMX3700_16.0.5.1300(CN01)",
+   "OTA版本": "RMX3700_11.H.44_3440_202609111902",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=d761e049163cc470d72598cd6546960e&p=a6c78fdd375c888b3fcedda947cd3131c573fae51e3554f28ce85abe93280291beeb618aee703926eb6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6acf3279350d39017fff0e38&taste=0&supportDLTaste=0&mode=1&tr=manual&s=271e542b30aa37104cf5d1c1f96e209a",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
