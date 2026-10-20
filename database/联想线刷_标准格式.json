@@ -1,5 +1,5 @@
 ﻿{
-  "生成时间": "2026-10-18 23:54:24",
+  "生成时间": "2026-10-20 00:55:42",
   "说明": "联想平板线刷 ROM（官方接口每日更新，无 OTA版本/安全补丁，链接为 http 需重定向）",
   "结果": [
     {
@@ -483,11 +483,11 @@
       "机型": "小新平板Pro GT 13",
       "型号": "TB378FC",
       "类型": "线刷包",
-      "版本": "TB378_ZUXOS_2.0.10.278",
+      "版本": "TB378_ZUXOS_2.0.10.320",
       "OTA版本": "",
       "安全补丁": "",
       "地区": "CN",
-      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB378_ZUXOS_2.0.10.278_Tool.7z",
+      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB378_ZUXOS_2.0.10.320_Tool.7z",
       "来源": "联想官方接口(getPadFlashingMachine)",
       "状态": "ok",
       "错误": ""
@@ -511,11 +511,11 @@
       "机型": "拯救者Y700 五代",
       "型号": "TB323FU",
       "类型": "线刷包",
-      "版本": "TB323_ZUXOS_2.0.12.088",
+      "版本": "TB323_ZUXOS_2.0.12.236",
       "OTA版本": "",
       "安全补丁": "",
       "地区": "CN",
-      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB323_ZUXOS_2.0.12.088_Tool.7z",
+      "链接": "http://zsk-cdn.lenovows.com/知识库/Flash_tool_image/TB323_ZUXOS_2.0.12.236_Tool.7z",
       "来源": "联想官方接口(getPadFlashingMachine)",
       "状态": "ok",
       "错误": ""
