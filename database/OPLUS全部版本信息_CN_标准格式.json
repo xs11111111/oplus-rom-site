@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-10-22 00:26:06",
+ "生成时间": "2026-10-23 00:21:52",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -103332,6 +103332,34 @@
    "安全补丁": "2026-09-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=b9019169aa393d3a577c8250d6be7c36&p=a6c78fdd375c888b38ced4ad4bcb60649723a8b4486e54f0d6bb5ab9c32f51c3b8ee6bdfe32b3222b46ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ad5f9f37d8131017f157561&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0695fe52f3651a6f60f615b2225a6505",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A93s",
+   "型号": "PFGM00",
+   "类型": "卡刷包",
+   "版本": "PFGM00_11_C.27",
+   "OTA版本": "PFGM00_11.C.27_1270_202608241638",
+   "安全补丁": "2025-03-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-0df2b8ab128d6658b159d2dd53ff78c8/component-ota/26/09/01/2cfcb23012f64a3caaa0c2888b0fb6f7.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno14 Pro",
+   "型号": "PKZ110",
+   "类型": "卡刷包",
+   "版本": "PKZ110_16.0.10.600(CN01)",
+   "OTA版本": "PKZ110_11.C.34_1340_202609161624",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=da49a17924ce99be8b8cd65edc325d8c&p=a6c78fdd375c888b3ece8ba813c93566c425f9b34e6654ff82b85ab99e7b56c1e8b937dcb17d6171eb68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ad9e1017d8131017f157c37&taste=0&supportDLTaste=0&mode=1&tr=manual&s=d58d062bc17698c0e97d15c7b7f43f40",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
