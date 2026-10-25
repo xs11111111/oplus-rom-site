@@ -14,7 +14,9 @@
   .card { background: #fff; border: 1px solid #E8EBF2; border-radius: 14px; padding: 20px; margin-bottom: 16px; }
   .card h2 { font-size: 15px; margin-bottom: 14px; }
   label { display: block; font-size: 12px; color: #8A93A6; margin: 10px 0 4px; }
-  input, select { width: 100%; height: 36px; border: 1px solid #DDE2EC; border-radius: 8px; padding: 0 10px; font-size: 13px; }
+  input, select, textarea { width: 100%; border: 1px solid #DDE2EC; border-radius: 8px; padding: 0 10px; font-size: 13px; font-family: inherit; }
+  input, select { height: 36px; }
+  textarea { min-height: 110px; padding: 10px; resize: vertical; }
   button { height: 36px; border: 0; border-radius: 8px; padding: 0 16px; font-size: 13px; cursor: pointer; }
   .btn-primary { background: #2F6BFF; color: #fff; font-weight: 600; }
   .btn-primary:hover { background: #1E56E0; }
@@ -43,6 +45,7 @@
   .ops button { margin: 2px 3px 2px 0; height: 28px; padding: 0 10px; font-size: 12px; }
   .ops .btn-success, .ops .btn-danger { background: transparent; border: 1px solid currentColor; }
   .scroll { overflow-x: auto; }
+  .ai-answer { min-height: 90px; margin-top: 12px; padding: 12px; border-radius: 8px; background: #F8FAFF; white-space: pre-wrap; word-break: break-word; font-size: 13px; line-height: 1.65; }
 </style>
 </head>
 <body>
@@ -74,6 +77,17 @@
       <div class="stat"><b id="statTotal">0</b><span>账户总数</span></div>
       <div class="stat"><b id="statBan">0</b><span>已封禁</span></div>
       <div class="stat"><b id="statAdmin">0</b><span>管理员</span></div>
+    </div>
+
+    <div class="card">
+      <h2>DeepSeek 网站助手</h2>
+      <label for="aiPrompt">向 AI 提问（密钥仅保存在服务端）</label>
+      <textarea id="aiPrompt" maxlength="6000" placeholder="例如：分析今天的登录异常，或给出网站安全优化建议"></textarea>
+      <div style="margin-top:12px">
+        <button id="aiAskBtn" class="btn-primary">发送</button>
+        <span id="aiMsg" class="msg" style="margin-left:8px"></span>
+      </div>
+      <div id="aiAnswer" class="ai-answer">AI 回复会显示在这里。</div>
     </div>
 
     <div class="card">

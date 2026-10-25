@@ -1,21 +1,12 @@
 // POST /api/pub-link —— 免登录查询接口（供另一台服务器上的工具使用）
-// 与 /api/link 的区别：不需要账号登录 token，只做 IP 限速 + 可选共享密钥(PUB_API_KEY)。
+// 与 /api/link 的区别：不需要账号登录 token，但必须携带共享密钥(PUB_API_KEY)。
 // body: { model, versions: ["版本串", ...], type?, key? }
 //   匹配规则与 /api/link 完全一致：型号精确 + 任一版本字段命中。
 // 限流：每 IP 20 次/分（固定机器调用足够；比登录接口更严，防止被爬）。
-// 可选：配置环境变量 PUB_API_KEY 后，必须携带 X-API-Key 头或 key 参数才可用。
-import { json, readBody, clientIp } from './_lib.js';
+// 共享密钥只允许放在 X-API-Key 请求头中，避免进入正文日志或调用参数。
+import { json, readBody, clientIp, guardRate, hashToken } from './_lib.js';
 
 const RATE_IP_LIMIT = 20;
-async function checkRate(env, key, limit) {
-  const minute = Math.floor(Date.now() / 60000);
-  const k = 'rl:publink:' + key + ':' + minute;
-  const cur = parseInt((await env.USERS_KV.get(k)) || '0', 10);
-  if (cur >= limit) return false;
-  await env.USERS_KV.put(k, String(cur + 1), { expirationTtl: 90 });
-  return true;
-}
-
 const KV_DB_ENC = 'xsroot_db_v1_enc';
 const KV_DB_KEY = 'xsroot_db_v1';
 const DB_NAME = 'OPLUS全部版本信息_CN_标准格式.json';
@@ -103,19 +94,17 @@ export async function onRequestPost({ request, env }) {
   if (!model) return json(400, { ok: false, error: '缺少型号 model' });
   if (versions.length === 0) return json(400, { ok: false, error: '缺少版本 versions' });
 
-  // 可选共享密钥：配置了 PUB_API_KEY 后必须匹配（另一台服务器两端配置同一个 key）
+  // 共享密钥必须配置并匹配；未配置时失败关闭，不能退化成公开 ROM 链接接口。
   const pubKey = String(env.PUB_API_KEY || '').trim();
-  if (pubKey) {
-    const headerKey = String(request.headers.get('X-API-Key') || '').trim();
-    const bodyKey = String(body.key || '').trim();
-    if (headerKey !== pubKey && bodyKey !== pubKey) {
-      return json(401, { ok: false, error: '缺少或错误的共享密钥 X-API-Key' });
-    }
+  if (!pubKey) return json(503, { ok: false, error: '服务器共享密钥尚未配置' });
+  const headerKey = String(request.headers.get('X-API-Key') || '').trim();
+  if (!headerKey || await hashToken(headerKey) !== await hashToken(pubKey)) {
+    return json(401, { ok: false, error: '缺少或错误的共享密钥 X-API-Key' });
   }
 
   const ip = clientIp(request);
   // 限速：每 IP 每分钟 20 次
-  if (ip && !(await checkRate(env, 'ip:' + ip, RATE_IP_LIMIT))) {
+  if (ip && !(await guardRate(env, ip, 'publink', RATE_IP_LIMIT, 60))) {
     return json(429, { ok: false, error: '请求过于频繁，请稍后再试（每 IP 每分钟 20 次）' });
   }
 

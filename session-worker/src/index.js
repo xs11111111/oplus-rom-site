@@ -8,7 +8,7 @@
 //   - 工具 / 网站 / 后台 三组可同时共存（同一账号可同时登录工具+网站+后台）
 //   - 测试账号（multiDevice）：多设备自由并存，互不踢除
 // 存储键：
-//   s:<username> = { tool, site, admin: {token,device} } 或 { multi:true, tokens:{token:device} }
+//   s:<username> = { tool, site, admin: {token,device,expires} } 或 { multi:true, tokens:{token:{device,expires}} }
 //   t:<token>    = username
 
 /// 按 device 前缀分会话组：web-admin-=后台 / web-=网站 / 其余=工具
@@ -243,12 +243,15 @@ export class SessionDO {
       const username = String(body.username || '').trim();
       const token = String(body.token || '');
       const device = String(body.device || '').trim();
-      if (!username || !token) return Response.json({ ok: false, error: '参数缺失' });
+      const expires = Number(body.expires || 0);
+      if (!username || !token || !Number.isSafeInteger(expires) || expires <= Date.now()) {
+        return Response.json({ ok: false, error: '参数缺失或会话已过期' }, { status: 400 });
+      }
       // 测试账号（multiDevice）：多设备同时在线，互不踢除
       if (body.multiDevice === true) {
         const old = await st.get('s:' + username);
         const tokens = (old && old.tokens) ? old.tokens : {};
-        tokens[token] = device;
+        tokens[token] = { device, expires };
         await st.put('t:' + token, username);
         await st.put('s:' + username, { multi: true, tokens, updatedAt: Date.now() });
         return Response.json({ ok: true, kickedOld: false });
@@ -259,7 +262,7 @@ export class SessionDO {
       const kickedOld = !!(prevSame && prevSame.token && prevSame.device !== device);
       // 同组旧会话令牌立即作废；不同组（工具/网站/后台）互不踢除，可共存
       if (prevSame && prevSame.token) await st.delete('t:' + prevSame.token);
-      s[group] = { token, device, updatedAt: Date.now() };
+      s[group] = { token, device, expires, updatedAt: Date.now() };
       await st.put('t:' + token, username);
       await st.put('s:' + username, s);
       return Response.json({ ok: true, kickedOld, prevToken: prevSame ? prevSame.token : '' });
@@ -275,8 +278,15 @@ export class SessionDO {
       if (!s) return Response.json({ ok: true, valid: false, kicked: false });
       // 多设备会话：任意在册 token 均有效
       if (s.multi && s.tokens) {
-        if (s.tokens[token] !== undefined) {
+        const current = s.tokens[token];
+        if (current && typeof current === 'object' && Number(current.expires) > Date.now()) {
           return Response.json({ ok: true, valid: true, kicked: false, username });
+        }
+        if (current !== undefined) {
+          delete s.tokens[token];
+          await st.delete('t:' + token);
+          if (Object.keys(s.tokens).length) await st.put('s:' + username, s);
+          else await st.delete('s:' + username);
         }
         return Response.json({ ok: true, valid: false, kicked: false });
       }
@@ -284,6 +294,13 @@ export class SessionDO {
       const group = groupOf(device);
       const cur = s[group];
       if (cur && cur.token === token) {
+        if (!Number.isFinite(Number(cur.expires)) || Number(cur.expires) <= Date.now()) {
+          await st.delete('t:' + token);
+          delete s[group];
+          if (s.tool || s.site || s.admin) await st.put('s:' + username, s);
+          else await st.delete('s:' + username);
+          return Response.json({ ok: true, valid: false, kicked: false, username });
+        }
         const kicked = !!(cur.device && device && cur.device !== device);
         return Response.json({ ok: true, valid: true, kicked, username });
       }
@@ -315,47 +332,42 @@ export class SessionDO {
     }
 
     if (action === 'logout') {
-      // 立即作废指定令牌（分组内移除）
+      // 只作废令牌自身；禁止仅凭 username 或 device 清理其他会话。
       const token = String(body.token || url.searchParams.get('token') || '');
-      const username = String(body.username || url.searchParams.get('username') || '').trim();
-      const device = String(body.device || url.searchParams.get('device') || '').trim();
+      let username = String(body.username || url.searchParams.get('username') || '').trim();
       let cleared = false;
-      if (token) {
-        await st.delete('t:' + token);
-        cleared = true;
+      if (!token) return Response.json({ ok: false, error: '缺少令牌' }, { status: 400 });
+      const mappedUsername = String((await st.get('t:' + token)) || '');
+      if (!mappedUsername || (username && username !== mappedUsername)) {
+        return Response.json({ ok: false, error: '令牌与账号不匹配' }, { status: 403 });
       }
+      username = mappedUsername;
       if (username) {
         const s = await st.get('s:' + username);
         if (s) {
           if (s.multi && s.tokens) {
-            if (token && s.tokens[token] !== undefined) {
+            if (s.tokens[token] !== undefined) {
               delete s.tokens[token];
-              await st.put('s:' + username, s);
+              if (Object.keys(s.tokens).length) await st.put('s:' + username, s);
+              else await st.delete('s:' + username);
               cleared = true;
-            } else if (!token && device) {
-              for (const [tk, dv] of Object.entries(s.tokens)) {
-                if (dv === device) { delete s.tokens[tk]; await st.delete('t:' + tk); cleared = true; }
-              }
-              await st.put('s:' + username, s);
             }
           } else {
-            const group = groupOf(device);
-            if (s[group]) {
-              if (s[group].token) await st.delete('t:' + s[group].token);
-              delete s[group];
-              await st.put('s:' + username, s);
-              cleared = true;
-            } else if (!device) {
-              // 未指定 device：清除全部
-              for (const g of ['tool', 'site', 'admin']) {
-                if (s[g] && s[g].token) await st.delete('t:' + s[g].token);
+            for (const g of ['tool', 'site', 'admin']) {
+              if (s[g] && s[g].token === token) {
+                delete s[g];
+                cleared = true;
+                break;
               }
-              await st.delete('s:' + username);
-              cleared = true;
+            }
+            if (cleared) {
+              if (s.tool || s.site || s.admin) await st.put('s:' + username, s);
+              else await st.delete('s:' + username);
             }
           }
         }
       }
+      if (cleared) await st.delete('t:' + token);
       return Response.json({ ok: true, cleared });
     }
 

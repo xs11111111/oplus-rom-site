@@ -1,29 +1,14 @@
 import { json, readBody, getUser, putUser, hashPassword, verifyPassword, makeToken, now, migrateLegacy, clientIp, getBan, registerFail, clearFails, accountLocked, registerAccFail, clearAccFail, auditLog, hashToken } from './_lib.js';
 
-const TTL = 8 * 3600 * 1000;   // 登录令牌 8 小时；工具/网站运行中每次 verify 自动滑动续期，退出后即失效
+const TTL = 8 * 3600 * 1000;   // 登录令牌固定有效 8 小时，退出或改密后立即失效
 
-/// 通过 IP 查询地区：优先 Cloudflare 国家码，再尝试 ip-api.com 详细省市（3 秒超时兜底）
-async function ipRegion(ip, request) {
-  if (!ip) return '';
-  let region = '';
-  try { region = String(request.headers.get('CF-IPCountry') || '').toUpperCase(); } catch (e) { /* 忽略 */ }
-  try {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 3000);
-    const r = await fetch(
-      'http://ip-api.com/json/' + encodeURIComponent(ip) + '?lang=zh-CN&fields=status,country,regionName,city',
-      { signal: controller.signal, headers: { 'User-Agent': 'xsroot-site' } }
-    );
-    clearTimeout(timer);
-    if (r.ok) {
-      const j = await r.json();
-      if (j && j.status === 'success') {
-        const parts = [j.country, j.regionName, j.city].filter(Boolean);
-        if (parts.length) region = parts.join(' ');
-      }
-    }
-  } catch (e) { /* 第三方失败时保留国家码 */ }
-  return region || '';
+/// 仅使用 Cloudflare 已提供的请求地理信息，不把访客 IP 发给第三方服务。
+function ipRegion(request) {
+  const cf = request.cf || {};
+  const parts = [cf.country || request.headers.get('CF-IPCountry'), cf.region, cf.city]
+    .map((value) => String(value || '').trim())
+    .filter(Boolean);
+  return parts.join(' ');
 }
 
 
@@ -76,7 +61,7 @@ export async function onRequestPost({ request, env }) {
   // 记录登录来源：IP / 机器码 / 地区（地区通过 IP 反查）
   u.last_ip = ip;
   u.last_machine = machine;
-  u.last_region = await ipRegion(ip, request);
+  u.last_region = ipRegion(request);
   u.last_request_ip = ip;
   u.last_request_at = now();
   try {
@@ -89,11 +74,15 @@ export async function onRequestPost({ request, env }) {
     const stub = env.SESSION.get(id);
     const resp = await stub.fetch('https://session/do?action=login', {
       method: 'POST',
-      body: JSON.stringify({ username: name, token, device: machine, multiDevice: !!u.is_test }),
+      body: JSON.stringify({ username: name, token, device: machine, multiDevice: !!u.is_test, expires: u.token_expires }),
     });
     const data = await resp.json();
+    if (!resp.ok || data.ok !== true) throw new Error('会话服务拒绝登录');
     kickedOld = data.kickedOld === true;
-  } catch (e) { /* DO 不可用时退化为不踢（登录仍成功） */ }
+  } catch (e) {
+    await auditLog(env, 'login_session_fail', name, ip, '会话服务不可用');
+    return json(503, { ok: false, error: '会话服务暂时不可用，请稍后重试' });
+  }
   await auditLog(env, 'login_ok', name, ip, '登录成功');
   return json(200, { ok: true, token, username: name, is_admin: !!u.is_admin, is_super: !!u.is_super, expires: u.token_expires, kicked_old: kickedOld });
 }

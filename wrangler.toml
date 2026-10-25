@@ -16,12 +16,13 @@ database_id = "78fc71dd-0616-461a-b066-19162cb04ab7"
 [vars]
 # 非敏感构建/运行变量（wrangler pages deploy 会用本文件的 [vars] 覆盖项目 plain_text 环境变量，必须保留）
 ADMIN_USER = "admin"
+DEEPSEEK_MODEL = "deepseek-flash"
 DL_123_BASE = "https://1817502678.cdn.123clouddisk.com"
 DL_123_TTL = "300"
 DL_123_UID = "1817502678"
 
 # 敏感配置（密码 / 密钥 / Token）一律使用 Cloudflare Pages Secrets（wrangler pages secret put）：
-#   DL_123_KEY、DB_ENC_KEY、PUB_API_KEY
+#   DL_123_KEY、DB_ENC_KEY、PUB_API_KEY、ALTCHA_HMAC_KEY（至少 32 个随机字符）、DEEPSEEK_API_KEY
 # 严禁把敏感值写进本文件提交到仓库。
 
 [durable_objects]

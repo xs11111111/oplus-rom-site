@@ -2,10 +2,10 @@
 
 OPPO / 一加 / 真我 国行 ROM（卡刷包 / 线刷包）版本链接查询网站。
 
-- 前端：纯静态（无框架、无构建步骤），按品牌分片加载数据
+- 前端：纯静态页面，源码位于 `src/`，部署前生成 `public/` 中的混淆版本
 - 数据源：`database/OPLUS全部版本信息_CN_标准格式.json`（13,934 条）
 - 更新：GitHub Actions 每天自动跑 OTA 查询，新版本合并回数据库并重新生成站点数据
-- 部署：一键部署到 Vercel（GitHub 集成自动部署）
+- 部署：Cloudflare Pages + 独立 Durable Object 会话 Worker
 
 ## 目录结构
 
@@ -13,7 +13,7 @@ OPPO / 一加 / 真我 国行 ROM（卡刷包 / 线刷包）版本链接查询�
 ├── public/                  # 网站静态文件（Vercel 输出目录）
 │   ├── index.html
 │   ├── style.css
-│   ├── app.js
+│   ├── app.js                 # 构建生成的压缩混淆文件（不要直接编辑）
 │   └── data/                # 按品牌分片数据（meta/oppo/oneplus/realme.json）
 ├── database/
 │   └── OPLUS全部版本信息_CN_标准格式.json   # 主数据库（每日更新）
@@ -28,25 +28,19 @@ OPPO / 一加 / 真我 国行 ROM（卡刷包 / 线刷包）版本链接查询�
 └── vercel.json
 ```
 
-## 一键部署到 Vercel
+## 部署
 
-1. 把本项目推送到 GitHub 仓库：
-   ```bash
-   git init
-   git add -A
-   git commit -m "init"
-   git branch -M main
-   git remote add origin https://github.com/<你的用户名>/oplus-rom-site.git
-   git push -u origin main
-   ```
-2. 打开 [vercel.com/new](https://vercel.com/new)，导入刚创建的仓库：
-   - Framework Preset：选 **Other**（纯静态，无需构建命令）
-   - 无需配置任何环境变量
-   - 点击 **Deploy**
-3. 完成。之后每次 GitHub Actions 更新数据并 push，Vercel 会自动重新部署。
+推送到 `main` 后，`.github/workflows/deploy.yml` 会先安装依赖、执行审计和测试，
+随后依次部署 `xsroot-session` 会话 Worker 与 `oplus-rom-site` Pages 项目。
 
-> 国内直连 Vercel 较慢，可在 Vercel 项目 Settings → Domains 绑定自己的域名，
-> 或使用 Cloudflare Pages 替代（同样支持 GitHub 自动部署，把输出目录设为 `public` 即可）。
+GitHub Actions 需要配置 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID`。
+Pages 项目的敏感值必须使用 Cloudflare Secret 保存，至少包括：
+`DB_ENC_KEY`、`PUB_API_KEY`、`ALTCHA_HMAC_KEY`、`DL_123_KEY` 和
+`DEEPSEEK_API_KEY`。任何密钥都不得提交到仓库。
+
+管理后台中的 DeepSeek 助手只通过服务端 `/api/admin/ai` 调用 API；浏览器不会接触密钥。
+当前建议的便记入口是 ROM 站 `xsrom.pages.dev`、视频站 `xsmedia.pages.dev`。
+Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终确认；绑定前保留现有生产域名。
 
 ## 每日更新
 
@@ -72,6 +66,10 @@ python tools/build_site_data.py
 python -m http.server 8000 -d public
 ```
 
+前端源码位于 `src/app.js`。修改后先运行 `npm install`，再运行
+`npm run build:js`，部署目录 `public/` 中只保留生成后的混淆版本。
+浏览器端代码无法真正加密；混淆仅用于提高复制成本，鉴权、签名、限流和数据密钥必须始终留在服务端。
+
 ## 数据说明
 
 - 品牌：OPPO / 一加 / 真我（国行）
@@ -87,4 +85,4 @@ python -m http.server 8000 -d public
 - 改完数据库后必须重新生成网站分片数据：`python tools/build_site_data.py`
 - 再提交推送 GitHub（main），并部署 Cloudflare Pages（`wrangler pages deploy public --project-name oplus-rom-site --branch main`），
   同时把数据库上传到 KV（namespace `8f8892fd9545436c9c7b04f965c91db3`，key `xsroot_db_v1`）供 /api/db 与 ROOT 工具使用。
-- 只存**原始链接**（如 `component-ota-cn.allawntech.com/downloadCheck?...`）；带签名的 gauss 链接有时效，网站通过 `/api/c16-redirect` 在获取时实时重定向签名。
+- 只存**原始链接**（如 `component-ota-cn.allawntech.com/downloadCheck?...`）；带签名的 gauss 链接有时效，网站在人机验证通过后的同一次 `/api/link` 请求中实时签名并直接返回，旧 `/api/c16-redirect` 入口已关闭，避免绕过验证滥用。

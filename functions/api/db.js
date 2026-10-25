@@ -105,7 +105,8 @@ export async function onRequestGet({ request, env }) {
   if (kicked) return json(403, { ok: false, kicked: true, error: '账号已在其他设备登录，本机登录已关闭' });
   if (!valid) return json(401, { ok: false, error: '登录已失效，请重新登录' });
   const u = await getUser(env, name);
-  if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+  if (!u) return json(401, { ok: false, error: '账户不存在或已被删除' });
+  if (u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
 
   if (name && !(await checkRate(env, 'u:' + name, RATE_USER_LIMIT))) {
     return json(429, { ok: false, error: '请求过于频繁，请稍后再试' });

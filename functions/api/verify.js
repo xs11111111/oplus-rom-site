@@ -27,7 +27,8 @@ export async function onRequestGet({ request, env }) {
   if (kicked) return json(403, { ok: false, kicked: true, error: '账号已在其他设备登录，本机登录已关闭' });
   if (!valid) return json(401, { ok: false, error: '令牌无效或已过期' });
   const u = await getUser(env, name);
-  if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+  if (!u) return json(401, { ok: false, error: '账户不存在或已被删除' });
+  if (u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
   // 低频记录最近请求（后台显示在线/封禁用）：5 分钟一次，避免耗尽 KV 每日 put 额度
   if (u && ip) {
     try {
@@ -39,13 +40,12 @@ export async function onRequestGet({ request, env }) {
       }
     } catch (e) { /* 记录失败不影响校验 */ }
   }
-  // 低频续期（10 分钟一次）：会话有效性以 Durable Object 为准，KV 仅兜底
-  if (u && !u.is_test && (u.token === token || u.token === (await hashToken(token)))) {
+  // 低频记录校验时间；会话到期由 Durable Object 强制执行，不做无限滑动续期。
+  if (!u.is_test && (u.token === token || u.token === (await hashToken(token)))) {
     try {
       const lastVer = u.last_verify_at || 0;
       if (Date.now() - lastVer > 10 * 60 * 1000) {
         u.last_verify_at = Date.now();
-        u.token_expires = Date.now() + (24 * 3600 * 1000);
         await putUser(env, name, u);
       }
     } catch (e) { /* 续期失败不影响校验 */ }

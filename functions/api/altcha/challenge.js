@@ -22,7 +22,13 @@ export async function onRequestGet({ request, env }) {
   const maxNumber = count > 60 ? HIGH_MAX : count > 20 ? MID_MAX : BASE_MAX;
 
   // 3 分钟有效
-  const ch = await createChallenge(env, maxNumber, 3 * 60 * 1000);
+  let ch;
+  try {
+    ch = await createChallenge(env, maxNumber, 3 * 60 * 1000);
+  } catch (e) {
+    console.error('ALTCHA challenge unavailable:', String((e && e.message) || e));
+    return json(503, { ok: false, error: '验证服务配置错误，请联系管理员' });
+  }
   // 登记：仅服务端知道这份挑战是否被合法签发过
   const reg = await doCall(env, 'altcha_issue', { salt: ch.salt, ip: ipHash, exp: ch.expires });
   if (!reg || reg.ok !== true) {

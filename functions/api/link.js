@@ -5,6 +5,7 @@
 // 限流：每用户 30 次/分，每 IP 60 次/分。
 import { json, readBody, getUser, migrateLegacy, clientIp, getBan, doCall, sha256Hex, guardRate } from './_lib.js';
 import { verifySolution } from './_altcha.js';
+import { isAllowedC16Url, signC16Url } from './_c16.js';
 
 const RATE_USER_LIMIT = 30;      // 登录用户：每小时 30 条
 const RATE_IP_LIMIT = 30;        // 同一 IP：每小时最多 30 条（含匿名）
@@ -151,7 +152,8 @@ export async function onRequestPost({ request, env }) {
     if (!valid) return json(401, { ok: false, needLogin: true, error: '登录状态无效或已过期，请重新登录 ROOT 工具' });
     name = uname;
     u = await getUser(env, uname);
-    if (u && u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
+    if (!u) return json(401, { ok: false, needLogin: true, error: '账户不存在或已被删除' });
+    if (u.banned) return json(403, { ok: false, banned: true, error: '账户已被封禁' });
     // 工具来源：已通过登录校验，不再要求人机验证
   } else {
 
@@ -217,7 +219,7 @@ export async function onRequestPost({ request, env }) {
       seenUrl.add(u);
       return true;
     });
-    results.push({
+    const result = {
       品牌: r['品牌'] || '',
       机型: r['机型'] || '',
       型号: r['型号'] || '',
@@ -228,7 +230,20 @@ export async function onRequestPost({ request, env }) {
       安全补丁: r['安全补丁'] || '',
       地区: r['地区'] || '',
       链接: links,
-    });
+    };
+
+    // 网页端已经完成一次性人机验证：在同一个请求内直接签名 ColorOS 16 链接，
+    // 避免前端再调用第二个接口，也杜绝绕过验证码直接调用签名服务。
+    if (!isTool && links.some(isAllowedC16Url)) {
+      const resolved = await Promise.all(links.map(async (url) => {
+        if (!isAllowedC16Url(url)) return { ok: true, location: url };
+        return signC16Url(url);
+      }));
+      result['链接'] = resolved.filter((x) => x.ok).map((x) => x.location);
+      const failed = resolved.filter((x) => !x.ok).map((x) => x.error);
+      if (failed.length) result['签名错误'] = [...new Set(failed)].join('；');
+    }
+    results.push(result);
   }
   return json(200, { ok: true, count: results.length, model, results });
 }

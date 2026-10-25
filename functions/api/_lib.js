@@ -228,8 +228,11 @@ export async function findUserByToken(env, token) {
       body: JSON.stringify({ token }),
     });
     const data = await resp.json();
-    if (data.valid !== true || !data.username) return null;
-    return String(data.username);
+    if (data.valid !== true || data.kicked === true || !data.username) return null;
+    const username = String(data.username);
+    const user = await getUser(env, username);
+    if (!user || user.banned) return null;
+    return username;
   } catch (e) {
     return null;
   }
@@ -345,7 +348,13 @@ export async function getAccFail(env, username) {
   }
   try {
     const raw = await env.USERS_KV.get('fail:acc:' + name);
-    return { count: parseInt(raw || '0', 10) || 0, updated: 0 };
+    if (!raw) return { count: 0, updated: 0 };
+    try {
+      const parsed = JSON.parse(raw);
+      return { count: Number(parsed.count) || 0, updated: Number(parsed.updated) || 0 };
+    } catch (e) {
+      return { count: parseInt(raw, 10) || 0, updated: 0 };
+    }
   } catch (e) { return { count: 0, updated: 0 }; }
 }
 
@@ -375,8 +384,9 @@ export async function registerAccFail(env, username) {
   }
   try {
     const key = 'fail:acc:' + name;
-    const cur = parseInt(await env.USERS_KV.get(key) || '0', 10) + 1;
-    await env.USERS_KV.put(key, String(cur), { expirationTtl: 3600 });
+    const previous = await getAccFail(env, name);
+    const cur = previous.count + 1;
+    await env.USERS_KV.put(key, JSON.stringify({ count: cur, updated: Date.now() }), { expirationTtl: 3600 });
   } catch (e) { }
 }
 

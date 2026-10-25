@@ -3,7 +3,14 @@
 // 客户端暴力搜索 number 使 sha256(salt+number) === challenge（平均 maxnumber/2 次计算）
 // 服务端只做一次哈希 + 一次 HMAC 校验，成本极低
 
-const DEFAULT_KEY = 'xsroot-altcha-hmac-key-please-change';
+function hmacKey(env) {
+  // 优先使用独立密钥；部署迁移期可复用现有的服务端数据库/API 密钥，绝不使用公开常量。
+  const key = String((env && (env.ALTCHA_HMAC_KEY || env.DB_ENC_KEY || env.PUB_API_KEY)) || '').trim();
+  if (key.length < 32) {
+    throw new Error('ALTCHA_HMAC_KEY（或服务端备用密钥）未配置或长度不足 32 字符');
+  }
+  return key;
+}
 
 function toHex(buf) {
   return Array.from(new Uint8Array(buf), (b) => b.toString(16).padStart(2, '0')).join('');
@@ -26,7 +33,7 @@ export async function hmacHex(key, str) {
 
 /// 生成 challenge（maxNumber 越大客户端解题越慢）
 export async function createChallenge(env, maxNumber = 50000, ttlMs = 5 * 60 * 1000) {
-  const key = String(env.ALTCHA_HMAC_KEY || DEFAULT_KEY);
+  const key = hmacKey(env);
   const salt = randomHex(16);
   const number = Math.floor(Math.random() * maxNumber);
   const challenge = await sha256Hex(salt + number);
@@ -49,7 +56,7 @@ export async function verifySolution(env, payloadB64) {
     const bytes = new Uint8Array(bin.length);
     for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
     const p = JSON.parse(new TextDecoder().decode(bytes));
-    const key = String(env.ALTCHA_HMAC_KEY || DEFAULT_KEY);
+    const key = hmacKey(env);
     if (String(p.algorithm || 'SHA-256').toUpperCase() !== 'SHA-256') {
       return { ok: false, error: '算法不支持' };
     }
@@ -60,6 +67,9 @@ export async function verifySolution(env, payloadB64) {
     if (calc !== String(p.challenge || '')) return { ok: false, error: '解答错误' };
     return { ok: true, challenge: String(p.challenge || ''), salt: String(p.salt || '') };
   } catch (e) {
+    if (String((e && e.message) || e).includes('ALTCHA_HMAC_KEY')) {
+      return { ok: false, error: '验证服务配置错误' };
+    }
     return { ok: false, error: '验证数据解析失败' };
   }
 }

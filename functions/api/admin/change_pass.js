@@ -29,6 +29,18 @@ export async function onRequestPost({ request, env }) {
   u.token = '';
   u.token_expires = 0;
   u.pass_changed_at = Date.now();
+  // 先撤销所有 Durable Object 会话；即使后续数据库写入繁忙，旧令牌也不能继续使用。
+  try {
+    const id = env.SESSION.idFromName('global');
+    const stub = env.SESSION.get(id);
+    const response = await stub.fetch('https://session/do?action=clear', {
+      method: 'POST',
+      body: JSON.stringify({ username: name }),
+    });
+    if (!response.ok) throw new Error('会话清理失败');
+  } catch (e) {
+    return json(503, { ok: false, error: '会话服务暂时不可用，密码未修改' });
+  }
   try { await putUser(env, name, u); } catch (e) { return json(503, { ok: false, error: '服务器存储繁忙（KV 每日写入额度已满），请稍后再试' }); }
   return json(200, { ok: true });
 }
