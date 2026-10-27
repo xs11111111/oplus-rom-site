@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-10-24 00:16:23",
+ "生成时间": "2026-10-27 01:09:41",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -103444,6 +103444,62 @@
    "安全补丁": "2026-10-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=baa435b6fd480ff0045a07b42a5626ff&p=a6c78fdd3655888b39ce89a9179f626cc579a8e1196f54f384ec00b0967d529bb8b86089e37b3072bb3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6adb36447d8131017f158005&taste=0&supportDLTaste=0&mode=1&tr=manual&s=552998ef02891e1dc0289084bd403026",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N2 Flip",
+   "型号": "PGT110",
+   "类型": "卡刷包",
+   "版本": "PGT110_16.0.5.1301(CN01)",
+   "OTA版本": "PGT110_11.H.32_3320_202609140924",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=844eebc09cc79b21e9320d3830475935&p=a6c78fdd375c888b3fce8efe17ca3437c576f5b04d3054f287bc00bb977b079abcbf30deef2e3221bc6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6adb18247d8131017f157f1c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=86ef1d3c1f4d9b90dcf94e5ca703aa81",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13 Pro",
+   "型号": "RMX5002",
+   "类型": "卡刷包",
+   "版本": "RMX5002_16.0.5.1300(CN01)",
+   "OTA版本": "RMX5002_11.F.35_2350_202609300108",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=3bc3c9dbcfe03bd2fc57507324eebea7&p=a6c78fdd3655888a30cedcfe44cb6332c222f4e24e6454f5d6bd5bec92795894e3b6378de179302eee3ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6adf143f7d8131017f158318&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3cbaa18c3af2ac5fae228d22df6eef22",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT5 240W",
+   "型号": "RMX3823",
+   "类型": "卡刷包",
+   "版本": "RMX3823_16.0.5.1300(CN01)",
+   "OTA版本": "RMX3823_11.H.32_3320_202609292027",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=b45281e1bb76fdafee64f31df47b75f6&p=a6c78fdd3655888a30cedcae40cb35379e70f4b51e6f54fe83e85ab990205295eaba6bddb62c6523bf3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6adf2a4d7d8131017f15837f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=a90a39e09532764afeb12c05ceea719b",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V60 Pro",
+   "型号": "RMX3953",
+   "类型": "卡刷包",
+   "版本": "RMX3953_16.0.5.1300(CN01)",
+   "OTA版本": "RMX3953_11.F.70_2700_202610082210",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=a35b808cf1ffec5224f08c85675d97b0&p=a6c78fdd3655888a30ce8efc409b65649f79ffe9193254a48cb85bbfc3215493e2b630dbe67e3524b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6adf2630350d39017fff23df&taste=0&supportDLTaste=0&mode=1&tr=manual&s=87cf2e8cbc1527c7dec7f43491e30f88",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
