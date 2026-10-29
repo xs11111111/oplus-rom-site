@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-10-28 00:55:49",
+ "生成时间": "2026-10-29 01:32:22",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -103542,6 +103542,76 @@
    "安全补丁": "2026-09-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=451ba836a73d0e0fae49f93a6cc262dc&p=a6c78fdd375c888b3bcedbfb42cb3866c374fce3483754f087b903eb912e0291beb961deb47e3323b53ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6adffdf77d8131017f158416&taste=0&supportDLTaste=0&mode=1&tr=manual&s=33fb18457344b720b3fb408c4754f1a1",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A2 Pro",
+   "型号": "PJG110",
+   "类型": "卡刷包",
+   "版本": "PJG110_14.0.0.3101(CN01)",
+   "OTA版本": "PJG110_11.C.23_1230_202609140808",
+   "安全补丁": "2026-09-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-986c235078aa539f89f6552055b5f7e7/component-ota/26/09/15/256847ad86a549eaa002f8a906363f52.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A56",
+   "型号": "PFVM10",
+   "类型": "卡刷包",
+   "版本": "PFVM10_11_C.29",
+   "OTA版本": "PFVM10_11.C.29_1290_202608241639",
+   "安全补丁": "2025-03-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-4260bfa5aa1f49d536fa576d417467de/component-ota/26/09/01/adf57a86744444c79f18c6d4531d30d7.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 Pro",
+   "型号": "PLN110",
+   "类型": "卡刷包",
+   "版本": "PLN110_16.0.5.1300(CN01)",
+   "OTA版本": "PLN110_11.C.25_1250_202610141201",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=ecf0150fa108030dff5429bf35603056&p=a6c78fdd3655888b3dced8a8469b34639070a8e84b3554a680eb5aea9e2b5897e3ee318db47d3975ee6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ae1df027d8131017f15874d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=d00075afbc86be5b89c729d7874d3125",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6c",
+   "型号": "PMC110",
+   "类型": "卡刷包",
+   "版本": "PMC110_16.0.5.1206(CN01)",
+   "OTA版本": "PMC110_11.C.55_1550_202609291650",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=07dbe9c59ddee83e8ee9fbd88cf50b82&p=a6c78fdd375c888939cedbad4bcc37649474fde94f6e54f7d6b75ab0937c559ab9be63dae52a3326bc33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ae167247d8131017f15863f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6666e410f9106a7f8eb31fb5269a4fb6",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 15",
+   "型号": "RMX5105",
+   "类型": "卡刷包",
+   "版本": "RMX5105_16.0.5.1300(CN01)",
+   "OTA版本": "RMX5105_11.C.32_1320_202609301638",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=6068c59c8a9ca8db2968d522ff5da3e5&p=a6c78fdd3655888b39ced9ae13963237c325f5e54e3054a3d0b903ee957b0794bfec67d2e42b3775b43cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6ae1b87a350d39017fff272a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=68a5d1b6a7f10334f3b3430c73788522",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""
