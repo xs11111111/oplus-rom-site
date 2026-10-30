@@ -8,10 +8,23 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "ota"), str(ROOT / "tools")]
 from sync_upstream import merge_rows, merge_seeds, parse_snapshot, region_of
 from rom_regions import is_domestic
-from sync_model_catalog import parse_models
+from sync_model_catalog import parse_models, domestic_oneplus_names
 
 
 class RomSyncTests(unittest.TestCase):
+    def test_chinese_oneplus_labels_do_not_show_shared_overseas_names(self):
+        source = '\n'.join([
+            '`ONE E1001`: 一加手机 X 移动版 / 联通版',
+            '`ONE A0001`: 一加手机 全网通版 / 移动版 / 国际版',
+            '`ONE A2003`: 一加手机 2 国际版',
+            '`GM1915`: 一加 7 Pro 北美版 / 国际版',
+        ])
+        names = domestic_oneplus_names(source)
+        self.assertEqual(names['ONE E1001'], '一加手机 X 移动版 / 联通版')
+        self.assertEqual(names['ONE A0001'], '一加手机 全网通版 / 移动版')
+        self.assertNotIn('ONE A2003', names)
+        self.assertNotIn('GM1915', names)
+
     def test_inventory_includes_models_without_inventing_firmware(self):
         models = parse_models('`RMX1` `RMX2`: realme test', '真我', 'GL')
         self.assertEqual(len(models), 2)

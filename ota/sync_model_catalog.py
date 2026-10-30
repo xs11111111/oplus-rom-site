@@ -17,6 +17,27 @@ SOURCES = (("oppo_cn.md", "OPPO", "CN"), ("oppo_global_en.md", "OPPO", "GL"),
            ("oneplus_en.md", "一加", None))
 
 
+def domestic_oneplus_names(text):
+    """Use the source's Chinese labels; remove shared overseas SKU qualifiers.
+
+    A code can be sold in China and overseas, so keep only its domestic label
+    instead of displaying e.g. 'China / North America' as a Chinese model name.
+    """
+    names = {}
+    foreign = re.compile(r"国际|全球|海外|印度|欧洲|北美|美版|日版|韩版|欧版|T-Mobile|Sprint|Visible|Verizon", re.I)
+    for line in text.splitlines():
+        match = re.match(r"^((?:`[^`]+`\s*)+)[：:]\s*(.+)$", line)
+        if not match:
+            continue
+        parts = [p.strip() for p in match[2].split("/") if not foreign.search(p)]
+        if not parts or not parts[0].startswith("一加"):
+            continue
+        name = " / ".join(parts)
+        for code in re.findall(r"`([^`]+)`", match[1]):
+            names[code.strip().upper()] = name
+    return names
+
+
 def parse_models(text, brand, fixed_region):
     out = []
     for line in text.splitlines():
@@ -48,6 +69,11 @@ def main():
     response = session.get(f"https://api.github.com/repos/{REPO}/commits/master", timeout=60)
     response.raise_for_status()
     sha = response.json()["sha"]
+    chinese = session.get(f"https://raw.githubusercontent.com/{REPO}/{sha}/brands/oneplus.md", timeout=60)
+    chinese.raise_for_status()
+    domestic_names = domestic_oneplus_names(chinese.content.decode("utf-8-sig"))
+    if not domestic_names:
+        raise RuntimeError("No Chinese OnePlus model labels parsed; preserving existing catalogs")
     rows = []
     for filename, brand, region in SOURCES:
         response = session.get(f"https://raw.githubusercontent.com/{REPO}/{sha}/brands/{filename}", timeout=60)
@@ -56,6 +82,10 @@ def main():
         if not devices:
             raise RuntimeError(f"No model rows parsed from {filename}")
         rows.extend(devices)
+    for row in rows:
+        if row["品牌"] == "一加" and row["地区"] == "CN":
+            row["原始名称"] = row["机型"]
+            row["机型"] = domestic_names.get(row["型号"], row["机型"])
     now = time.strftime("%Y-%m-%d %H:%M:%S")
     for domestic in (True, False):
         scope = "CN" if domestic else "海外"
@@ -64,7 +94,7 @@ def main():
         for row in rows:
             if (row["地区"] == "CN") == domestic:
                 key = (row["型号"], row["地区"])
-                if key in devices and row["机型"] not in devices[key]["机型"]:
+                if key in devices and row["机型"] not in devices[key]["机型"] and not (domestic and row["品牌"] == "一加"):
                     row["机型"] = devices[key]["机型"] + " / " + row["机型"]
                 devices[key] = row
         seeds = read_json(BASE / ("ota/ota_seeds.json" if domestic else "ota/ota_seeds_overseas.json"), "机型")

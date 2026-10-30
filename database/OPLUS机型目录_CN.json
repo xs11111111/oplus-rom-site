@@ -1,5 +1,5 @@
 {
- "生成时间": "2026-10-30 20:00:45",
+ "生成时间": "2026-10-30 20:10:48",
  "来源": "KHwang9883/MobileModels",
  "上游提交": "2618dbf1fb9a79b451d7423b08592653e660e3f1",
  "统计": {
@@ -2120,139 +2120,12 @@
   },
   {
    "品牌": "一加",
-   "机型": "OnePlus 16 China",
-   "型号": "PYB110",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus 2 China",
-   "型号": "ONE A2001",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus 3 China / North America",
-   "型号": "ONEPLUS A3000",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus 3T China",
-   "型号": "ONEPLUS A3010",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus 6 China",
-   "型号": "ONEPLUS A6000",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus 6T China",
-   "型号": "ONEPLUS A6010",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus Ace 6 Ultra China",
-   "型号": "PMB110",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus Ace 7 China",
-   "型号": "PYF110",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus Ace 7 Pro China",
-   "型号": "PMS110",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus One China / China Mobile / Global",
-   "型号": "ONE A0001",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus One China Unicom",
-   "型号": "ONE A1001",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus Watch 2 (China)",
-   "型号": "OPWW234",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus Watch China / Cyberpunk 2077 Limited Edition",
-   "型号": "W301CN",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus Watch Cobalt Limited Edition (China)",
-   "型号": "W501CN",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus X China",
-   "型号": "ONE E1000",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
-   "机型": "OnePlus X China Mobile / China Unicom",
-   "型号": "ONE E1001",
-   "地区": "CN",
-   "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
-  },
-  {
-   "品牌": "一加",
    "机型": "一加 10 Pro",
    "型号": "NE2210",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 10 Pro China"
   },
   {
    "品牌": "一加",
@@ -2260,7 +2133,8 @@
    "型号": "PGKM10",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace China"
   },
   {
    "品牌": "一加",
@@ -2268,7 +2142,8 @@
    "型号": "PHB110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 11 China"
   },
   {
    "品牌": "一加",
@@ -2276,7 +2151,8 @@
    "型号": "PJD110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 12 China"
   },
   {
    "品牌": "一加",
@@ -2284,7 +2160,8 @@
    "型号": "PJZ110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 13 China"
   },
   {
    "品牌": "一加",
@@ -2292,7 +2169,8 @@
    "型号": "PKX110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 13T China"
   },
   {
    "品牌": "一加",
@@ -2300,7 +2178,8 @@
    "型号": "PLK110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 15 China"
   },
   {
    "品牌": "一加",
@@ -2308,7 +2187,35 @@
    "型号": "PLZ110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 15T China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 16 国行版",
+   "型号": "PYB110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus 16 China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 6 国行版",
+   "型号": "ONEPLUS A6000",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus 6 China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 6T 国行版",
+   "型号": "ONEPLUS A6010",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus 6T China"
   },
   {
    "品牌": "一加",
@@ -2316,7 +2223,8 @@
    "型号": "GM1900",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 7 China"
   },
   {
    "品牌": "一加",
@@ -2324,7 +2232,8 @@
    "型号": "GM1910",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 7 Pro China"
   },
   {
    "品牌": "一加",
@@ -2332,7 +2241,8 @@
    "型号": "HD1900",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 7T China"
   },
   {
    "品牌": "一加",
@@ -2340,7 +2250,8 @@
    "型号": "HD1910",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 7T Pro China"
   },
   {
    "品牌": "一加",
@@ -2348,7 +2259,8 @@
    "型号": "IN2010",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 8 China"
   },
   {
    "品牌": "一加",
@@ -2356,7 +2268,8 @@
    "型号": "IN2020",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 8 Pro China"
   },
   {
    "品牌": "一加",
@@ -2364,7 +2277,8 @@
    "型号": "KB2000",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 8T China"
   },
   {
    "品牌": "一加",
@@ -2372,7 +2286,8 @@
    "型号": "LE2110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 9 China"
   },
   {
    "品牌": "一加",
@@ -2380,7 +2295,8 @@
    "型号": "LE2120",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 9 Pro China"
   },
   {
    "品牌": "一加",
@@ -2388,7 +2304,8 @@
    "型号": "LE2100",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 9R China"
   },
   {
    "品牌": "一加",
@@ -2396,7 +2313,8 @@
    "型号": "MT2110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus 9RT China"
   },
   {
    "品牌": "一加",
@@ -2404,7 +2322,8 @@
    "型号": "PJA110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 2 Pro China / Genshin Impact Edition"
   },
   {
    "品牌": "一加",
@@ -2412,7 +2331,8 @@
    "型号": "PHK110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 2 China / Genshin Impact Edition"
   },
   {
    "品牌": "一加",
@@ -2420,7 +2340,8 @@
    "型号": "PHP110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 2V China"
   },
   {
    "品牌": "一加",
@@ -2428,7 +2349,8 @@
    "型号": "PJX110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 3 Pro China"
   },
   {
    "品牌": "一加",
@@ -2436,7 +2358,8 @@
    "型号": "PJE110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 3 China / Genshin Impact Edition"
   },
   {
    "品牌": "一加",
@@ -2444,7 +2367,8 @@
    "型号": "PJF110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 3V China"
   },
   {
    "品牌": "一加",
@@ -2452,7 +2376,8 @@
    "型号": "PKR110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 5 Pro China"
   },
   {
    "品牌": "一加",
@@ -2460,7 +2385,8 @@
    "型号": "PKG110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 5 China"
   },
   {
    "品牌": "一加",
@@ -2468,7 +2394,8 @@
    "型号": "PLF110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 5 Race China"
   },
   {
    "品牌": "一加",
@@ -2476,7 +2403,8 @@
    "型号": "PLC110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 5 Ultra China"
   },
   {
    "品牌": "一加",
@@ -2484,7 +2412,17 @@
    "型号": "PLQ110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 6 China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 6 至尊版 国行版",
+   "型号": "PMB110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus Ace 6 Ultra China"
   },
   {
    "品牌": "一加",
@@ -2492,7 +2430,26 @@
    "型号": "PLR110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace 6T China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 7 Pro 国行版",
+   "型号": "PMS110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus Ace 7 Pro China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 7 国行版",
+   "型号": "PYF110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus Ace 7 China"
   },
   {
    "品牌": "一加",
@@ -2500,7 +2457,8 @@
    "型号": "PGP110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace Pro China / Genshin Impact Edition"
   },
   {
    "品牌": "一加",
@@ -2508,7 +2466,8 @@
    "型号": "PGZ110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Ace Race China"
   },
   {
    "品牌": "一加",
@@ -2516,7 +2475,8 @@
    "型号": "PLU110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Turbo 6 China"
   },
   {
    "品牌": "一加",
@@ -2524,7 +2484,8 @@
    "型号": "PLY110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Turbo 6V China"
   },
   {
    "品牌": "一加",
@@ -2532,7 +2493,8 @@
    "型号": "PYS110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Turbo 6X China"
   },
   {
    "品牌": "一加",
@@ -2540,7 +2502,8 @@
    "型号": "PYR110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Turbo 6X Pro China"
   },
   {
    "品牌": "一加",
@@ -2548,7 +2511,8 @@
    "型号": "OPD2407",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Pad (2024) China"
   },
   {
    "品牌": "一加",
@@ -2556,7 +2520,8 @@
    "型号": "OPD2508",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Pad 2 (2025) China"
   },
   {
    "品牌": "一加",
@@ -2564,7 +2529,8 @@
    "型号": "OPD2413",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Pad 2 Pro China"
   },
   {
    "品牌": "一加",
@@ -2572,7 +2538,8 @@
    "型号": "OPD2513",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Pad 3 Pro China"
   },
   {
    "品牌": "一加",
@@ -2580,7 +2547,98 @@
    "型号": "OPD2404",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "每日OTA查询"
+   "状态": "每日OTA查询",
+   "原始名称": "OnePlus Pad Pro China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手机 2",
+   "型号": "ONE A2001",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus 2 China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手机 3 国行版",
+   "型号": "ONEPLUS A3000",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus 3 China / North America"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手机 3T 国行版",
+   "型号": "ONEPLUS A3010",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus 3T China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手机 X 全网通版",
+   "型号": "ONE E1000",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus X China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手机 X 移动版 / 联通版",
+   "型号": "ONE E1001",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus X China Mobile / China Unicom"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手机 全网通版 / 移动版",
+   "型号": "ONE A0001",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus One China / China Mobile / Global"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手机 联通版",
+   "型号": "ONE A1001",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus One China Unicom"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手表 2 国行版",
+   "型号": "OPWW234",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus Watch 2 (China)"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手表 国行版 / Cyberpunk 2077 限定版",
+   "型号": "W301CN",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus Watch China / Cyberpunk 2077 Limited Edition"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加手表 钴合金限定版 (国行)",
+   "型号": "W501CN",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus Watch Cobalt Limited Edition (China)"
   },
   {
    "品牌": "真我",
