@@ -7,11 +7,21 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "ota"), str(ROOT / "tools")]
 from sync_upstream import merge_rows, merge_seeds, parse_snapshot, region_of
-from rom_regions import is_domestic
+from rom_regions import is_domestic, is_site_visible
 from sync_model_catalog import parse_models, domestic_oneplus_names
 
 
 class RomSyncTests(unittest.TestCase):
+    def test_publish_policy_removes_special_variants_without_deleting_archive(self):
+        for name in ('OPPO Find X7 Ultra 卫星通信版', 'OPPO A11 移动版',
+                     '一加手机 X 移动版 / 联通版', '真我 V3 运营商定制版',
+                     '小新Pad 2022（电信版）', '真我 X50t 电信合作版', '一加手表 2', 'OPPO Watch X'):
+            row = {'机型': name, '型号': 'TEST110', '地区': 'CN'}
+            self.assertTrue(is_domestic(row))
+            self.assertFalse(is_site_visible(row), name)
+        for name in ('OPPO Find X7 Ultra', 'OPPO Pad 3', '一加 Ace 3 原神刻晴定制机'):
+            self.assertTrue(is_site_visible({'机型': name, '型号': 'TEST110', '地区': 'CN'}))
+
     def test_chinese_oneplus_labels_do_not_show_shared_overseas_names(self):
         source = '\n'.join([
             '`ONE E1001`: 一加手机 X 移动版 / 联通版',

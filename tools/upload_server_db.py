@@ -7,14 +7,14 @@ from pathlib import Path
 import requests
 from cryptography.hazmat.primitives.ciphers.aead import AESGCM
 
-from rom_regions import is_domestic
+from rom_regions import is_site_visible
 
 
 def main():
     path = Path(__file__).resolve().parents[1] / "database/_server_db.json"
     plain = path.read_bytes()
     rows = json.loads(plain.decode("utf-8-sig"))["结果"]
-    if not rows or any(not is_domestic(row) for row in rows):
+    if not rows or any(not is_site_visible(row) for row in rows):
         raise RuntimeError("Refusing to publish empty or overseas-contaminated site database")
     nonce = os.urandom(12)
     key = bytes.fromhex(os.environ["DB_ENC_KEY"])

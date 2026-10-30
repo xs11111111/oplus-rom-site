@@ -14,7 +14,7 @@ import json
 import os
 import time
 from collections import Counter, defaultdict
-from rom_regions import is_domestic
+from rom_regions import is_site_visible
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(BASE, "database", "OPLUS全部版本信息_CN_标准格式.json")
@@ -62,7 +62,7 @@ def main():
         except Exception:
             pass
 
-    rows = [r for r in rows if is_domestic(r)]
+    rows = [r for r in rows if is_site_visible(r)]
     os.makedirs(OUT, exist_ok=True)
     now = time.strftime("%Y-%m-%d %H:%M:%S")
     meta = {
@@ -83,7 +83,7 @@ def main():
     catalog = []
     if os.path.exists(catalog_path):
         with open(catalog_path, encoding="utf-8-sig") as f:
-            catalog = [r for r in json.load(f).get("机型", []) if is_domestic(r)]
+            catalog = [r for r in json.load(f).get("机型", []) if is_site_visible(r)]
     for model in catalog:
         if model.get("品牌") in BRAND_KEY:
             groups.setdefault(model["品牌"], [])

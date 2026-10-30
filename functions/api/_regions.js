@@ -5,3 +5,8 @@ export function isDomestic(row) {
   const text = ['机型', '版本', '型号'].map(k => row[k] || '').join(' ');
   return !/\bCPH\d+|\b(?:GLO|GLOBAL|EU|IN|RU)\b|\(EX\d+\)/i.test(text);
 }
+
+export function isSiteVisible(row) {
+  const name = String(row['机型'] || '');
+  return isDomestic(row) && !/卫星|卫通|satellite|手表|\bwatch\b|运营商|移动版|联通版|电信版|移动定制|联通定制|电信定制|电信合作版|China Mobile|China Unicom|China Telecom/i.test(name);
+}

@@ -2,7 +2,7 @@
 // 链接只能通过 POST /api/link（型号 + 版本串）查询，且有限速。
 // 安全：需要有效登录令牌；未登录返回 401。
 import { json, getUser, migrateLegacy, clientIp, getBan } from './_lib.js';
-import { isDomestic } from './_regions.js';
+import { isSiteVisible } from './_regions.js';
 
 const RATE_USER_LIMIT = 15;
 const RATE_IP_LIMIT = 30;
@@ -129,7 +129,7 @@ export async function onRequestGet({ request, env }) {
     return json(404, { ok: false, error: '数据库为空' });
   }
 
-  arr = arr.filter(isDomestic);
+  arr = arr.filter(isSiteVisible);
   // 目录模式：去重型号清单，不含链接
   const seen = new Set();
   const models = [];
