@@ -1,7 +1,7 @@
-"""Refresh complete published model lists; never invent firmware or OTA seeds.
+"""Refresh complete model lists; never invent firmware or confirmed OTA seeds.
 
-Devices without a known OTA seed remain explicitly pending. The daily upstream
-sync promotes them automatically as real OTA history becomes available.
+Devices without a known OTA seed remain pending. discover_pending.py probes
+model-derived query candidates and promotes only actual official responses.
 """
 import re
 import time

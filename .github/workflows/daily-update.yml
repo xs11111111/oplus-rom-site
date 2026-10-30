@@ -35,8 +35,15 @@ jobs:
       - name: Sync Daniel OTA catalog (exclude Xiaomi Redmi POCO)
         run: python ota/sync_daniel.py
 
+      - name: Discover all CN and overseas models (including pending OTA seeds)
+        continue-on-error: true
+        run: python ota/sync_model_catalog.py
+
       - name: Test data import and domestic-only publication
         run: python -m unittest discover -s tests -p 'test_*.py'
+
+      - name: Discover real OTA releases for zero-version CN models
+        run: python ota/discover_pending.py --threads 4 --max-seconds 600 --timeout 10
 
       - name: Daily CN OTA query
         env:
@@ -58,10 +65,6 @@ jobs:
           OTA_MAX_SEEDS: "3"
           OTA_MAX_SECONDS: "1800"
         run: python ota/update_daily.py
-
-      - name: Discover all CN and overseas models (including pending OTA seeds)
-        continue-on-error: true
-        run: python ota/sync_model_catalog.py
 
       - name: Lenovo ROM update (每日联想)
         continue-on-error: true

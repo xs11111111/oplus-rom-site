@@ -1,0 +1,10 @@
+{
+  "description": "User exclusions dated 2026-10-31. Keep Git archives; never republish these models after upstream synchronization.",
+  "excludedModels": [
+    "ONEPLUS A6000", "ONEPLUS A6010", "PMS110", "PYF110",
+    "ONE A2001", "ONEPLUS A3000", "ONEPLUS A3010", "ONE E1000",
+    "OBB213", "OBB211", "OB19O2", "OB19O8", "OB19O0", "OB19B3", "OB19O7", "OB19O1",
+    "PCHM00", "PADM00", "PKD120", "PBBM30", "PMT110", "PLT130", "PYE110",
+    "PYC110", "PBFM00", "PDYM10", "PLT150", "PCDM00", "PBBM00"
+  ]
+}

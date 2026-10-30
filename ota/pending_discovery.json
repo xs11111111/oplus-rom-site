@@ -1,0 +1,1815 @@
+{
+ "生成时间": "2026-10-31 01:47:15",
+ "候选机型数": 28,
+ "新增版本数": 23,
+ "状态统计": {
+  "取得真实固件": 20,
+  "暂未取得有效固件": 8
+ },
+ "机型": [
+  {
+   "型号": "OPD2511",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "OPD2511_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "OPD2511_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "OPD2511_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=a0b4c721cff48f049023d5244bae60e3] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2511_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=a948713c9fbe4ee16861eda4cb871a12] artifactV1Result is empty"
+    },
+    {
+     "候选": "OPD2511_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=9adcbe62272943a793d41fa87e4d8dad] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2511_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=196417fe372a1ea2366c550478ffa397] artifactV1Result is empty"
+    },
+    {
+     "候选": "OPD2511_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=352ebb45979f0ce6a2bf5a3486082603] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2511_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=3f088095db3a82f038b5ff87213b2184] artifactV1Result is empty"
+    },
+    {
+     "候选": "OPD2511_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=327579db29b01f1d9280e678b5750c0c] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2511_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=ce21ecbee5ad5100e513b65fe11b2f53] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "OPD2515",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "OPD2515_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "OPD2515_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "OPD2515_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=2d2967cb4691884798bb4967a071a249] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2515_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "OPD2515_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c35efc1479f679eb164a700c6ec27ec0] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2515_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=2bff80025c952b37d0ad832ff3154480] artifactV1Result is empty"
+    },
+    {
+     "候选": "OPD2515_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=91dc59e247abdd6a16cc41091766ac99] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2515_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=1665900621bb14144f75c7963c46af9f] artifactV1Result is empty"
+    },
+    {
+     "候选": "OPD2515_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=f302da561725f0c4c86b1b5aade6a3c6] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2515_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=7c1e7389e2a9997a3de03735b9171038] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "OPD2601",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "OPD2601_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "查询失败",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '500' ([traceId=0abdc6a08ecf1e5d7dfb98f6ebca0330] Unexpected character ('�' (code 65533 / 0xfffd)): expected a valid value (JSON String, Number, Array, Object or token 'null', 'true"
+    },
+    {
+     "候选": "OPD2601_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "OPD2601_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=d0c79e61bbc4c343522dc654cc82b849] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2601_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=1de7570a6c5c250590af63ef9e51d23e] artifactV1Result is empty"
+    },
+    {
+     "候选": "OPD2601_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=0942305d3ea6f134120936191c984946] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2601_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=5a020992328ac69bff60ce2ef12afc50] artifactV1Result is empty"
+    },
+    {
+     "候选": "OPD2601_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=6198ccd420c11212f8f56829a3b52ed2] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2601_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=563a56f40e9a820c1f9ccd958a89a7e0] artifactV1Result is empty"
+    },
+    {
+     "候选": "OPD2601_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=a8da8ce0a51a936036dc1df0619f2bd9] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "OPD2601_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=40a6988b7383ce994b6fba4aa8a1e484] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PAHM00",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "PAHM00_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=761471b71101f475cd8c97b0fb4cb4e9] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PAHM00_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=71000f328ae7885105980d0592df4039] artifactV1Result is empty"
+    },
+    {
+     "候选": "PAHM00_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=da40857dc0e0cc32ddac2bbe958a32bc] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PAHM00_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=e052a0d988d94d133d0b54036ed5ca49] artifactV1Result is empty"
+    },
+    {
+     "候选": "PAHM00_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=32f92f259905b7ef2143ab558d0897a4] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PAHM00_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=a4c1c2fdadfc7f86e48fe4dab9332812] artifactV1Result is empty"
+    },
+    {
+     "候选": "PAHM00_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PAHM00_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PAHM00_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=a601630f9b40e3275ecaafcfafe4d9fc] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PAHM00_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=7f670c8a4f6b6a3ea6e410c5d59c5a21] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PBCM30",
+   "状态": "暂未取得有效固件",
+   "查询": [
+    {
+     "候选": "PBCM30_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=7f18d596887d7e28b410f5e1ca5df72f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PBCM30_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=4c3b1b9668c6ca3aeb868bea87d4d8ac] artifactV1Result is empty"
+    },
+    {
+     "候选": "PBCM30_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c9eaf92b13172a5f40fa367697b0e94f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PBCM30_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f1834b4ae7331144da128b98127ddb1b] artifactV1Result is empty"
+    },
+    {
+     "候选": "PBCM30_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=1447c221b1d40f17900062eba9518069] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PBCM30_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=41cb7eaaddb979d838b5e011b1cd9c2b] artifactV1Result is empty"
+    },
+    {
+     "候选": "PBCM30_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=776d71fe4ebad83a1a6fe99cafa5b3af] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PBCM30_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=0b0050631dde25c8d6c74dda826bfe99] artifactV1Result is empty"
+    },
+    {
+     "候选": "PBCM30_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=89ecbad13074f525e01c99f865abefae] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PBCM30_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=2e6f16b7e6d718ffbcbe4257c66e915c] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PDBM00",
+   "状态": "暂未取得有效固件",
+   "查询": [
+    {
+     "候选": "PDBM00_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=67d0b41c2eaf0086b9de77da28f7569f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PDBM00_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=121efa7fbb268d74d4e71081c2d28f58] artifactV1Result is empty"
+    },
+    {
+     "候选": "PDBM00_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=ae1ed1ea05f56f37b294eeb0627bfcd2] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PDBM00_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=49eeff0d1869e45ec8961eb5579b5718] artifactV1Result is empty"
+    },
+    {
+     "候选": "PDBM00_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=ec520824f3ed4c0cbfef24718792a37c] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PDBM00_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=9c6b8c062fc5a573a89b041dc071cef5] artifactV1Result is empty"
+    },
+    {
+     "候选": "PDBM00_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=4caaa8e57643bde989f40181d5fff6df] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PDBM00_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=4113f05a34e03cfa145f96d2fecff80f] artifactV1Result is empty"
+    },
+    {
+     "候选": "PDBM00_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=6497073d0773cb2ae7a2475fca77ab1d] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PDBM00_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=51107a0ffbb193174eff45e4136dd016] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PMG110",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "PMG110_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PMG110_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PMG110_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=21b98fa6ca40a4c801ad1ae8262fcd56] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMG110_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=4195409daa12e361cd9555c1f00070c4] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMG110_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=d2c041ce7d403a8788ddc2c423dd5c6c] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMG110_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=ccf7c163f2f8991595c7dcfef1fab3bb] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMG110_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c91a7e2a3fe11d654ea63dff55ff5cca] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMG110_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=a625110579ce1c1c1fbd35f8f1846056] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMG110_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=0b850fc6044bb7f40bd6550b7de2de85] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMG110_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=e4a209b7ad961ee2b48833ebb8c8761c] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PMH110",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "PMH110_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PMH110_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PMH110_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=a8fdc02a2b490ca8efe5d4e9f67756cb] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMH110_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f8e644028d9999704fae6d587a95dc8b] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMH110_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=dbcbce59b87bbe2bf6fca8f8c4110690] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMH110_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=8b354f35245ef1efe9da335f572ac165] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMH110_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=295b6bbe71bdec92f39d926f3f688b4f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMH110_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=2623ec6c5c8c2c30f86d8aa3160abeb7] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMH110_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=5eec2e091f7ccb5c2a71431fbc6da65e] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMH110_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=0f72d913542a7bbec16c51f869e471bb] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PMW110",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "PMW110_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PMW110_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PMW110_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=21fcb5b0656e6504fc0f4e79f837c9c8] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMW110_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=6cf6c1e4433e09184fa6dd0de2cbd67b] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMW110_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=03e6c6bee03133be00f275df5f5a8344] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMW110_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=c80616b4e20020f0673c348a7826f730] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMW110_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=d4e544a5f7dd866de35d9cf21de7ff8e] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMW110_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=5c68aa84bba09cd9e050406684061d75] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMW110_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=6f5ea6813684405bbfbc477cc9607fbf] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMW110_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=c852830398d47632581d21f89f7069af] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PMX110",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "PMX110_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PMX110_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PMX110_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=2a3771a656eaac0566505548e8e970be] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMX110_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f85ca818b4486aab77cc1ce262e38d13] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMX110_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=f9685e782cfee05b9586780a2e1fe817] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMX110_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=32ed7d173bfac0a6242f825fd824cbbd] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMX110_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=36fc66ccc34a9705d42bdb1d63269b11] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMX110_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=9c948fca8a8723729db330bdbb683f17] artifactV1Result is empty"
+    },
+    {
+     "候选": "PMX110_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=071263e09ccd281cd4330161a04ff9a1] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PMX110_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=af8ed037189c2eb0e841b7225932e823] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PNA110",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "PNA110_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PNA110_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PNA110_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=2b0a093817948fb70923ea4fecb00b84] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PNA110_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=8b862ecd33e79281cf10f6ad471e7825] artifactV1Result is empty"
+    },
+    {
+     "候选": "PNA110_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=f26d90bfe598db767b360d137a413093] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PNA110_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=40a5b6106794c96bff166c2277ad4c1b] artifactV1Result is empty"
+    },
+    {
+     "候选": "PNA110_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=2ca7604bceb39d95ba60259571c758d1] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PNA110_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=bcc879e92c34b2f3c63efb4c596831a8] artifactV1Result is empty"
+    },
+    {
+     "候选": "PNA110_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=17933824520240ae9619002639217355] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PNA110_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=bb654d900af5cd857265e00a710c5ca9] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PYD110",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "PYD110_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PYD110_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PYD110_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=d384ba347710f7957364eb906f8b3e4f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PYD110_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=e603de5f651edc5121651f6cc8925cfc] artifactV1Result is empty"
+    },
+    {
+     "候选": "PYD110_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=17933824498720a529ea401451968709] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PYD110_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=ba716620f31ad0638bcd31252797d021] artifactV1Result is empty"
+    },
+    {
+     "候选": "PYD110_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=aac14a042c591ad9805ff28c9a3dc5c5] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PYD110_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=83d7e95d372fd87ba32fcd54c910ea85] artifactV1Result is empty"
+    },
+    {
+     "候选": "PYD110_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=94e8bb2c1d7f5647fcf8f97949f292fa] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PYD110_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f9c2e6d76dc9eb3efd913beaeb31c70d] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "PYE130",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "PYE130_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PYE130_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "PYE130_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=fc90cef930749330d02c67a9d6431e83] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PYE130_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=d13e3c2f389ce018932b394b8cea0bdd] artifactV1Result is empty"
+    },
+    {
+     "候选": "PYE130_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=f558f12ebfc7884b8fce652435217e0c] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PYE130_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=780d555cf35cbe88242134bf32443b39] artifactV1Result is empty"
+    },
+    {
+     "候选": "PYE130_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=a605d17b2ff6a648016b87c0f56f724f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PYE130_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=d42ac05c4bf1fbf845981281ecb4ae24] artifactV1Result is empty"
+    },
+    {
+     "候选": "PYE130_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=7ceaf829059f0e5bedef15ad83c62fcf] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "PYE130_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=2b1bf995843286cbaf9eb679a3fde89a] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMP2108",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMP2108_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMP2108_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMP2108_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=9d37cc6a761421a8ae21174d23d619b9] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMP2108_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=6d848ae39c1c52a07a7a447a104f0857] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMP2108_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c9f07ddf2f5dd9d9f285f17bc4ec24f6] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMP2108_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=0cc0cf7ef2ee08613b2cd4504296fff9] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMP2108_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=0e4b5a5a050a236ccbe40da5161d3448] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMP2108_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=72af1ca8f5d2a341b8f15262599ce87a] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMP2108_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c2ab53b89a7451a93ccf0d5ecdc669ae] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMP2108_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=02ea216dd56210e49775796e66791190] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX1851",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMX1851_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c22d5453f55295f5388e490d2d76167d] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1851_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=2fc7fd6a8e05ae9a9d0b6ae924153552] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1851_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=5684520bb4199639ab793604463216a5] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1851_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=bcc395f25001f7cc7bb04e7bb34c245b] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1851_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX1851_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX1851_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=2852c1e1f5a2e6a706adef13e22379d3] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1851_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=9af6133aa24bec6724693d4a37aab91c] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1851_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=af735e51291d3f9db1dd4b596558b75c] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1851_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=608fe444c1a7413f7f528f2ed976560e] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX1901",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMX1901_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=baa74afd090a8150c6512e8c5d98f9a9] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1901_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=b315065a2fe7acab7e5daf1546c27fab] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1901_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=46caf79838aaa7dceae2c150aa5c2c37] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1901_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=207c7066ca230b44186fbd24a67c0966] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1901_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX1901_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX1901_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=cbe010f2b99157c27803c47267a7f09f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1901_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=5dece5b0b66f282838fa09d9034e5e04] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1901_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=6abe2705c58d18965cf856fd6f961d18] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1901_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=839fd1c9fc1029d07f777e1345deb498] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX1931",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMX1931_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=e888135880e94979830d2f4531c6fd9b] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1931_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=a6abb78287860743e8075fc07465c5e1] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1931_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=ccf628b2d0a4490fd99117770040ac46] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1931_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f32eda4c3eeb4b4394b55a7555609431] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1931_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX1931_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX1931_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=8b65cfd00f836af21eb30077b7d28717] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1931_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=80d4c5c88039ba5263365ac6a1b2e548] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1931_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=9796a489428f937198e6ff914e764cd7] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1931_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=d621ffae6350a0b2fe1e68baabc935f4] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX1991",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMX1991_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=459f2155379506f8bb57658a7618ec53] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1991_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=3a501f654e5bca4792f1da90bdce7451] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1991_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=4a25b3d1c03d6ef177d94a085c7e4683] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1991_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=33a1cc94cf4462d6ef447913a6e4927b] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1991_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX1991_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX1991_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=e0b84beb0ce6b157a7f8076f9c30ae43] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1991_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=dd3973bbdfe525f7883945ff979ceff5] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX1991_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=494fc7b99c77910ffd472bf59ed7ad47] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX1991_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=5b64ffa656c74882ac74da503e131cec] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX2051",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMX2051_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=1e7f181d51c0e91eccae33c262bcb1b9] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2051_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=a634acba0e4142ba8d20e934a9cf8025] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2051_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX2051_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX2051_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=91bddbaf39f20d70139a86a2ca14f780] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2051_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=8b273c294ac2290b8aa9e616776d2469] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2051_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=3911a9544046b38db56fe1a9216fc231] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2051_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=301cb7c10801a2c40b9834440d094dde] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2051_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=0c857b65c80bdb50dd650ec8685a3945] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2051_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=b706bb33c2470ba28725724997070afc] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX2072",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMX2072_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=81fface61d83219ef6c18d0f3ea26f37] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2072_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=ba197ddda0ab2b00c28a4180f2c302cf] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2072_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX2072_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX2072_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX2072_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX2072_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=4161c35f704f2799ad1adebeafc68b12] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2072_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=4505c7a06c2ee6780b3d01e20c98b900] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2072_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=ad0079abc4ba2ccca17fe4b6c35028c7] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2072_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=0793a14eb213b4b91ed1d649ec913251] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX2141",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMX2141_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=2bb10acea38caea467e937bfe44da003] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2141_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=46e1a17285502fec590ae3b73bf6d499] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2141_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX2141_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX2141_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=450a751c887ad28d89b554e7897a40ef] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2141_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=25db1ace66dc48bbc2ade8537c2cb8e1] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2141_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=669db66a9df532864f374d079043ef6e] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2141_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f975dd886374f6398919f52c25fcc701] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2141_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=64f5b1ead74c4ca73f6d9b21ae18b483] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2141_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=21631fe9d265959b3e96beebd5ea51fa] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX2173",
+   "状态": "暂未取得有效固件",
+   "查询": [
+    {
+     "候选": "RMX2173_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=85ca9c7daabec997c44d73ed904918f0] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2173_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=c328f6dc41fe2d385ae9531610e05c14] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2173_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=cd799027e28d41f43b1bc2b26d21be3b] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2173_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=74cac77bc7ea1a3674931e5ae8798b92] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2173_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=9c9ff69607de9e185fcd816a10761562] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2173_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=10ea6d6ee09358e354e2e72615833b4e] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2173_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=7fe588a420170f96fba6cffd55261d3b] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2173_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f626868167c744dc25838206b6accd4d] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2173_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=a7e11cea12de104f79b497027f859ac4] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2173_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=7c9bd4ce19afac768a86477984530b41] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX2176",
+   "状态": "暂未取得有效固件",
+   "查询": [
+    {
+     "候选": "RMX2176_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=ccea38effad3ec24b7cd87fdb6f59213] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2176_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=091671e5799c40a638e46ed3a33d64c2] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2176_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c7f358febce6e6fa1390f12984737fd8] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2176_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=fd72ced089b2e9be36d1a9145ebc4276] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2176_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=8a2c1706240b7d814338e340db75dda4] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2176_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=2694378411e706bbbb0f4e0b9e7ee6c3] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2176_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=bfe4905d56822792aa1e1f1837b844c6] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2176_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=8fadaba34894ef50e95b2aa6d016d24e] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX2176_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=3d96a5f89f407bbdf86b06eb2539c63f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX2176_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=0544bdf1fcd48296b0e4b58da1043dad] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX3092",
+   "状态": "暂未取得有效固件",
+   "查询": [
+    {
+     "候选": "RMX3092_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=48d5258f11cf2b611dce3db6b3ae8316] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3092_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=224db20c9fff21ef677950dcf48c8402] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3092_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=547ce28134bada79f6225a4c935777b5] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3092_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=083ec0330c1361c1dcedeaacd6ae1ca6] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3092_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c044cfd74ba2be0ef9045306ed989d43] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3092_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=9b8621d075b82e9f8f84f85ee586e558] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3092_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=f8817725a1406117a11e8dda846de92e] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3092_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=61f44446a2566ff5a12fb67d7e6980fe] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3092_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=1f89d70ce053be216b1881400854fc73] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3092_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f904f683bf12054a42b526d6dfe7a8b7] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX3142",
+   "状态": "暂未取得有效固件",
+   "查询": [
+    {
+     "候选": "RMX3142_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=301d73b42f19f68230e68c3ac7f2fd82] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3142_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f13ef2ae9b12a86276809976de803cdd] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3142_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=dbc78d87451ef629bcaadc6348093810] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3142_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=f02b510a9a0f7362a90907a84f038f94] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3142_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=1d56fcaf2ce876582a1d0e32c8f0a8a3] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3142_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=b9dc92256e6c8ace3177f6e86d33383d] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3142_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=567e9784ad730b7706e666fd0a8cea47] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3142_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=2318570c4a6f632edf11032712492da6] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3142_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=bd12e0d9e350ecdf85a137bbfc21fc86] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3142_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=d2684e37adccecfb025073a657d3b689] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX3161",
+   "状态": "取得真实固件",
+   "查询": [
+    {
+     "候选": "RMX3161_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX3161_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX3161_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX3161_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "取得真实固件"
+    },
+    {
+     "候选": "RMX3161_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=8b25b0724ade7bff400fd8ce82674e0c] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3161_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=1d98b3af32deb32583af687be3fd983d] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3161_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=1978e402af748c4741ff089f75880b9a] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3161_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=d07117e6713f37dfb59ee1580e1c4714] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3161_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=c268571eb808df1755cd79f7ed2db8ea] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3161_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=dcc9ce4e166a3c83ba1a9c031507e76b] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX3610",
+   "状态": "暂未取得有效固件",
+   "查询": [
+    {
+     "候选": "RMX3610_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=2461c0f491a0a26fd9f1314d8fee00bd] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3610_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=00974eea913264a68fb2089ae8d93884] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3610_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=ab59d9c7c646ca931b9cdca269715536] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3610_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=c24625f0e241971534ea56915b002f49] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3610_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=1aac83a60cd3f21970fdcf4ff3ff978a] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3610_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=5189b2d7e82b919f66f614c40e059881] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3610_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=aaa1852045a4d5e52ea540b2d75cee2f] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3610_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=39da45b6836372cbbedfa612cdae1498] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3610_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=ed61ecbdd30e6a24c664dff011d81af1] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3610_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=34fb9d1477a2df3378818612bc4e6f92] artifactV1Result is empty"
+    }
+   ]
+  },
+  {
+   "型号": "RMX3616",
+   "状态": "暂未取得有效固件",
+   "查询": [
+    {
+     "候选": "RMX3616_11.A.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=7bee614743ecb53d7cf652d9b63460aa] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3616_11.A.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=9f73180b519d030362440a52ecba87a7] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3616_11.C.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=1fb6337c3637364a01b6f3246aa5f1e0] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3616_11.C.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=e50c2f3310cdbc024006ccd1fd7a1903] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3616_11.F.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=7c796335a353900a5c1c4f6844158e3c] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3616_11.F.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=c720478b487c740186cd6e59e1e68903] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3616_11.H.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=066bf01f2ef1b6e609da768a492279c5] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3616_11.H.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=e31fbb915d54d109938bd2a01d354222] artifactV1Result is empty"
+    },
+    {
+     "候选": "RMX3616_11.J.01_0001_197001010000",
+     "协议": "v3",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: Response status mismatch, expected '200' got '2004' ([traceId=cb8437c8f1ddae31091cbc4ed97061ba] artifactV1Result is empty)!"
+    },
+    {
+     "候选": "RMX3616_11.J.01_0001_197001010000",
+     "协议": "v6",
+     "状态": "无公开固件",
+     "错误": "RuntimeError: v6 response 2004: [traceId=dcb3bfbf65c64b73695d97e0a9594fcc] artifactV1Result is empty"
+    }
+   ]
+  }
+ ]
+}

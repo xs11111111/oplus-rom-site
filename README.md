@@ -44,6 +44,14 @@ Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终�
 
 ## 每日更新
 
+### 零版本机型发现 / 型号屏蔽（2026-10-31）
+
+- `config/site-model-policy.json` 保存用户要求移除的 29 个型号。构建脚本与 API 读取同一份规则，改名、出现新固件或每日同步均不会让它们重新出现；手表、手环也不展示。
+- `ota/discover_pending.py` 为其余国行零版本机型按型号生成 A/C/F/H/J 分支查询候选，并尝试官方 OTA 接口。
+- 候选仅保存在 `ota/generated_candidates_CN.json`，不混入真实固件或 `ota_seeds.json`。接口返回真实 OTA 版本和官方包链接后才入库，并进入每日链式更新。
+- 无有效返回的型号仍待后续每日重试；网络异常与无公开更新分别记录在 `ota/pending_discovery.json`。
+- 国行每日链式查询在旧接口无结果或失败时，先尝试同地区 v6，避免漏掉只在新版接口公开的型号。
+
 ### Daniel OTA Catalog + CAP 快速验证（2026-10-31）
 
 - 每日从 `https://roms.danielspringer.at/api/ota.php` 同步全部可用固件历史。
@@ -65,7 +73,7 @@ Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终�
 - `KHwang9883/MobileModels` 的 OPPO、真我国行/海外及一加完整型号列表每天同步，新增型号自动纳入机型目录。
 - 国行版本库：`database/OPLUS全部版本信息_CN_标准格式.json`；全部国行机型目录：`database/OPLUS机型目录_CN.json`。
 - 海外版本库：`database/OPLUS全部版本信息_海外_标准格式.json`；全部海外机型目录：`database/OPLUS机型目录_海外.json`。两者只在 Git 维护，**不复制到 public、不加入网站服务端查询库**。
-- 有真实 OTA 种子的机型按地区分别进行每日链式查询（`OTA_SCOPE=CN` / `OTA_SCOPE=overseas`）；没有种子的机型明确标记为“待取得OTA种子”，不会伪造固件版本或下载链接。上游出现真实种子后自动转入查询。
+- 有真实 OTA 种子的机型按地区分别进行每日链式查询（`OTA_SCOPE=CN` / `OTA_SCOPE=overseas`）；没有种子的国行机型每天按型号生成查询候选，官方接口或上游返回真实种子后自动转入链式查询，不会伪造固件版本或下载链接。
 - 数据先提交至 Git，然后上传 KV / 发布网站，发布失败不会丢失当天归档。EdgeOne 故障不阻塞 Cloudflare 发布。
 - 网站静态目录、服务端合并库和 API 均过滤海外记录；网站中新加入且尚无固件的国行型号显示“暂无版本记录”。
 - 网站同时隐藏卫星通信版、移动/联通/电信等运营商版本和所有手表；原始数据仍在 Git 中每日维护，正常手机、平板和其他主题版本不受影响。此规则在构建和 API 层共同执行，避免更新后重新出现。

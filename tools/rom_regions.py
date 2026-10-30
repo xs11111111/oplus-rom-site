@@ -1,5 +1,15 @@
 """Public catalog policy shared by both database builders."""
 import re
+import json
+from pathlib import Path
+
+def model_key(model):
+    return re.sub(r"^(?:ONEPLUS|ONE)\s+", "", str(model or "").strip().upper())
+
+
+EXCLUDED_MODELS = frozenset(model_key(model) for model in json.loads(
+    (Path(__file__).resolve().parents[1] / "config/site-model-policy.json").read_text(encoding="utf-8")
+)["excludedModels"])
 
 
 def is_domestic(row):
@@ -12,9 +22,11 @@ def is_domestic(row):
 
 def is_site_visible(row):
     """Archive all originals in Git, publish standard domestic devices only."""
+    if model_key(row.get("型号")) in EXCLUDED_MODELS:
+        return False
     name = str(row.get("机型") or "")
     excluded = re.search(
-        r"卫星|卫通|satellite|手表|\bwatch\b|运营商|移动版|联通版|电信版|"
+        r"卫星|卫通|satellite|手表|手环|\bwatch\b|\bband\b|运营商|移动版|联通版|电信版|"
         r"移动定制|联通定制|电信定制|电信合作版|China Mobile|China Unicom|China Telecom",
         name, re.I,
     )

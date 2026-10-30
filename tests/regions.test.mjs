@@ -1,6 +1,19 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { isDomestic, isSiteVisible } from '../functions/api/_regions.js';
+import policy from '../config/site-model-policy.json' with { type: 'json' };
+
+test('all user-listed models stay hidden even after upstream name changes or firmware discovery', () => {
+  assert.equal(policy.excludedModels.length, 29);
+  for (const model of policy.excludedModels) {
+    assert.equal(isSiteVisible({ 型号: model.toLowerCase(), 机型: 'New source name', 地区: 'CN', 版本: '17.0.0.100' }), false);
+  }
+  for (const model of ['A6000', 'A6010', 'A2001', 'A3000', 'A3010', 'E1000']) {
+    assert.equal(isSiteVisible({ 型号: model, 地区: 'CN' }), false);
+  }
+  assert.equal(isSiteVisible({ 型号: 'NEW110', 机型: 'OPPO Band new', 地区: 'CN' }), false);
+  assert.equal(isSiteVisible({ 型号: 'PDBM00', 机型: 'OPPO A8 全网通版', 地区: 'CN' }), true);
+});
 
 test('old KV snapshots cannot expose overseas devices in site APIs', () => {
   assert.equal(isDomestic({ 型号: 'PLK110', 地区: 'CN' }), true);

@@ -106,14 +106,20 @@ def extract_download(content):
 
 def query_with_retry(model, ota_version, nv, order, timeout=30, proxy=None):
     """按服务器顺序查询，返回 (content, region_num)；全部失败返回 (None, None)。
-    服务器返回 2004/artifactV1Result is empty（该版本无更新或未公开）时
-    直接停止轮询，不再尝试其它服务器。"""
-    for region_num in order:
+    CN 旧接口无结果或失败时先回退同地区 v6；确认空结果后停止跨区轮询。"""
+    endpoints = [(region, modern_cn) for region in order
+                 for modern_cn in ((False, True) if region == 1 else (False,))]
+    for region_num, modern_cn in endpoints:
         with req_lock:
             REQ["total"] += 1
         t0 = time.time()
         try:
-            content = query_ota(
+            if modern_cn:
+                from oplus_v6 import query_v6
+                query = query_v6
+            else:
+                query = query_ota
+            content = query(
                 model, ota_version, nv, region_num,
                 timeout=timeout, proxy=proxy,
             )
@@ -140,6 +146,9 @@ def query_with_retry(model, ota_version, nv, order, timeout=30, proxy=None):
                     f"（该版本无更新），停止轮询",
                     flush=True,
                 )
+                if region_num == 1 and not modern_cn:
+                    print("  CN 旧接口无结果，尝试同地区 v6", flush=True)
+                    continue
                 return None, None
             with req_lock:
                 REQ["fail"] += 1
