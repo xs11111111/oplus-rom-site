@@ -381,7 +381,7 @@
       rows +
       '<div class="dt-captcha" id="dtCaptcha"></div>' +
       '<div class="dt-actions">' +
-        '<button class="btn primary" id="dtGet">获取下载链接</button>' +
+        '<button class="btn primary" id="dtGet">获取链接</button>' +
         '<span class="captcha-state" id="dtState">请先完成人机验证，再获取下载链接</span>' +
       '</div>' +
       '<div class="dt-links" id="dtLinks"></div>';
@@ -475,8 +475,7 @@
       links.forEach(function (u, i) {
         var linkBox = document.createElement("div");
         linkBox.style.marginTop = "8px";
-        linkBox.innerHTML = '<div class="d-link"><a class="btn primary" href="' + esc(u) +
-          '" target="_blank" rel="noopener">下载 ' + (i + 1) + '</a><button class="btn copy-btn" data-copy="' + esc(u) +
+        linkBox.innerHTML = '<div class="d-link"><button class="btn primary copy-btn" data-copy="' + esc(u) +
           '">复制</button><div class="c16-url">' + esc(u) + '</div></div>';
         item.appendChild(linkBox);
       });

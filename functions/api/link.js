@@ -5,8 +5,9 @@
 // 限流：每用户 30 次/分，每 IP 60 次/分。
 import { json, readBody, getUser, migrateLegacy, clientIp, getBan, doCall, sha256Hex, guardRate } from './_lib.js';
 import { consumeCapToken, sameOrigin } from './_cap.js';
-import { isAllowedC16Url, signC16Url } from './_c16.js';
+import { signC16Url } from './_c16.js';
 import { isSiteVisible } from './_regions.js';
+import { loadModelRows } from './_link_db.js';
 
 const RATE_USER_LIMIT = 30;      // 登录用户：每小时 30 条
 const RATE_IP_LIMIT = 30;        // 同一 IP：每小时最多 30 条（含匿名）
@@ -119,7 +120,6 @@ export async function onRequestPost({ request, env }) {
   const ip = clientIp(request);
   const ban = await getBan(env, ip, machine);
   if (ban) return json(403, { ok: false, banned: true, error: '设备或网络已被禁止' });
-  await migrateLegacy(env);
 
   // 调用来源：
   //   tool = ROOT 工具（必须携带有效登录令牌，且该工具会话在线）
@@ -151,6 +151,7 @@ export async function onRequestPost({ request, env }) {
     } catch (e) { /* DO 不可用时按无效处理 */ }
     if (kicked) return json(403, { ok: false, kicked: true, error: '账号已在其他设备登录，本机登录已关闭' });
     if (!valid) return json(401, { ok: false, needLogin: true, error: '登录状态无效或已过期，请重新登录 ROOT 工具' });
+    await migrateLegacy(env);
     name = uname;
     u = await getUser(env, uname);
     if (!u) return json(401, { ok: false, needLogin: true, error: '账户不存在或已被删除' });
@@ -183,16 +184,18 @@ export async function onRequestPost({ request, env }) {
     });
   }
 
-  const text = await loadDbText(env);
-  if (!text) return json(404, { ok: false, error: '数据库尚未上传' });
-  let arr;
-  try {
-    const j = JSON.parse(text);
-    arr = Array.isArray(j) ? j : (j['结果'] || []);
-  } catch (e) {
-    return json(500, { ok: false, error: '数据库解析失败' });
+  let arr = await loadModelRows(env, model);
+  if (arr === null) {
+    const text = await loadDbText(env);
+    if (!text) return json(404, { ok: false, error: '数据库尚未上传' });
+    try {
+      const j = JSON.parse(text);
+      arr = Array.isArray(j) ? j : (j['结果'] || []);
+    } catch (e) {
+      return json(500, { ok: false, error: '数据库解析失败' });
+    }
   }
-  if (!Array.isArray(arr) || arr.length === 0) {
+  if (!Array.isArray(arr)) {
     return json(404, { ok: false, error: '数据库为空' });
   }
 
@@ -223,19 +226,16 @@ export async function onRequestPost({ request, env }) {
       链接: links,
     };
 
-    // 网页端已经完成一次性人机验证：在同一个请求内直接签名 ColorOS 16 链接，
-    // 避免前端再调用第二个接口，也杜绝绕过验证码直接调用签名服务。
-    if (!isTool && links.some(isAllowedC16Url)) {
-      const resolved = await Promise.all(links.map(async (url) => {
-        if (!isAllowedC16Url(url)) return { ok: true, location: url };
-        return signC16Url(url);
-      }));
-      result['链接'] = resolved.filter((x) => x.ok).map((x) => x.location);
-      const failed = resolved.filter((x) => !x.ok).map((x) => x.error);
-      if (failed.length) result['签名错误'] = [...new Set(failed)].join('；');
-    }
     results.push(result);
   }
+  // 先完成鉴权、一次性验证和限流，再并行解析所有 ColorOS 16/17 链接。
+  // 普通直链立即返回；downloadCheck 仅在服务端携带 userid 请求头访问。
+  if (!isTool) await Promise.all(results.map(async (result) => {
+    const resolved = await Promise.all(result['链接'].map(signC16Url));
+    result['链接'] = [...new Set(resolved.filter(x => x.ok).map(x => x.location))];
+    const failures = resolved.filter(x => !x.ok).map(x => x.error);
+    if (failures.length) result['签名错误'] = [...new Set(failures)].join('；');
+  }));
   return json(200, { ok: true, count: results.length, model, results });
 }
 
