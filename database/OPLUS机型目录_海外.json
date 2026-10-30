@@ -1,0 +1,5806 @@
+{
+ "生成时间": "2026-10-30 20:00:45",
+ "来源": "KHwang9883/MobileModels",
+ "上游提交": "2618dbf1fb9a79b451d7423b08592653e660e3f1",
+ "统计": {
+  "机型地区数": 724,
+  "按品牌": {
+   "OPPO": 294,
+   "一加": 174,
+   "真我": 256
+  },
+  "按状态": {
+   "待取得OTA种子": 706,
+   "每日OTA查询": 18
+  }
+ },
+ "机型": [
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11k",
+   "型号": "CPH2071",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11k / OPPO A12",
+   "型号": "CPH2083",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A12",
+   "型号": "CPH2077",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A15",
+   "型号": "CPH2185",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A15s",
+   "型号": "CPH2179",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A16",
+   "型号": "CPH2269",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A16",
+   "型号": "CPH2275",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A16e",
+   "型号": "CPH2421",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A16k",
+   "型号": "CPH2349",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A16k",
+   "型号": "CPH2351",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A16s",
+   "型号": "CPH2271",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A17",
+   "型号": "CPH2477",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A17k",
+   "型号": "CPH2471",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A18",
+   "型号": "CPH2591",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A1k",
+   "型号": "CPH1923",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A1k",
+   "型号": "CPH1923RU",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3",
+   "型号": "CPH1837",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 (2024) / OPPO A40 / OPPO A40m",
+   "型号": "CPH2669",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 5G (SoftBank)",
+   "型号": "A402OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 5G / OPPO A3 Pro 5G / OPPO A80 5G",
+   "型号": "CPH2639",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 5G / OPPO A60 5G",
+   "型号": "CPH2683",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 Pro 5G",
+   "型号": "CPH2665",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A31",
+   "型号": "CPH2015",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A31",
+   "型号": "CPH2031",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A31",
+   "型号": "CPH2073",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A31",
+   "型号": "CPH2081",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A33 / OPPO A53",
+   "型号": "CPH2127",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A33 / OPPO A53",
+   "型号": "CPH2137",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A38",
+   "型号": "CPH2579",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3s",
+   "型号": "CPH1803",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3s",
+   "型号": "CPH1805",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3s",
+   "型号": "CPH1853",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3x / OPPO A20",
+   "型号": "CPH2641",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3x 5G",
+   "型号": "CPH2681",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5",
+   "型号": "CPH1809",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 (2025) / OPPO A5m",
+   "型号": "CPH2727",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 2020",
+   "型号": "CPH1933",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 2020 / OPPO A11",
+   "型号": "CPH1931",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 2020 / OPPO A11",
+   "型号": "CPH1943",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 5G",
+   "型号": "CPH2735",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 5G",
+   "型号": "CPH2751",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 5G (SoftBank)",
+   "型号": "A502OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 Pro",
+   "型号": "CPH2711",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 Pro 5G",
+   "型号": "CPH2695",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A52",
+   "型号": "CPH2061",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A52",
+   "型号": "CPH2069",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A53",
+   "型号": "CPH2131",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A53",
+   "型号": "CPH2133",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A53",
+   "型号": "CPH2139",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A53s",
+   "型号": "CPH2135",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A53s 5G",
+   "型号": "CPH2321",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A54",
+   "型号": "CPH2239",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A54 5G",
+   "型号": "CPH2195",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A54 5G",
+   "型号": "CPH2303",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A54 5G (KDDI)",
+   "型号": "OPG02",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A54s",
+   "型号": "CPH2273",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A55",
+   "型号": "CPH2325",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A55s 5G",
+   "型号": "CPH2309",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A55s 5G (SoftBank)",
+   "型号": "A102OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A57",
+   "型号": "CPH2387",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A57",
+   "型号": "CPH2407",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A57 (2016)",
+   "型号": "CPH1701",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A57s / OPPO A77",
+   "型号": "CPH2385",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A58",
+   "型号": "CPH2577",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A59 5G",
+   "型号": "CPH2617",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5i",
+   "型号": "CPH2773",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5i Pro",
+   "型号": "CPH2755",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5i Pro 5G",
+   "型号": "CPH2821",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5s",
+   "型号": "CPH1909",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5s",
+   "型号": "CPH1909RU",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5s",
+   "型号": "CPH1912",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5x",
+   "型号": "CPH2725",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5x 5G",
+   "型号": "CPH2733",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6",
+   "型号": "CPH2817",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 5G Global",
+   "型号": "CPH2831",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 5G India",
+   "型号": "CPH2785",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 Pro",
+   "型号": "CPH2799",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 Pro 5G India",
+   "型号": "CPH2827",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A60",
+   "型号": "CPH2631",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A60",
+   "型号": "CPH3669",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6c",
+   "型号": "CPH2895",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6s",
+   "型号": "CPH2815",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6s 5G Global",
+   "型号": "CPH2789",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6s 5G India",
+   "型号": "CPH2889",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6t",
+   "型号": "CPH2847",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6t 5G",
+   "型号": "CPH2853",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6t Pro",
+   "型号": "CPH2849",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6t Pro 5G",
+   "型号": "CPH2851",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6x",
+   "型号": "CPH2819",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6x 5G Global",
+   "型号": "CPH2783",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6x 5G India",
+   "型号": "CPH2823",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7",
+   "型号": "CPH1901",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7",
+   "型号": "CPH1905",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7 Pro Max 5G",
+   "型号": "CPH2909",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A72",
+   "型号": "CPH2067",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A73",
+   "型号": "CPH2099",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A73 5G",
+   "型号": "CPH2161",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A74 5G",
+   "型号": "CPH2263",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A76",
+   "型号": "CPH2375",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A77 5G",
+   "型号": "CPH2339",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A77s",
+   "型号": "CPH2473",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A78",
+   "型号": "CPH2565",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A78 5G",
+   "型号": "CPH2483",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A78 5G",
+   "型号": "CPH2495",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A79 5G",
+   "型号": "CPH2553",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A79 5G",
+   "型号": "CPH2557",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A79 5G (SoftBank)",
+   "型号": "A303OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A9",
+   "型号": "CPH1938",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A9 2020",
+   "型号": "CPH1937",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A9 2020 / OPPO A11",
+   "型号": "CPH1941",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A91",
+   "型号": "CPH2021",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A92",
+   "型号": "CPH2059",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A93",
+   "型号": "CPH2121",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A93",
+   "型号": "CPH2123",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A94",
+   "型号": "CPH2203",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A96",
+   "型号": "CPH2333",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A98 5G",
+   "型号": "CPH2529",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO AX5",
+   "型号": "CPH1851",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO AX5s",
+   "型号": "CPH1920",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO AX7",
+   "型号": "CPH1903",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band / Style",
+   "型号": "OB19B1",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band / Style",
+   "型号": "OB19O3",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 2 Japan",
+   "型号": "OBBE215",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F11",
+   "型号": "CPH1911",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F11 Pro",
+   "型号": "CPH1969",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F11 Pro",
+   "型号": "CPH1987",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F15 / OPPO A91",
+   "型号": "CPH2001",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F17 / OPPO A73",
+   "型号": "CPH2095",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F19 / OPPO A74",
+   "型号": "CPH2219",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F19 / OPPO A74 5G",
+   "型号": "CPH2197",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F19 Pro",
+   "型号": "CPH2285",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F19s",
+   "型号": "CPH2223",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F21 Pro 5G",
+   "型号": "CPH2341",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F21s Pro 5G",
+   "型号": "CPH2455",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F23 5G",
+   "型号": "CPH2527",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F27 Pro+ 5G",
+   "型号": "CPH2643",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F29 5G",
+   "型号": "CPH2721",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F29 Pro 5G",
+   "型号": "CPH2705",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F31 5G / OPPO A6 Pro 5G Global",
+   "型号": "CPH2781",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F31 Pro 5G",
+   "型号": "CPH2763",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F31 Pro+ 5G",
+   "型号": "CPH2757",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F33 5G",
+   "型号": "CPH2777",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F33 Pro 5G",
+   "型号": "CPH2835",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F35 5G / OPPO A7 Pro 5G",
+   "型号": "CPH2931",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F35 Pro 5G",
+   "型号": "CPH2829",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F7",
+   "型号": "CPH1819",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F7",
+   "型号": "CPH1821",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F9",
+   "型号": "CPH1823",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F9",
+   "型号": "CPH1825",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO F9",
+   "型号": "CPH1881",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N2",
+   "型号": "CPH2439",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N2 Flip",
+   "型号": "CPH2437",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N3",
+   "型号": "CPH2499",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N3 Flip",
+   "型号": "CPH2519",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N5",
+   "型号": "CPH2671",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N6",
+   "型号": "CPH2765",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X",
+   "型号": "CPH1871",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X",
+   "型号": "CPH1875",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X10",
+   "型号": "CPH2911",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X10 Pro Max",
+   "型号": "CPH2913",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X2",
+   "型号": "CPH2023",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X2 Lite",
+   "型号": "CPH2005",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X2 Neo / OPPO Reno3 Pro India",
+   "型号": "CPH2009",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X2 Pro",
+   "型号": "CPH2025",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X2 Pro (KDDI)",
+   "型号": "OPG01",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X3 Lite / OPPO Reno5 5G",
+   "型号": "CPH2145",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X3 Neo / OPPO Reno5 Pro 5G",
+   "型号": "CPH2207",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X3 Pro",
+   "型号": "CPH2173",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X3 Pro (KDDI)",
+   "型号": "OPG03",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X5",
+   "型号": "CPH2307",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X5 Lite / OPPO Reno7 5G",
+   "型号": "CPH2371",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X5 Pro",
+   "型号": "CPH2305",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8",
+   "型号": "CPH2651",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8 Pro",
+   "型号": "CPH2659",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9",
+   "型号": "CPH2797",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9 (KDDI)",
+   "型号": "OPG07",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9 Pro",
+   "型号": "CPH2791",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9 Ultra",
+   "型号": "CPH2841",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9s",
+   "型号": "CPH2873",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K10",
+   "型号": "CPH2373",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K12x 5G",
+   "型号": "CPH2667",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K13 5G",
+   "型号": "CPH2729",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K13 Turbo 5G",
+   "型号": "CPH2761",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K13 Turbo Pro 5G",
+   "型号": "CPH2731",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K13x 5G",
+   "型号": "CPH2753",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K14 5G",
+   "型号": "CPH2869",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K14 Lite",
+   "型号": "CPH3007",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K14 Plus",
+   "型号": "CPH3009",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K14x 5G",
+   "型号": "CPH2871",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K3",
+   "型号": "CPH1955",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 2",
+   "型号": "OPD2202",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 3",
+   "型号": "OPD2406",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 3 Pro",
+   "型号": "OPD2402",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 5 5G",
+   "型号": "OPD2503",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 5 Wi-Fi",
+   "型号": "OPD2502",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Air",
+   "型号": "OPD2102A",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Mini",
+   "型号": "OPD2516",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Neo LTE",
+   "型号": "OPD2303",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Neo Wi-Fi",
+   "型号": "OPD2302",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad SE LTE",
+   "型号": "OPD2420",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad SE Wi-Fi",
+   "型号": "OPD2419",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15",
+   "型号": "CPH1835",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15 Pro",
+   "型号": "CPH1831",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15 Pro",
+   "型号": "CPH1833",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R17",
+   "型号": "CPH1879",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R17 Neo / OPPO AX7 Pro",
+   "型号": "CPH1893",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R17 Neo / OPPO AX7 Pro",
+   "型号": "CPH1893RU",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R17 Pro",
+   "型号": "CPH1877",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno",
+   "型号": "CPH1917",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno 10x Zoom",
+   "型号": "CPH1919",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno 5G",
+   "型号": "CPH1921",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno A",
+   "型号": "CPH1983",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno Z",
+   "型号": "CPH1979",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno10 5G",
+   "型号": "CPH2531",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno10 Pro 5G",
+   "型号": "CPH2525",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno10 Pro 5G (Japan)",
+   "型号": "CPH2541",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno10 Pro+ 5G",
+   "型号": "CPH2521",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno11 5G",
+   "型号": "CPH2599",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno11 F 5G / OPPO Reno11 A / OPPO F25 Pro 5G",
+   "型号": "CPH2603",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno11 Pro 5G",
+   "型号": "CPH2607",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno12 5G",
+   "型号": "CPH2625",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno12 F 5G / OPPO Reno12 FS 5G / OPPO F27 5G",
+   "型号": "CPH2637",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno12 Pro 5G",
+   "型号": "CPH2629",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno13 5G",
+   "型号": "CPH2689",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno13 F",
+   "型号": "CPH2701",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno13 F 5G / OPPO Reno13 FS 5G / OPPO Reno13 A",
+   "型号": "CPH2699",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno13 Pro 5G",
+   "型号": "CPH2697",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno14 5G",
+   "型号": "CPH2737",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno14 F 5G / OPPO Reno14 FS 5G",
+   "型号": "CPH2743",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno14 Pro 5G",
+   "型号": "CPH2739",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno15 5G",
+   "型号": "CPH2825",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno15 F 5G / OPPO Reno15 FS 5G / OPPO Reno15c 5G / OPPO Reno15 A",
+   "型号": "CPH2801",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno15 Pro 5G / OPPO Reno15 Pro Max 5G",
+   "型号": "CPH2811",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno15 Pro 5G / OPPO Reno15 Pro Mini 5G",
+   "型号": "CPH2813",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno16 5G",
+   "型号": "CPH2865",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno16 F 5G / OPPO Reno16 FS 5G / OPPO Reno16c 5G",
+   "型号": "CPH2859",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno16 Pro 5G",
+   "型号": "CPH2863",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2",
+   "型号": "CPH1907",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2 F",
+   "型号": "CPH1989",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2 Z",
+   "型号": "CPH1945",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2 Z",
+   "型号": "CPH1951",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2 Z",
+   "型号": "CPH1951RU",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3",
+   "型号": "CPH2043",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 (SoftBank)",
+   "型号": "A001OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 A",
+   "型号": "CPH2013",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 A (SoftBank)",
+   "型号": "A002OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 Pro Global",
+   "型号": "CPH2035",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 Pro Global",
+   "型号": "CPH2036",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 Pro Global",
+   "型号": "CPH2037",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4",
+   "型号": "CPH2091",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4",
+   "型号": "CPH2113",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 F",
+   "型号": "CPH2209",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 Lite",
+   "型号": "CPH2125",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 Lite / OPPO F17 Pro",
+   "型号": "CPH2119",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 Pro",
+   "型号": "CPH2089",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 Pro",
+   "型号": "CPH2109",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 Z",
+   "型号": "CPH2065",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5",
+   "型号": "CPH2159",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 A",
+   "型号": "CPH2199",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 A (SoftBank)",
+   "型号": "A101OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 F / OPPO F19 Pro",
+   "型号": "CPH2217",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 Lite",
+   "型号": "CPH2205",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 Pro",
+   "型号": "CPH2201",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 Z / OPPO A94 5G",
+   "型号": "CPH2211",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 Z / OPPO F19 Pro+ 5G",
+   "型号": "CPH2213",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6",
+   "型号": "CPH2235",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6 5G",
+   "型号": "CPH2251",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6 Lite / OPPO A95",
+   "型号": "CPH2365",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6 Pro 5G",
+   "型号": "CPH2247",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6 Pro 5G",
+   "型号": "CPH2249",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6 Z / OPPO K10 5G",
+   "型号": "CPH2237",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7 / OPPO F21 Pro",
+   "型号": "CPH2363",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7 A",
+   "型号": "CPH2353",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7 A (KDDI)",
+   "型号": "OPG04",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7 A (SoftBank)",
+   "型号": "A201OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7 Pro 5G",
+   "型号": "CPH2293",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7 Z 5G / OPPO Reno7 Lite 5G / OPPO Reno8 Lite 5G / OPPO F21 Pro 5G",
+   "型号": "CPH2343",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 / OPPO F21s Pro",
+   "型号": "CPH2461",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 5G",
+   "型号": "CPH2359",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 Pro 5G",
+   "型号": "CPH2357",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 T / OPPO F23",
+   "型号": "CPH2481",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 T 5G",
+   "型号": "CPH2505",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 Z 5G",
+   "型号": "CPH2457",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno9 A",
+   "型号": "CPH2523",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno9 A (SoftBank)",
+   "型号": "A301OP",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 41mm",
+   "型号": "OW19W6",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 46mm",
+   "型号": "OW19W8",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 46mm LTE",
+   "型号": "OW19W12",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch Free",
+   "型号": "OWWE201",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch S",
+   "型号": "OWWE262",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X",
+   "型号": "OWWE231",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X2",
+   "型号": "OWWE251",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X2 Mini",
+   "型号": "OWWE242",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X3",
+   "型号": "OWWE261",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10 Pro Europe / Global",
+   "型号": "NE2213",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10 Pro Europe / Global",
+   "型号": "NE2213",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10 Pro India",
+   "型号": "NE2211",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10 Pro North America",
+   "型号": "NE2215",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10 Pro T-Mobile",
+   "型号": "NE2217",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10R Endurance India",
+   "型号": "CPH2411",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10R India",
+   "型号": "CPH2423",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10T Europe / Global",
+   "型号": "CPH2415",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10T Europe / Global",
+   "型号": "CPH2415",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10T India",
+   "型号": "CPH2413",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10T North America",
+   "型号": "CPH2417",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 10T T-Mobile",
+   "型号": "CPH2419",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 11 Europe / Global / OnePlus 11 Concept",
+   "型号": "CPH2449",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 11 Europe / Global / OnePlus 11 Concept",
+   "型号": "CPH2449",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 11 India",
+   "型号": "CPH2447",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 11 North America",
+   "型号": "CPH2451",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 11R India",
+   "型号": "CPH2487",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 12 Europe / Global",
+   "型号": "CPH2581",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 12 Europe / Global",
+   "型号": "CPH2581",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 12 India",
+   "型号": "CPH2573",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 12 North America",
+   "型号": "CPH2583",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 12R Europe / Global / Genshin Impact Edition",
+   "型号": "CPH2609",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 12R Europe / Global / Genshin Impact Edition",
+   "型号": "CPH2609",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 12R India / Genshin Impact Edition",
+   "型号": "CPH2585",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 12R North America / Genshin Impact Edition",
+   "型号": "CPH2611",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13 (GLO)",
+   "型号": "CPH2653",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13 (IN)",
+   "型号": "CPH2649",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13 Europe / Global",
+   "型号": "CPH2653",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13 North America",
+   "型号": "CPH2655",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13R (GLO)",
+   "型号": "CPH2645",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13R (IN)",
+   "型号": "CPH2691",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13R Europe / Global",
+   "型号": "CPH2645",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13R North America",
+   "型号": "CPH2647",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13s India",
+   "型号": "CPH2723",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 15 (EU)",
+   "型号": "CPH2747",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 15 (GLO)",
+   "型号": "CPH2747",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 15 (IN)",
+   "型号": "CPH2745",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 15 North America",
+   "型号": "CPH2749",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 15R (EU)",
+   "型号": "CPH2769",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 15R (GLO)",
+   "型号": "CPH2769",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 15R (IN)",
+   "型号": "CPH2767",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 15R North America",
+   "型号": "CPH2771",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 2 Global",
+   "型号": "ONE A2003",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 2 North America",
+   "型号": "ONE A2005",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 3 China / North America",
+   "型号": "ONEPLUS A3000",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 3 Global",
+   "型号": "ONEPLUS A3003",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 3T Global",
+   "型号": "ONEPLUS A3013",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 5",
+   "型号": "ONEPLUS A5000",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 5T",
+   "型号": "ONEPLUS A5010",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 6 Global",
+   "型号": "ONEPLUS A6003",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 6T Global",
+   "型号": "ONEPLUS A6013",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 Europe",
+   "型号": "GM1903",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 India",
+   "型号": "GM1901",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 North America / Global",
+   "型号": "GM1905",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 Pro 5G Europe",
+   "型号": "GM1920",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 Pro 5G Sprint",
+   "型号": "GM1925",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 Pro Europe",
+   "型号": "GM1913",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 Pro India",
+   "型号": "GM1911",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 Pro North America / Global",
+   "型号": "GM1915",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7 Pro T-Mobile",
+   "型号": "GM1917",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7T Europe",
+   "型号": "HD1903",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7T India",
+   "型号": "HD1901",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7T North America / Global",
+   "型号": "HD1905",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7T Pro 5G T-Mobile / OnePlus Concept One",
+   "型号": "HD1925",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7T Pro Europe / Global",
+   "型号": "HD1913",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7T Pro Europe / Global",
+   "型号": "HD1913",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7T Pro India",
+   "型号": "HD1911",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 7T T-Mobile",
+   "型号": "HD1907",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8 Europe",
+   "型号": "IN2013",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8 India",
+   "型号": "IN2011",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8 North America / Global",
+   "型号": "IN2015",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8 Pro Europe",
+   "型号": "IN2023",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8 Pro India",
+   "型号": "IN2021",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8 Pro North America / Global",
+   "型号": "IN2025",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8 T-Mobile",
+   "型号": "IN2017",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8 Visible / Verizon",
+   "型号": "IN2019",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8T Europe",
+   "型号": "KB2003",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8T India",
+   "型号": "KB2001",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8T North America / Global / OnePlus 8T Concept",
+   "型号": "KB2005",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 8T+ T-Mobile",
+   "型号": "KB2007",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 Europe",
+   "型号": "LE2113",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 India",
+   "型号": "LE2111",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 North America / Global",
+   "型号": "LE2115",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 Pro Europe",
+   "型号": "LE2123",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 Pro India",
+   "型号": "LE2121",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 Pro North America / Global",
+   "型号": "LE2125",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 Pro T-Mobile",
+   "型号": "LE2127",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 T-Mobile",
+   "型号": "LE2117",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9 Verizon",
+   "型号": "LE2119",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9R India",
+   "型号": "LE2101",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 9RT India",
+   "型号": "MT2111",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Band India",
+   "型号": "W101IN",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus N6 India",
+   "型号": "CPH2955",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus N6 Lite India",
+   "型号": "CPH2993",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus N6x India",
+   "型号": "CPH2971",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 2 Europe",
+   "型号": "DN2103",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 2 India",
+   "型号": "DN2101",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 2T Global",
+   "型号": "CPH2399",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 2T India",
+   "型号": "CPH2401",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 3 Europe",
+   "型号": "CPH2493",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 3 India",
+   "型号": "CPH2491",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 4 Europe / Global",
+   "型号": "CPH2663",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 4 Europe / Global",
+   "型号": "CPH2663",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 4 India",
+   "型号": "CPH2661",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 5 Global",
+   "型号": "CPH2709",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 5 India",
+   "型号": "CPH2707",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 6 Global",
+   "型号": "CPH2795",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord 6 India",
+   "型号": "CPH2793",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 2 India",
+   "型号": "IV2201",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 2 Lite Europe / Global",
+   "型号": "CPH2409",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 2 Lite Europe / Global",
+   "型号": "CPH2409",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 2 Lite India",
+   "型号": "CPH2381",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 3 India",
+   "型号": "CPH2569",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 3 Lite Global",
+   "型号": "CPH2465",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 3 Lite India",
+   "型号": "CPH2467",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 4 India",
+   "型号": "CPH2613",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 4 Lite Europe / Global",
+   "型号": "CPH2621",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 4 Lite Europe / Global",
+   "型号": "CPH2621",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 4 Lite India",
+   "型号": "CPH2619",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 5 Global",
+   "型号": "CPH2719",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 5 India",
+   "型号": "CPH2717",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 6 Global",
+   "型号": "CPH2807",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 6 India",
+   "型号": "CPH2805",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE 6 Lite India",
+   "型号": "CPH2943",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE Europe / Global",
+   "型号": "EB2103",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE Europe / Global",
+   "型号": "EB2103",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord CE India",
+   "型号": "EB2101",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord Europe / Global",
+   "型号": "AC2003",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord Europe / Global",
+   "型号": "AC2003",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord India",
+   "型号": "AC2001",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N10 Europe / Global",
+   "型号": "BE2029",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N10 Europe / Global",
+   "型号": "BE2029",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N10 Metro",
+   "型号": "BE2025",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N10 North America",
+   "型号": "BE2026",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N10 T-Mobile",
+   "型号": "BE2028",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N100 Global",
+   "型号": "BE2013",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N100 Metro",
+   "型号": "BE2015",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N100 North America",
+   "型号": "BE2011",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N100 T-Mobile",
+   "型号": "BE2012",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N20 North America Carrier Version",
+   "型号": "GN2200",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N20 North America Unlocked Version",
+   "型号": "CPH2459",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N20 SE Global",
+   "型号": "CPH2469",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N200 North America",
+   "型号": "DE2117",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N200 T-Mobile",
+   "型号": "DE2118",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N30 North America",
+   "型号": "CPH2513",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N30 SE Europe",
+   "型号": "CPH2605",
+   "地区": "EU",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N30 T-Mobile",
+   "型号": "CPH2515",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord N300 North America",
+   "型号": "CPH2389",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Nord Watch India",
+   "型号": "OPBBE221",
+   "地区": "IN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus One China / China Mobile / Global",
+   "型号": "ONE A0001",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Open Global",
+   "型号": "CPH2551",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad (2023) Global",
+   "型号": "OPD2203",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad 2 (2024) Global",
+   "型号": "OPD2403",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad 3 Global",
+   "型号": "OPD2415",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad 4 Global",
+   "型号": "OPD2514",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Go 2 5G (EU)",
+   "型号": "OPD2505",
+   "地区": "EU",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Go 2 5G(GLO)",
+   "型号": "OPD2505",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Go 2 5G(IN)",
+   "型号": "OPD2505",
+   "地区": "IN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Go 2 WiFi (EU)",
+   "型号": "OPD2504",
+   "地区": "EU",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Go 2 WiFi (GLO)",
+   "型号": "OPD2504",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Go 2 WiFi (IN)",
+   "型号": "OPD2504",
+   "地区": "IN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Go LTE Global",
+   "型号": "OPD2304",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Go Wi-Fi Global",
+   "型号": "OPD2305",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Lite (EU)",
+   "型号": "OPD2481",
+   "地区": "EU",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Lite (GLO)",
+   "型号": "OPD2481",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Pad Lite Wi-Fi Global",
+   "型号": "OPD2480",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch 2 (Global)",
+   "型号": "OPWWE231",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch 2R",
+   "型号": "OPWWE234",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch 3 (Global)",
+   "型号": "OPWWE251",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch 3 43mm (Global)",
+   "型号": "OPWE242",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch 4 (Global)",
+   "型号": "OPWWE261",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch Global / Cobalt Limited Edition (Global) / Harry Potter Limited Edition",
+   "型号": "W301GB",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus X Global",
+   "型号": "ONE E1003",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus X North America",
+   "型号": "ONE E1005",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "OPPO F7 Youth / realme 1",
+   "型号": "CPH1859",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 1",
+   "型号": "CPH1861",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 10",
+   "型号": "RMX3630",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 10 Pro 5G Global / realme 10 Pro 5G Coca-Cola® Edition",
+   "型号": "RMX3661",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 10 Pro 5G India / realme 10 Pro 5G Coca-Cola® Edition",
+   "型号": "RMX3660",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 10 Pro+ 5G",
+   "型号": "RMX3686",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 11",
+   "型号": "RMX3636",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 11 5G",
+   "型号": "RMX3780",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 11 Pro 5G / realme Narzo 60 Pro 5G",
+   "型号": "RMX3771",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 11 Pro+ 5G",
+   "型号": "RMX3741",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 11x 5G",
+   "型号": "RMX3785",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 12 4G / realme 13 4G",
+   "型号": "RMX3871",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 12 5G",
+   "型号": "RMX3999",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 12 Pro 5G",
+   "型号": "RMX3842",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 12 Pro+ 5G",
+   "型号": "RMX3840",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 12+ 5G",
+   "型号": "RMX3867",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 12x 5G / realme NARZO 70x 5G",
+   "型号": "RMX3998",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 13 5G",
+   "型号": "RMX3951",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 13 Pro 5G / realme 14 Pro Lite 5G",
+   "型号": "RMX3990",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 13 Pro+ 5G",
+   "型号": "RMX3921",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 13+ 5G / realme 15 Lite 5G",
+   "型号": "RMX5000",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14 5G Global / realme P3 5G",
+   "型号": "RMX5070",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14 Pro 5G Global",
+   "型号": "RMX5057",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14 Pro 5G India",
+   "型号": "RMX5056",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14 Pro+ 5G Global",
+   "型号": "RMX5054",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14 Pro+ 5G India",
+   "型号": "RMX5051",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14T 5G Global",
+   "型号": "RMX5074",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14T 5G India",
+   "型号": "RMX5078",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14x 5G Global / realme C75 5G India / realme P3 Lite 5G",
+   "型号": "RMX3943",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 14x 5G India",
+   "型号": "RMX3940",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 15 5G",
+   "型号": "RMX5106",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 15 Pro 5G / realme 15 Pro 5G Game of Thrones Limited Edition",
+   "型号": "RMX5101",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 15T 5G / realme NARZO 90 5G",
+   "型号": "RMX5111",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 15x 5G",
+   "型号": "RMX5250",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 16 5G",
+   "型号": "RMX5171",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 16 Lite / realme C100x / realme P4x Global",
+   "型号": "RMX5366",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 16 Pro 5G",
+   "型号": "RMX5120",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 16 Pro+ 5G",
+   "型号": "RMX5131",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 16T 5G",
+   "型号": "RMX5268",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 16x 5G",
+   "型号": "RMX5270",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 2 / realme C1",
+   "型号": "RMX1805",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 2 Pro",
+   "型号": "RMX1801",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 3",
+   "型号": "RMX1821",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 3",
+   "型号": "RMX1822",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 3",
+   "型号": "RMX1825",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 3 Pro",
+   "型号": "RMX1851",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 3 Pro",
+   "型号": "RMX1853",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 3i",
+   "型号": "RMX1827",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5",
+   "型号": "RMX1911",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5",
+   "型号": "RMX1915",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5",
+   "型号": "RMX1919",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5",
+   "型号": "RMX1926",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5",
+   "型号": "RMX1927",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5 / realme 5s",
+   "型号": "RMX1925",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5 Pro",
+   "型号": "RMX1971",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5 Pro",
+   "型号": "RMX1973",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5i",
+   "型号": "RMX2030",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5i",
+   "型号": "RMX2031",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 5i",
+   "型号": "RMX2032",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 6",
+   "型号": "RMX2001",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 6",
+   "型号": "RMX2003",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 6 Pro",
+   "型号": "RMX2061",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 6 Pro",
+   "型号": "RMX2063",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 6i EU / realme Narzo 10 India",
+   "型号": "RMX2040",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 6i Global",
+   "型号": "RMX2041",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 6i Global",
+   "型号": "RMX2042",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 6s Global / realme 6i India / realme Narzo Indonesia",
+   "型号": "RMX2002",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 7 5G",
+   "型号": "RMX2111",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 7 Global",
+   "型号": "RMX2155",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 7 India",
+   "型号": "RMX2151",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 7 Pro",
+   "型号": "RMX2170",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 7i Global / realme Narzo 20 India",
+   "型号": "RMX2193",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 7i India",
+   "型号": "RMX2103",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 7i India",
+   "型号": "RMX2104",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 8",
+   "型号": "RMX3085",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 8 5G",
+   "型号": "RMX3241",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 8 Pro",
+   "型号": "RMX3081",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 8i",
+   "型号": "RMX3151",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 8s 5G",
+   "型号": "RMX3381",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9",
+   "型号": "RMX3521",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9 5G EU",
+   "型号": "RMX3474",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9 5G India",
+   "型号": "RMX3388",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9 5G Speed Edition India",
+   "型号": "RMX3461",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9 Pro 5G Global",
+   "型号": "RMX3472",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9 Pro 5G India",
+   "型号": "RMX3471",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9 Pro+ 5G Global",
+   "型号": "RMX3393",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9 Pro+ 5G India",
+   "型号": "RMX3392",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9i",
+   "型号": "RMX3492",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9i 5G / realme 10T 5G",
+   "型号": "RMX3612",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9i EU",
+   "型号": "RMX3493",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme 9i India / Global",
+   "型号": "RMX3491",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C100",
+   "型号": "RMX5353",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C100 5G",
+   "型号": "RMX5258",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C100d",
+   "型号": "RMX5363",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C100i Global / realme P4 Lite Global",
+   "型号": "RMX5377",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C100i India",
+   "型号": "RMX5399",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C11",
+   "型号": "RMX2185",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C11",
+   "型号": "RMX2186",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C11 2021 / realme Narzo 50i India",
+   "型号": "RMX3231",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C12",
+   "型号": "RMX2184",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C12",
+   "型号": "RMX2189",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C15",
+   "型号": "RMX2180",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C15",
+   "型号": "RMX2181",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C15",
+   "型号": "RMX2183",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C15 Qualcomm Edition",
+   "型号": "RMX2195",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C17",
+   "型号": "RMX2101",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C2",
+   "型号": "RMX1941",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C2",
+   "型号": "RMX1942",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C2",
+   "型号": "RMX1943",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C2",
+   "型号": "RMX1945",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C2",
+   "型号": "RMX1946",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C20",
+   "型号": "RMX3061",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C20",
+   "型号": "RMX3063",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C21",
+   "型号": "RMX3201",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C21",
+   "型号": "RMX3202",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C21",
+   "型号": "RMX3203",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C21Y",
+   "型号": "RMX3261",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C21Y",
+   "型号": "RMX3262",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C21Y",
+   "型号": "RMX3263",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C25",
+   "型号": "RMX3191",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C25",
+   "型号": "RMX3193",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C25Y",
+   "型号": "RMX3265",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C25Y",
+   "型号": "RMX3269",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C25s",
+   "型号": "RMX3195",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C25s",
+   "型号": "RMX3197",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C3 Global",
+   "型号": "RMX2021",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C3 Global",
+   "型号": "RMX2022",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C3 Global / realme Narzo 10A India",
+   "型号": "RMX2020",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C3 India / realme C3i Vietnam",
+   "型号": "RMX2027",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C30",
+   "型号": "RMX3581",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C30",
+   "型号": "RMX3623",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C30s",
+   "型号": "RMX3690",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C31",
+   "型号": "RMX3501",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C31",
+   "型号": "RMX3502",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C31",
+   "型号": "RMX3503",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C33",
+   "型号": "RMX3624",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C33 2023",
+   "型号": "RMX3627",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C35",
+   "型号": "RMX3511",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C35",
+   "型号": "RMX3512",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C35",
+   "型号": "RMX3513",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C51",
+   "型号": "RMX3830",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C51s",
+   "型号": "RMX3765",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C53 Global",
+   "型号": "RMX3760",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C53 India",
+   "型号": "RMX3762",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C55 / realme Narzo N55",
+   "型号": "RMX3710",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C60 / realme Note 50",
+   "型号": "RMX3834",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C61 Global",
+   "型号": "RMX3930",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C61 Global / realme C63 / realme C65s / realme NARZO N63",
+   "型号": "RMX3939",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C61 India / realme Note 60 / realme Note 60s / realme NARZO N61",
+   "型号": "RMX3933",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C63 5G",
+   "型号": "RMX3950",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C65",
+   "型号": "RMX3910",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C65 5G / realme NARZO N65 5G",
+   "型号": "RMX3997",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C67",
+   "型号": "RMX3890",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C67 5G / realme Narzo 60x 5G",
+   "型号": "RMX3782",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C71 Global",
+   "型号": "RMX5303",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C71 India / realme Note 70 / realme Note 70T / realme Note 70s / realme P4 Lite India / realme NARZO 80 Lite",
+   "型号": "RMX5313",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C73 5G / realme NARZO 80 Lite 5G",
+   "型号": "RMX3945",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C75",
+   "型号": "RMX3941",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C75 5G Global",
+   "型号": "RMX3963",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C75x",
+   "型号": "RMX5020",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C83 5G",
+   "型号": "RMX5256",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C85",
+   "型号": "RMX5566",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C85 5G",
+   "型号": "RMX5253",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme C85 Pro / realme P4",
+   "型号": "RMX5555",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 2 5G",
+   "型号": "RMX3311",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 2 5G",
+   "型号": "RMX3312",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 2 Pro 5G",
+   "型号": "RMX3301",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 3 240W",
+   "型号": "RMX3709",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 5G",
+   "型号": "RMX2202",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 6",
+   "型号": "RMX3851",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 6T",
+   "型号": "RMX3853",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 7 / realme GT 7 Dream Edition",
+   "型号": "RMX5061",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 7 Pro",
+   "型号": "RMX5011",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 7T",
+   "型号": "RMX5085",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT 8 Pro / realme GT 8 Pro Dream Edition",
+   "型号": "RMX5210",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT Master Edition",
+   "型号": "RMX3360",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT Master Edition",
+   "型号": "RMX3363",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT NEO 2 5G",
+   "型号": "RMX3370",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT NEO 3",
+   "型号": "RMX3561",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT NEO 3 150W",
+   "型号": "RMX3563",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT NEO 3T",
+   "型号": "RMX3371",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT Neo5 SE",
+   "型号": "RMX3701",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme NARZO 70 5G",
+   "型号": "RMX3869",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme NARZO 70 Pro 5G",
+   "型号": "RMX3868",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme NARZO 70 Turbo 5G",
+   "型号": "RMX5003",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme NARZO 80 Pro 5G",
+   "型号": "RMX5033",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme NARZO 90x 5G",
+   "型号": "RMX5264",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 20 Global",
+   "型号": "RMX2191",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 20 Pro Global",
+   "型号": "RMX2163",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 20 Pro India",
+   "型号": "RMX2161",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 20A",
+   "型号": "RMX2050",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 30",
+   "型号": "RMX2156",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 30 5G",
+   "型号": "RMX3242",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 30 Pro 5G",
+   "型号": "RMX2117",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 30A",
+   "型号": "RMX3171",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50",
+   "型号": "RMX3286",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50 5G Global",
+   "型号": "RMX3572",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50 5G India",
+   "型号": "RMX3571",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50 Pro 5G Global",
+   "型号": "RMX3396",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50 Pro 5G India",
+   "型号": "RMX3395",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50A",
+   "型号": "RMX3430",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50A Prime",
+   "型号": "RMX3516",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50A Prime",
+   "型号": "RMX3517",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50i Global",
+   "型号": "RMX3235",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 50i Prime",
+   "型号": "RMX3506",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo 60 5G",
+   "型号": "RMX3750",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Narzo N53",
+   "型号": "RMX3761",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Note 60x",
+   "型号": "RMX3938",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Note 80 / realme Note 80s",
+   "型号": "RMX5388",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P1 5G",
+   "型号": "RMX3870",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P1 Pro 5G",
+   "型号": "RMX3844",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P1 Speed 5G",
+   "型号": "RMX5004",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P2 Pro 5G",
+   "型号": "RMX3987",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P3 5G",
+   "型号": "RMX5079",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P3 Lite",
+   "型号": "RMX5300",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P3 Pro 5G",
+   "型号": "RMX5032",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P3 Ultra 5G",
+   "型号": "RMX5030",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P3 Ultra 5G",
+   "型号": "RMX5031",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P3x 5G / realme NARZO 80x 5G",
+   "型号": "RMX3944",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P4 5G",
+   "型号": "RMX5110",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P4 Lite 5G / realme NARZO 100 Lite 5G",
+   "型号": "RMX5261",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P4 Power 5G / realme NARZO Power 5G",
+   "型号": "RMX5107",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P4 Pro 5G",
+   "型号": "RMX5116",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P4R 5G",
+   "型号": "RMX5266",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P4s 5G",
+   "型号": "RMX5125",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P4x 5G",
+   "型号": "RMX5108",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme P4x India",
+   "型号": "RMX5367",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad 2 LTE",
+   "型号": "RMP2204",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad 2 Lite",
+   "型号": "RMP2402",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad 2 Wi-Fi",
+   "型号": "RMP2205",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad 3 5G",
+   "型号": "RMP2501",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad 3 Wi-Fi",
+   "型号": "RMP2502",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad LTE",
+   "型号": "RMP2102",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad Wi-Fi",
+   "型号": "RMP2103",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad X 5G",
+   "型号": "RMP2107",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad X Wi-Fi",
+   "型号": "RMP2108",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad mini LTE",
+   "型号": "RMP2105",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme Pad mini Wi-Fi",
+   "型号": "RMP2106",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme U1",
+   "型号": "RMX1831",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme U1",
+   "型号": "RMX1833",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X",
+   "型号": "RMX1901",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X2 Global",
+   "型号": "RMX1993",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X2 India",
+   "型号": "RMX1992",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X2 Pro",
+   "型号": "RMX1931",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X3 Global",
+   "型号": "RMX2083",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X3 India",
+   "型号": "RMX2081",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X3 SuperZoom Global",
+   "型号": "RMX2086",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X3 SuperZoom India",
+   "型号": "RMX2085",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X50 Global",
+   "型号": "RMX2144",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X50 Pro Global",
+   "型号": "RMX2075",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X50 Pro India",
+   "型号": "RMX2076",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X7 India",
+   "型号": "RMX3092",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X7 Max",
+   "型号": "RMX3031",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme X7 Pro",
+   "型号": "RMX2121",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme XT Global",
+   "型号": "RMX1921",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme XT India",
+   "型号": "RMX1922",
+   "地区": "GL",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  }
+ ]
+}

@@ -21,11 +21,19 @@ except Exception:
 
 REGIONS = {
     "97": ("CN China", "10010111"),
+    "CN": ("CN China", "10010111"),
+    "GL": ("Global", "10100111"),
+    "IN": ("India", "00011011"),
+    "EU": ("Europe", "01000100"),
 }
 
 # CN 服务器的轮询顺序（失败时换端点）
 SERVER_ORDER = {
     "97": [1, 3, 0, 2],
+    "CN": [1, 3, 0, 2],
+    "GL": [0],
+    "IN": [2],
+    "EU": [3],
 }
 
 REQ = {"total": 0, "ok": 0, "fail": 0, "empty": 0}
@@ -39,6 +47,10 @@ def get_request_stats():
 
 def query_ota(model, ota_version, nv, region, timeout=30, proxy=None):
     """查询单个 OTA 版本，返回解密后的 JSON。"""
+    if region != 1:
+        from oplus_v6 import query_v6
+        return query_v6(model, ota_version, nv, region, timeout, proxy)
+    # Preserve the proven legacy CN protocol for existing domestic devices.
     request = Request(
         req_version=2,
         model=model,
@@ -67,7 +79,7 @@ def query_ota(model, ota_version, nv, region, timeout=30, proxy=None):
 
 def extract_download(content):
     """从响应中提取 (链接, MD5, 大小)。"""
-    comps = content.get("components") or []
+    comps = sorted(content.get("components") or [], key=lambda c: c.get("componentName") != "my_manifest")
     for c in comps:
         pk = c.get("componentPackets") or {}
         for key in ("manualUrl", "url"):
@@ -109,7 +121,7 @@ def query_with_retry(model, ota_version, nv, order, timeout=30, proxy=None):
         except Exception as e:
             dt = time.time() - t0
             msg = str(e)
-            if "2004" in msg or "artifactV1Result is empty" in msg or "empty" in msg.lower():
+            if "2004" in msg or "v6 response 304" in msg or "artifactV1Result is empty" in msg or "empty" in msg.lower():
                 with req_lock:
                     REQ["empty"] += 1
                 print(

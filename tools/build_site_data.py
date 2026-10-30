@@ -14,6 +14,7 @@ import json
 import os
 import time
 from collections import Counter, defaultdict
+from rom_regions import is_domestic
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DB = os.path.join(BASE, "database", "OPLUS全部版本信息_CN_标准格式.json")
@@ -61,6 +62,7 @@ def main():
         except Exception:
             pass
 
+    rows = [r for r in rows if is_domestic(r)]
     os.makedirs(OUT, exist_ok=True)
     now = time.strftime("%Y-%m-%d %H:%M:%S")
     meta = {
@@ -77,6 +79,15 @@ def main():
             continue
         groups[brand].append(r)
 
+    catalog_path = os.path.join(BASE, "database", "OPLUS机型目录_CN.json")
+    catalog = []
+    if os.path.exists(catalog_path):
+        with open(catalog_path, encoding="utf-8-sig") as f:
+            catalog = [r for r in json.load(f).get("机型", []) if is_domestic(r)]
+    for model in catalog:
+        if model.get("品牌") in BRAND_KEY:
+            groups.setdefault(model["品牌"], [])
+
     for brand in sorted(groups, key=lambda b: -len(groups[b])):
         brand_rows = groups[brand]
         # 机型汇总（机型+型号，含版本数）
@@ -84,6 +95,11 @@ def main():
         for r in brand_rows:
             key = (str(r.get("机型") or "").strip(), str(r.get("型号") or "").strip())
             model_map[key] += 1
+        known_codes = {code for _, code in model_map}
+        for r in catalog:
+            if r.get("品牌") == brand and r.get("型号") not in known_codes:
+                model_map[(r["机型"], r["型号"])] = 0
+                known_codes.add(r["型号"])
         models = [
             {"机型": k[0], "型号": k[1], "版本数": v}
             for k, v in sorted(

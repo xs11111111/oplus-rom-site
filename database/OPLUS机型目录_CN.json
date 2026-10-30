@@ -1,0 +1,3497 @@
+{
+ "生成时间": "2026-10-30 20:00:45",
+ "来源": "KHwang9883/MobileModels",
+ "上游提交": "2618dbf1fb9a79b451d7423b08592653e660e3f1",
+ "统计": {
+  "机型地区数": 436,
+  "按品牌": {
+   "OPPO": 263,
+   "一加": 58,
+   "真我": 115
+  },
+  "按状态": {
+   "每日OTA查询": 292,
+   "待取得OTA种子": 144
+  }
+ },
+ "机型": [
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A1",
+   "型号": "PHS110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A1 Pro",
+   "型号": "PHQ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11",
+   "型号": "PCHM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11 移动版",
+   "型号": "PCHT10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11n 全网通版",
+   "型号": "PCHM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11n 移动版",
+   "型号": "PCHT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11s",
+   "型号": "PDVM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11x",
+   "型号": "PCHM30",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A11x 移动版",
+   "型号": "PCHT30",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A1i _ OPPO A2m",
+   "型号": "PJU110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A1s _ OPPO A2",
+   "型号": "PJB110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A2 Pro",
+   "型号": "PJG110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A2x",
+   "型号": "PJS110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 Pro _ OPPO A5 Plus",
+   "型号": "PJY110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 _ OPPO A3i Plus",
+   "型号": "PKA110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 全网通版",
+   "型号": "PADM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 活力版",
+   "型号": "PKD110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3 移动版",
+   "型号": "PADT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A35",
+   "型号": "PEFM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A36",
+   "型号": "PESM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3i",
+   "型号": "PKL110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3m",
+   "型号": "PKD120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A3x",
+   "型号": "PKD130",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5",
+   "型号": "PBAM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 Pro",
+   "型号": "PKP110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 _ OPPO A6 Plus",
+   "型号": "PKQ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 全网通版",
+   "型号": "PBBM30",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 活力版",
+   "型号": "PKV110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 移动版",
+   "型号": "PBAT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5 移动版",
+   "型号": "PBBT30",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A52",
+   "型号": "PDAM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A52 移动版",
+   "型号": "PDAT10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A53",
+   "型号": "PECM20",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A53",
+   "型号": "PECM30",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A53 (2020) 移动版",
+   "型号": "PECT30",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A55",
+   "型号": "PEMM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A55",
+   "型号": "PEMM20",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A55 移动版",
+   "型号": "PEMT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A55 移动版",
+   "型号": "PEMT20",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A56",
+   "型号": "PFVM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A56s",
+   "型号": "PFTM20",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A58",
+   "型号": "PHJ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A5x _ OPPO A5m",
+   "型号": "PKW110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6",
+   "型号": "PLS120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 GT _ OPPO A6 Max _ OPPO A6l",
+   "型号": "PLL110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 Pro",
+   "型号": "PLN110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6c",
+   "型号": "PMC110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6i",
+   "型号": "PKW120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6s Pro",
+   "型号": "PMT110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6s _ OPPO A6i+ _ OPPO A6k",
+   "型号": "PLT120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6v",
+   "型号": "PLT130",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6x _ OPPO A6m",
+   "型号": "PLT140",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7 Pro",
+   "型号": "PYE110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7 Pro Max",
+   "型号": "PYC110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7 全网通版",
+   "型号": "PBFM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7 移动版",
+   "型号": "PBFT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A72",
+   "型号": "PDYM20",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A72 移动版",
+   "型号": "PDYT20",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A72n",
+   "型号": "PDYM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7i / OPPO K15x",
+   "型号": "PLT150",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7n 全网通版",
+   "型号": "PCDM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7n 移动版",
+   "型号": "PCDT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7x 全网通版",
+   "型号": "PBBM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7x 移动版",
+   "型号": "PBBT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A8 全网通版",
+   "型号": "PDBM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A8 移动版",
+   "型号": "PDBT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A9",
+   "型号": "PCAM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A9 移动版",
+   "型号": "PCAT10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A91",
+   "型号": "PCPM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A91 移动版",
+   "型号": "PCPT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A92s",
+   "型号": "PDKM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A92s 移动版",
+   "型号": "PDKT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A93",
+   "型号": "PEHM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A93 移动版",
+   "型号": "PEHT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A93s",
+   "型号": "PFGM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A95",
+   "型号": "PELM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A96",
+   "型号": "PFUM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A96",
+   "型号": "PHA120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A97",
+   "型号": "PFTM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A9x",
+   "型号": "PCEM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A9x 移动版",
+   "型号": "PCET00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Ace2",
+   "型号": "PDHM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 2 NFC 版",
+   "型号": "OBB213",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 2 标准版",
+   "型号": "OBB211",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band EVA 限定版",
+   "型号": "OB19O2",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 名侦探柯南限定版",
+   "型号": "OB19O8",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 时尚版 (NFC 版)",
+   "型号": "OB19O0",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 时尚版 (NFC 版) / OPPO Band EVA 限定版 / OPPO Band 名侦探柯南限定版",
+   "型号": "OB19B3",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 活力版",
+   "型号": "OB19O7",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 运动版",
+   "型号": "OB19O1",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 运动版 (国际版)",
+   "型号": "OB19O3",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Band 运动版 / OPPO Band 运动版 (国际版) / OPPO Band 活力版",
+   "型号": "OB19B1",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N",
+   "型号": "PEUM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N2",
+   "型号": "PGU110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N2 Flip",
+   "型号": "PGT110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N3",
+   "型号": "PHN110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N3 Flip",
+   "型号": "PHT110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N5",
+   "型号": "PKH110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N5 卫星通信版",
+   "型号": "PKH120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N6",
+   "型号": "PLP110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find N6 卫星通信版",
+   "型号": "PLP120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X",
+   "型号": "PAFM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X 标准版 移动版",
+   "型号": "PAFT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X 超级闪充版 移动版",
+   "型号": "PAFT10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X 超级闪充版/兰博基尼版 全网通版",
+   "型号": "PAHM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X10",
+   "型号": "PMW110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X10 E",
+   "型号": "PNA110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X10 Pro Max",
+   "型号": "PMX110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X2",
+   "型号": "PDEM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X2",
+   "型号": "PDET10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X2 Pro",
+   "型号": "PDEM30",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X3",
+   "型号": "PEDM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X3 Pro",
+   "型号": "PEEM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X5",
+   "型号": "PFFM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X5 Pro",
+   "型号": "PFEM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X5 Pro 天玑版",
+   "型号": "PFFM20",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X6",
+   "型号": "PGFM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X6 Pro",
+   "型号": "PGEM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X7",
+   "型号": "PHZ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X7 Ultra",
+   "型号": "PHY110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X7 Ultra 卫星通信版",
+   "型号": "PHY120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8",
+   "型号": "PKB110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8 Pro",
+   "型号": "PKC110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8 Pro 卫星通信版",
+   "型号": "PKC130",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8 Ultra",
+   "型号": "PKJ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8 Ultra 卫星通信版",
+   "型号": "PKU110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8s",
+   "型号": "PKT110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X8s+",
+   "型号": "PLB110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9",
+   "型号": "PLJ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9 Pro",
+   "型号": "PLG110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9 Pro 卫星通信版",
+   "型号": "PLG120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9 Ultra",
+   "型号": "PMA110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9 Ultra 卫星通信版",
+   "型号": "PMA120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Find X9s Pro",
+   "型号": "PME110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K1",
+   "型号": "PBCM30",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K10",
+   "型号": "PGJM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K10 Pro",
+   "型号": "PGIM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K10x",
+   "型号": "PGGM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K11",
+   "型号": "PJC110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K11x",
+   "型号": "PHF110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K12",
+   "型号": "PJR110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K12 Plus",
+   "型号": "PKS110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K12s",
+   "型号": "PLD110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K12x",
+   "型号": "PJT110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K13 Turbo",
+   "型号": "PLM110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K13 Turbo Pro",
+   "型号": "PLE110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K15",
+   "型号": "PYD110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K15 Pro",
+   "型号": "PMH110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K15 Pro+",
+   "型号": "PMG110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K15s",
+   "型号": "PYE130",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K3",
+   "型号": "PCGM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K3 移动版",
+   "型号": "PCGT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K5",
+   "型号": "PCNM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K5 移动版",
+   "型号": "PCNT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K7x",
+   "型号": "PERM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K9",
+   "型号": "PEXM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K9 Pro",
+   "型号": "PEYM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K9s _ OPPO K10 活力版",
+   "型号": "PERM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K9x",
+   "型号": "PGCM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad",
+   "型号": "OPD2101",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 2",
+   "型号": "OPD2201",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 3",
+   "型号": "OPD2405",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 3 Pro",
+   "型号": "OPD2401",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 4 Pro",
+   "型号": "OPD2409",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 5",
+   "型号": "OPD2506",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 5 Pro",
+   "型号": "OPD2511",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad 6",
+   "型号": "OPD2601",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Air",
+   "型号": "OPD2102",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Air2",
+   "型号": "OPD2301",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Air5 SIM卡版",
+   "型号": "OPD2510",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Air5 WiFi 版",
+   "型号": "OPD2501",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad Mini",
+   "型号": "OPD2515",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Pad SE",
+   "型号": "OPD2417",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15",
+   "型号": "PACM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15 梦镜版",
+   "型号": "PAAM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15 梦镜版 移动版",
+   "型号": "PAAT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15 移动版",
+   "型号": "PACT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15x",
+   "型号": "PBCM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R15x 移动版",
+   "型号": "PBCT10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R17",
+   "型号": "PBEM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R17 Pro",
+   "型号": "PBDM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R17 Pro 移动版",
+   "型号": "PBDT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO R17 移动版",
+   "型号": "PBET00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno",
+   "型号": "PCAM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno 10 倍变焦版",
+   "型号": "PCCM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno 10 倍变焦版 移动版",
+   "型号": "PCCT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno Ace",
+   "型号": "PCLM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno Z",
+   "型号": "PCDM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno Z 移动版",
+   "型号": "PCDT10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno 移动版",
+   "型号": "PCAT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno10",
+   "型号": "PHW110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno10 Pro",
+   "型号": "PHV110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno10 Pro+",
+   "型号": "PHU110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno11",
+   "型号": "PJH110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno11 Pro",
+   "型号": "PJJ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno12",
+   "型号": "PJV110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno12 Pro",
+   "型号": "PJW110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno13",
+   "型号": "PKM110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno13 Pro",
+   "型号": "PKK110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno14",
+   "型号": "PLA110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno14 Pro",
+   "型号": "PKZ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno15",
+   "型号": "PLW110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno15 Pro",
+   "型号": "PLV110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno15c",
+   "型号": "PMD110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno16 / OPPO Reno16t",
+   "型号": "PMM110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno16 Pro",
+   "型号": "PMK110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2",
+   "型号": "PCKM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2 Z",
+   "型号": "PCKM80",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2 Z 移动版",
+   "型号": "PCKT80",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno2 移动版",
+   "型号": "PCKT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3",
+   "型号": "PDCM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 Pro",
+   "型号": "PCRM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 Pro 移动版",
+   "型号": "PCRT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 元气版",
+   "型号": "PCLM50",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 元气版 移动版",
+   "型号": "PCRT01",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno3 移动版",
+   "型号": "PDCT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4",
+   "型号": "PDPM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 Pro",
+   "型号": "PDNM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 Pro 移动版",
+   "型号": "PDNT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 SE",
+   "型号": "PEAM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 SE 移动版",
+   "型号": "PEAT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno4 移动版",
+   "型号": "PDPT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5",
+   "型号": "PEGM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 K",
+   "型号": "PEGM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 K 移动版",
+   "型号": "PEGT10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 Pro",
+   "型号": "PDSM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 Pro 移动版",
+   "型号": "PDST00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 Pro+",
+   "型号": "PDRM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno5 移动版",
+   "型号": "PEGT00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6",
+   "型号": "PEQM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6 Pro",
+   "型号": "PEPM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno6 Pro+",
+   "型号": "PENM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7",
+   "型号": "PFJM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7 Pro",
+   "型号": "PFDM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno7 SE",
+   "型号": "PFCM00",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8",
+   "型号": "PGBM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 Pro",
+   "型号": "PGAM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno8 Pro+",
+   "型号": "PFZM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno9",
+   "型号": "PHM110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno9 Pro",
+   "型号": "PGX110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno9 Pro+",
+   "型号": "PGW110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 2 42mm eSIM 版 / 名侦探柯南限定版",
+   "型号": "OW20W2",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 2 42mm 蓝牙版",
+   "型号": "OWW202",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 2 46mm ECG",
+   "型号": "OW20W3",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 2 46mm eSIM 版 / 李宁限定版",
+   "型号": "OW20W1",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 3",
+   "型号": "OWW212",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 3 Pro",
+   "型号": "OWW211",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 4 Pro",
+   "型号": "OWW221",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 41mm",
+   "型号": "OW19W2",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 46mm / EVA 限定版 / 故宫新禧版",
+   "型号": "OW19W1",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch ECG / 精钢版",
+   "型号": "OW19W3",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch Free NFC 版",
+   "型号": "OWW208",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch Free 标准版",
+   "型号": "OWW206",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch RX / 英雄联盟限定版",
+   "型号": "OR19R1",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch S",
+   "型号": "OWW262",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch S2",
+   "型号": "OWW265",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch SE",
+   "型号": "OWW213",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch Sport",
+   "型号": "OWW235",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X",
+   "型号": "OWW231",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X2",
+   "型号": "OWW251",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X2 Mini",
+   "型号": "OWW242",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X3",
+   "型号": "OWW261",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch X3 Mini",
+   "型号": "OWW263",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 16 China",
+   "型号": "PYB110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 2 China",
+   "型号": "ONE A2001",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 3 China / North America",
+   "型号": "ONEPLUS A3000",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 3T China",
+   "型号": "ONEPLUS A3010",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 6 China",
+   "型号": "ONEPLUS A6000",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 6T China",
+   "型号": "ONEPLUS A6010",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Ace 6 Ultra China",
+   "型号": "PMB110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Ace 7 China",
+   "型号": "PYF110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Ace 7 Pro China",
+   "型号": "PMS110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus One China / China Mobile / Global",
+   "型号": "ONE A0001",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus One China Unicom",
+   "型号": "ONE A1001",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch 2 (China)",
+   "型号": "OPWW234",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch China / Cyberpunk 2077 Limited Edition",
+   "型号": "W301CN",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus Watch Cobalt Limited Edition (China)",
+   "型号": "W501CN",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus X China",
+   "型号": "ONE E1000",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus X China Mobile / China Unicom",
+   "型号": "ONE E1001",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 10 Pro",
+   "型号": "NE2210",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 10R _ 一加 Ace",
+   "型号": "PGKM10",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 11",
+   "型号": "PHB110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 12",
+   "型号": "PJD110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 13",
+   "型号": "PJZ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 13T _ 一加 13s",
+   "型号": "PKX110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 15",
+   "型号": "PLK110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 15T",
+   "型号": "PLZ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 7",
+   "型号": "GM1900",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 7 Pro",
+   "型号": "GM1910",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 7T",
+   "型号": "HD1900",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 7T Pro",
+   "型号": "HD1910",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 8",
+   "型号": "IN2010",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 8 Pro",
+   "型号": "IN2020",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 8T",
+   "型号": "KB2000",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 9",
+   "型号": "LE2110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 9 Pro",
+   "型号": "LE2120",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 9R",
+   "型号": "LE2100",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 9RT",
+   "型号": "MT2110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 2 Pro _ 一加 Ace 2 Pro 原神派蒙主题礼盒",
+   "型号": "PJA110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 2 _ 一加 11R",
+   "型号": "PHK110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 2V",
+   "型号": "PHP110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 3 Pro",
+   "型号": "PJX110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 3 一加 Ace 3 原神刻晴定制机",
+   "型号": "PJE110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 3V",
+   "型号": "PJF110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 5 Pro",
+   "型号": "PKR110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 5 _ 一加 13R",
+   "型号": "PKG110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 5 竞速版",
+   "型号": "PLF110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 5 至尊版",
+   "型号": "PLC110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 6",
+   "型号": "PLQ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 6T _ 一加 15R",
+   "型号": "PLR110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace Pro _ 一加 10T",
+   "型号": "PGP110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Ace 竞速版",
+   "型号": "PGZ110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Turbo 6",
+   "型号": "PLU110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Turbo 6V",
+   "型号": "PLY110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Turbo 6X",
+   "型号": "PYS110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Turbo 6X Pro",
+   "型号": "PYR110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加平板",
+   "型号": "OPD2407",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加平板 2",
+   "型号": "OPD2508",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加平板 2 Pro",
+   "型号": "OPD2413",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加平板 3 Pro",
+   "型号": "OPD2513",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加平板 Pro",
+   "型号": "OPD2404",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 10",
+   "型号": "RMX3615",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 10 Pro",
+   "型号": "RMX3663",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 10 Pro+",
+   "型号": "RMX3687",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 10s",
+   "型号": "RMX3617",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 11",
+   "型号": "RMX3751",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 11 5G",
+   "型号": "RMX3780",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 11 Pro",
+   "型号": "RMX3770",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 11 Pro+",
+   "型号": "RMX3740",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 11x 5G",
+   "型号": "RMX3785",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 12",
+   "型号": "RMX3992",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 12 Pro",
+   "型号": "RMX3843",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 12 Pro+",
+   "型号": "RMX3841",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 12x",
+   "型号": "RMX3993",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13",
+   "型号": "RMX3952",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13 Pro",
+   "型号": "RMX5002",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13 Pro 5G _ 真我 14 Pro Lite 5G",
+   "型号": "RMX3990",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13 Pro 至尊版",
+   "型号": "RMX3989",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13 Pro+",
+   "型号": "RMX3920",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 13+ 5G",
+   "型号": "RMX5000",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 14",
+   "型号": "RMX5075",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 14 Pro",
+   "型号": "RMX5055",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 14 Pro+",
+   "型号": "RMX5050",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 15",
+   "型号": "RMX5105",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 15 Pro",
+   "型号": "RMX5100",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 15 Pro 5G",
+   "型号": "RMX5101",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 15T",
+   "型号": "RMX5112",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT",
+   "型号": "RMX2202",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT 7",
+   "型号": "RMX5061",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT 7T",
+   "型号": "RMX5085",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo",
+   "型号": "RMX3031",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo 闪速版",
+   "型号": "RMX3350",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo2",
+   "型号": "RMX3370",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo2T",
+   "型号": "RMX3357",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo3",
+   "型号": "RMX3560",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo3 150W",
+   "型号": "RMX3562",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo5",
+   "型号": "RMX3706",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo5 240W",
+   "型号": "RMX3708",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo5 SE",
+   "型号": "RMX3700",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo6",
+   "型号": "RMX3852",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT Neo6 SE",
+   "型号": "RMX3850",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT 大师探索版",
+   "型号": "RMX3366",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT 大师版",
+   "型号": "RMX3361",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT2",
+   "型号": "RMX3310",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT2 Pro",
+   "型号": "RMX3300",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT2 大师探索版",
+   "型号": "RMX3551",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT5",
+   "型号": "RMX3820",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT5 240W",
+   "型号": "RMX3823",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT5 Pro",
+   "型号": "RMX3888",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT6",
+   "型号": "RMX3800",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT7",
+   "型号": "RMX6688",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT7 Pro",
+   "型号": "RMX5010",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT7 Pro 竞速版",
+   "型号": "RMX5090",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT8",
+   "型号": "RMX6699",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 GT8 Pro",
+   "型号": "RMX5200",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Neo7",
+   "型号": "RMX5060",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Neo7 SE",
+   "型号": "RMX5080",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Neo7 Turbo",
+   "型号": "RMX5062",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Neo7x",
+   "型号": "RMX5071",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Neo8",
+   "型号": "RMX8899",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q",
+   "型号": "RMX1971",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q2",
+   "型号": "RMX2117",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q2 Pro",
+   "型号": "RMX2175",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q2 Pro 5G",
+   "型号": "RMX2173",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q2i",
+   "型号": "RMX2200",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q3 5G",
+   "型号": "RMX3161",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q3 Pro",
+   "型号": "RMX2205",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q3 Pro 狂欢版",
+   "型号": "RMX3142",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q3i",
+   "型号": "RMX3042",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q3s",
+   "型号": "RMX3461",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q3t",
+   "型号": "RMX3462",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q5",
+   "型号": "RMX3478",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q5 Pro",
+   "型号": "RMX3372",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q5i",
+   "型号": "RMX3574",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 Q5x",
+   "型号": "RMX3616",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V11",
+   "型号": "RMX3121",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V11",
+   "型号": "RMX3122",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V11s",
+   "型号": "RMX3125",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V13",
+   "型号": "RMX3041",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V13",
+   "型号": "RMX3043",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V15",
+   "型号": "RMX3093",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V15 5G 全网通版",
+   "型号": "RMX3092",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V20",
+   "型号": "RMX3610",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V20",
+   "型号": "RMX3611",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V23",
+   "型号": "RMX3571",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V23i",
+   "型号": "RMX3576",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V25",
+   "型号": "RMX3475",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V3 5G 运营商定制版",
+   "型号": "RMX2201",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V30",
+   "型号": "RMX3619",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V30t",
+   "型号": "RMX3618",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V5",
+   "型号": "RMX2111",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V5 5G 运营商定制版",
+   "型号": "RMX2112",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V50",
+   "型号": "RMX3783",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V50s",
+   "型号": "RMX3781",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V60",
+   "型号": "RMX3995",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V60 Pro",
+   "型号": "RMX3953",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V60s",
+   "型号": "RMX3996",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V70",
+   "型号": "RMX3946",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V70s",
+   "型号": "RMX3948",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X",
+   "型号": "RMX1901",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X 青春版",
+   "型号": "RMX1851",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X2",
+   "型号": "RMX1991",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X2 Pro",
+   "型号": "RMX1931",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X50 5G 全网通版",
+   "型号": "RMX2051",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X50 5G 移动版",
+   "型号": "RMX2025",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X50 Pro",
+   "型号": "RMX2071",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X50 Pro 玩家版",
+   "型号": "RMX2072",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X50m 5G",
+   "型号": "RMX2141",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X50m 5G 运营商定制版",
+   "型号": "RMX2142",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X50t 5G 电信合作版",
+   "型号": "RMX2052",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X7 5G",
+   "型号": "RMX2176",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X7 Pro",
+   "型号": "RMX2121",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X7 Pro 至尊版",
+   "型号": "RMX3115",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 X7 Pro 至尊版 5G 运营商定制版",
+   "型号": "RMX3116",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我平板 X",
+   "型号": "RMP210",
+   "地区": "CN",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我平板 X",
+   "型号": "RMP2108",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  }
+ ]
+}

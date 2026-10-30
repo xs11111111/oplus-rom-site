@@ -19,6 +19,8 @@
   OTA_MAX_SEEDS  每机型最多尝试的种子版本数（默认 3）
   OTA_SERVERS    CN 服务器轮询顺序，逗号分隔（默认 1,3,0,2）
   OTA_LIMIT      只处理前 N 个机型（调试用，默认全部）
+  OTA_SCOPE      CN（网站国行库）或 overseas（海外 Git 归档）
+  OTA_MAX_SECONDS 本轮查询时间预算，未完成机型优先留待下次查询
 """
 
 import json
@@ -44,9 +46,13 @@ except Exception:
     pass
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DB = os.path.join(BASE, "database", "OPLUS全部版本信息_CN_标准格式.json")
-SEEDS_FILE = os.path.join(BASE, "ota", "ota_seeds.json")
-LAST = os.path.join(BASE, "ota", "last_update.json")
+SCOPE = os.environ.get("OTA_SCOPE", "CN")
+OVERSEAS = SCOPE == "overseas"
+if SCOPE not in ("CN", "overseas"):
+    raise ValueError("OTA_SCOPE must be CN or overseas")
+DB = os.path.join(BASE, "database", "OPLUS全部版本信息_海外_标准格式.json" if OVERSEAS else "OPLUS全部版本信息_CN_标准格式.json")
+SEEDS_FILE = os.path.join(BASE, "ota", "ota_seeds_overseas.json" if OVERSEAS else "ota_seeds.json")
+LAST = os.path.join(BASE, "ota", "last_update_overseas.json" if OVERSEAS else "last_update.json")
 
 THREADS = int(os.environ.get("OTA_THREADS", "8"))
 MAX_ROUNDS = int(os.environ.get("OTA_MAX_ROUNDS", "15"))
@@ -55,6 +61,7 @@ MAX_SEEDS = int(os.environ.get("OTA_MAX_SEEDS", "3"))
 LIMIT = int(os.environ.get("OTA_LIMIT", "0") or "0")
 TIMEOUT = 30
 REGION_CODE = "97"  # CN 国行
+DEADLINE = time.monotonic() + int(os.environ.get("OTA_MAX_SECONDS", "2700"))
 
 
 def version_ts(v):
@@ -92,6 +99,7 @@ def build_seeds(rows):
                     "机型": str(it.get("机型") or "").strip() or str(it.get("型号") or ""),
                     "型号": str(it.get("型号") or "").strip().upper() or "",
                     "版本": vers,
+                    "地区": str(it.get("地区") or "CN").upper(),
                 })
             if out:
                 out.sort(key=lambda x: (x["品牌"], x["机型"], x["型号"]))
@@ -106,12 +114,16 @@ def build_seeds(rows):
         if not ota:
             continue
         code = model_code_of(ota)
-        if code.startswith("CPH"):
+        if not OVERSEAS and code.startswith("CPH"):
             continue
         brand = (r.get("品牌") or "").strip() or "未知"
         model_name = (r.get("机型") or "").strip() or code
         model_code = (r.get("型号") or "").strip().upper() or code
-        g = groups[(brand, model_name, model_code)]
+        region = str(r.get("地区") or "CN").upper()
+        if (region != "CN") != OVERSEAS:
+            continue
+        g = groups[(brand, model_name, model_code, region)]
+        g["地区"] = region
         g["品牌"] = brand
         g["机型"] = model_name
         g["型号"] = model_code
@@ -124,6 +136,7 @@ def build_seeds(rows):
             "机型": g["机型"],
             "型号": g["型号"],
             "版本": vers,
+            "地区": g["地区"],
         })
     out.sort(key=lambda x: (x["品牌"], x["机型"], x["型号"]))
     return out
@@ -132,18 +145,25 @@ def build_seeds(rows):
 def chain_query(dev):
     """对单个机型做种子+链式查询，返回新记录列表。"""
     model = dev["型号"]
-    nv = REGIONS[REGION_CODE][1]
-    servers = os.environ.get("OTA_SERVERS", "1,3,0,2")
+    region = dev.get("地区") or "CN"
+    # Never silently query an unsupported overseas region as China.
+    if region not in REGIONS:
+        raise ValueError(f"Unsupported OTA region: {region}; upstream sync remains available")
+    nv = REGIONS[region][1]
+    servers = os.environ.get("OTA_SERVERS", "1,3,0,2") if region == "CN" else ""
     order = [int(x) for x in servers.split(",") if x.strip().isdigit()]
-    order = order or SERVER_ORDER.get(REGION_CODE, [1, 3, 0, 2])
-    region_name = REGIONS[REGION_CODE][0]
+    order = order or SERVER_ORDER[region]
     found = []          # (ota_version, version_name, link, md5, size, security)
     seen_ota = set()
 
     for seed in dev["版本"][:MAX_SEEDS]:
+        if time.monotonic() >= DEADLINE:
+            break
         current = seed
         empty = 0
         for _ in range(MAX_ROUNDS):
+            if time.monotonic() >= DEADLINE:
+                break
             content, region_num = query_with_retry(
                 model, current, nv, order, timeout=TIMEOUT
             )
@@ -201,6 +221,7 @@ def add_new_to_seeds(new_rows):
                 str(it.get("品牌") or "").strip(),
                 str(it.get("机型") or "").strip(),
                 str(it.get("型号") or "").strip().upper(),
+                str(it.get("地区") or "CN").upper(),
             )] = it
         added = 0
         for r in new_rows:
@@ -211,6 +232,7 @@ def add_new_to_seeds(new_rows):
                 str(r.get("品牌") or "").strip(),
                 str(r.get("机型") or "").strip(),
                 str(r.get("型号") or "").strip().upper(),
+                str(r.get("地区") or "CN").upper(),
             )
             it = by_key.get(key)
             if it is None:
@@ -218,6 +240,7 @@ def add_new_to_seeds(new_rows):
                     "品牌": key[0],
                     "机型": key[1],
                     "型号": key[2],
+                    "地区": key[3],
                     "OTA版本": [],
                 }
                 by_key[key] = it
@@ -295,7 +318,7 @@ def main():
                         "版本": vname or ota,
                         "OTA版本": ota,
                         "安全补丁": security,
-                        "地区": "CN",
+                        "地区": dev.get("地区") or "CN",
                         "链接": link,
                         "来源": "OTA每日查询",
                         "状态": "ok",
@@ -344,7 +367,7 @@ def main():
         rows.extend(new_rows)
         payload = {
             "生成时间": time.strftime("%Y-%m-%d %H:%M:%S"),
-            "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
+            "说明": "OPLUS 全部版本信息（海外仅 Git 归档）" if OVERSEAS else "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
             "结果": rows,
         }
         with open(DB, "w", encoding="utf-8-sig") as f:
@@ -357,6 +380,9 @@ def main():
     with open(LAST, "w", encoding="utf-8") as f:
         json.dump({
             "生成时间": time.strftime("%Y-%m-%d %H:%M:%S"),
+            "范围": SCOPE,
+            "查询机型地区数": len(seeds),
+            "状态": "接口查询异常，保留历史及上游同步数据" if stats["fail"] and not (stats["ok"] or stats["empty"]) else "完成",
             "新增版本数": len(new_rows),
             "请求统计": stats,
             "失败机型数": len(failed),

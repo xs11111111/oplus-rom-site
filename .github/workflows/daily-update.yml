@@ -9,9 +9,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: daily-ota-data
+  cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 150
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -24,19 +29,42 @@ jobs:
       - name: Install dependencies
         run: pip install -r ota/requirements.txt
 
-      - name: Daily OTA query
+      - name: Sync all upstream CN and overseas models and history
+        run: python ota/sync_upstream.py
+
+      - name: Test data import and domestic-only publication
+        run: python -m unittest discover -s tests -p 'test_*.py'
+
+      - name: Daily CN OTA query
         env:
+          OTA_SCOPE: CN
           OTA_THREADS: "8"
           OTA_MAX_ROUNDS: "15"
           OTA_MAX_EMPTY: "3"
           OTA_MAX_SEEDS: "3"
           OTA_SERVERS: "1,3,0,2"
+          OTA_MAX_SECONDS: "2400"
         run: python ota/update_daily.py
 
+      - name: Daily overseas OTA query (Git archive only)
+        env:
+          OTA_SCOPE: overseas
+          OTA_THREADS: "8"
+          OTA_MAX_ROUNDS: "15"
+          OTA_MAX_EMPTY: "1"
+          OTA_MAX_SEEDS: "3"
+          OTA_MAX_SECONDS: "1800"
+        run: python ota/update_daily.py
+
+      - name: Discover all CN and overseas models (including pending OTA seeds)
+        run: python ota/sync_model_catalog.py
+
       - name: Lenovo ROM update (每日联想)
+        continue-on-error: true
         run: python ota/update_lenovo.py
 
       - name: vivo / iQOO OTA update (每日 vivo/iQOO)
+        continue-on-error: true
         run: python ota/update_vivo.py --threads 4
 
       - name: Build site data
@@ -45,31 +73,26 @@ jobs:
       - name: Build merged server database (OPLUS + 联想 + vivo/iQOO)
         run: python tools/build_server_db.py
 
+      - name: Commit CN and overseas archive before publishing
+        run: |
+          git config user.name "ota-bot"
+          git config user.email "ota-bot@users.noreply.github.com"
+          git add database ota public/data
+          if ! git diff --cached --quiet; then
+            git commit -m "daily ota update CN + overseas $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
+
       - name: Upload database to KV (网站 /api/db, AES-GCM 加密存储)
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           DB_ENC_KEY: ${{ secrets.DB_ENC_KEY }}
-        run: |
-          pip install -q cryptography
-          python - <<'EOF'
-          import os, base64, urllib.request
-          from cryptography.hazmat.primitives.ciphers.aead import AESGCM
-          ns = "8f8892fd9545436c9c7b04f965c91db3"
-          key = bytes.fromhex(os.environ["DB_ENC_KEY"])
-          data = open("database/_server_db.json", encoding="utf-8-sig").read().encode("utf-8")
-          nonce = os.urandom(12)
-          ct = AESGCM(key).encrypt(nonce, data, None)
-          b64 = base64.b64encode(nonce + ct).decode()
-          url = f"https://api.cloudflare.com/client/v4/accounts/{os.environ['CLOUDFLARE_ACCOUNT_ID']}/storage/kv/namespaces/{ns}/values/xsroot_db_v1_enc"
-          req = urllib.request.Request(url, data=b64.encode(), method="PUT")
-          req.add_header("Authorization", "Bearer " + os.environ["CLOUDFLARE_API_TOKEN"])
-          req.add_header("Content-Type", "text/plain")
-          with urllib.request.urlopen(req, timeout=180) as r:
-              print("KV encrypted upload:", r.status)
-          EOF
+        run: python tools/upload_server_db.py
 
       - name: Deploy to EdgeOne Pages (国内)
+        continue-on-error: true
         uses: TencentEdgeOne/edgeone-pages-action@v1
         with:
           token: ${{ secrets.EDGEONE_API_TOKEN }}
@@ -85,16 +108,4 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-        run: npx --yes wrangler@latest pages deploy public --project-name oplus-rom-site
-
-      - name: Commit & push
-        run: |
-          git config user.name "ota-bot"
-          git config user.email "ota-bot@users.noreply.github.com"
-          git add -A
-          if git diff --cached --quiet; then
-            echo "无变化，跳过提交"
-          else
-            git commit -m "daily ota update $(date -u +%Y-%m-%d)"
-            git push
-          fi
+        run: npx --yes wrangler@4.152.0 pages deploy public --project-name oplus-rom-site --branch main

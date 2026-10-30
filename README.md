@@ -44,6 +44,26 @@ Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终�
 
 ## 每日更新
 
+### 国行展示 / 海外 Git 归档（2026-10-30）
+
+- 每天北京时间 06:00（GitHub 调度可能延迟）同步 `chlink2025/oplusrom` 全部地区的机型、历史链接和 OTA 种子。
+- `KHwang9883/MobileModels` 的 OPPO、真我国行/海外及一加完整型号列表每天同步，新增型号自动纳入机型目录。
+- 国行版本库：`database/OPLUS全部版本信息_CN_标准格式.json`；全部国行机型目录：`database/OPLUS机型目录_CN.json`。
+- 海外版本库：`database/OPLUS全部版本信息_海外_标准格式.json`；全部海外机型目录：`database/OPLUS机型目录_海外.json`。两者只在 Git 维护，**不复制到 public、不加入网站服务端查询库**。
+- 有真实 OTA 种子的机型按地区分别进行每日链式查询（`OTA_SCOPE=CN` / `OTA_SCOPE=overseas`）；没有种子的机型明确标记为“待取得OTA种子”，不会伪造固件版本或下载链接。上游出现真实种子后自动转入查询。
+- 数据先提交至 Git，然后上传 KV / 发布网站，发布失败不会丢失当天归档。EdgeOne 故障不阻塞 Cloudflare 发布。
+- 网站静态目录、服务端合并库和 API 均过滤海外记录；网站中新加入且尚无固件的国行型号显示“暂无版本记录”。
+- 上游快照提交和数量见 `ota/upstream_sync.json`；查询统计见 `ota/last_update.json`、`ota/last_update_overseas.json`。
+- 如官方查询接口故障或拒绝请求，统计会标明异常并保留历史数据；没有可用种子不能保证每天取得该型号的新固件。
+
+```bash
+python ota/sync_upstream.py
+python ota/sync_model_catalog.py
+OTA_SCOPE=overseas python ota/update_daily.py
+python tools/build_site_data.py
+python tools/build_server_db.py
+```
+
 - GitHub Actions 每天 06:00（北京时间）自动运行 `ota/update_daily.py`
 - 逻辑：以数据库已有 OTA 版本为种子，取最新版本链式查询 → 查到新版本继续查，
   查不到换下一个种子版本 → 新版本（同链接/同版本去重）合并回数据库 →

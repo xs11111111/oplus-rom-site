@@ -11,6 +11,7 @@
 import json
 import os
 import time
+from rom_regions import is_domestic
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(BASE, "database", "_server_db.json")
@@ -37,6 +38,8 @@ def main():
             continue
         n = 0
         for r in load(path):
+            if not is_domestic(r):
+                continue
             brand = str(r.get("品牌") or "").strip()
             if brands and brand not in brands:
                 continue

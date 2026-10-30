@@ -1,0 +1,67 @@
+import io
+import sys
+import unittest
+import zipfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path[:0] = [str(ROOT / "ota"), str(ROOT / "tools")]
+from sync_upstream import merge_rows, merge_seeds, parse_snapshot, region_of
+from rom_regions import is_domestic
+from sync_model_catalog import parse_models
+
+
+class RomSyncTests(unittest.TestCase):
+    def test_inventory_includes_models_without_inventing_firmware(self):
+        models = parse_models('`RMX1` `RMX2`: realme test', '真我', 'GL')
+        self.assertEqual(len(models), 2)
+        self.assertTrue(all(r['地区'] == 'GL' and r['状态'] == '待取得OTA种子' for r in models))
+        self.assertTrue(all('链接' not in r and 'OTA版本' not in r for r in models))
+        both = parse_models('`GM1900`: OnePlus test China / Global', '一加', None)
+        self.assertEqual({r['地区'] for r in both}, {'CN', 'GL'})
+
+    def test_catalog_rejects_overseas_even_when_mislabeled(self):
+        self.assertTrue(is_domestic({"地区": "CN", "型号": "PLK110"}))
+        for row in ({"地区": "IN", "型号": "RMX5200"},
+                    {"地区": "CN", "型号": "CPH2769"},
+                    {"版本": "17.0.0.106(EX01)"},
+                    {"机型": "OnePlus 15 (GLO)"}):
+            self.assertFalse(is_domestic(row), row)
+
+    def test_region_alias_and_unknown_region(self):
+        self.assertEqual(region_of("OnePlus 15 (GLO)", ""), "GL")
+        self.assertEqual(region_of("一加15", ""), "CN")
+        with self.assertRaises(ValueError):
+            region_of("unknown", "not-a-region")
+
+    def test_parse_full_history_and_keep_region_identity(self):
+        buf = io.BytesIO()
+        with zipfile.ZipFile(buf, "w") as z:
+            z.writestr("snapshot/models/一加15/ota-version.txt", "PLK110_11.C.1_0010_202610010000 # ColorOS: PLK110_17.0.0.100(CN01)\n")
+            z.writestr("snapshot/links/一加15/PLK110_17.0.0.100(CN01).txt", "https://component-ota-cn.allawntech.com/downloadCheck?id=1")
+            z.writestr("snapshot/models/OnePlus 15 (IN)/region.txt", "IN")
+            z.writestr("snapshot/models/OnePlus 15 (IN)/ota-version.txt", "CPH2745_11.C.1_0010_202610010000 # ColorOS: CPH2745_17.0.0.102(EX01)\n")
+            z.writestr("snapshot/links/OnePlus 15 (IN)/CPH2745_17.0.0.102(EX01).txt", "https://component-ota-in.allawnos.com/downloadCheck?id=2")
+            z.writestr("snapshot/links/OnePlus 15 (IN)/bad.txt", "https://attacker.example/package.zip")
+        with zipfile.ZipFile(buf) as z:
+            rows, seeds = parse_snapshot(z, {"PLK110": ("一加", "一加 15")})
+        self.assertEqual(len(rows), 2)
+        self.assertEqual(len(seeds), 2)
+        self.assertEqual(sum(is_domestic(r) for r in rows), 1)
+        self.assertEqual({s["地区"] for s in seeds}, {"CN", "IN"})
+        self.assertTrue(all(r["OTA版本"] for r in rows))
+
+    def test_merge_does_not_mix_regions_or_duplicate_on_rerun(self):
+        old = {"型号": "RMX1", "机型": "Friendly name", "地区": "CN", "类型": "卡刷包", "版本": "17", "链接": "old", "OTA版本": "seed"}
+        incoming = [{**old, "机型": "other name", "链接": "new", "OTA版本": ""}, {**old, "地区": "IN"}]
+        merged, added = merge_rows([old], incoming)
+        self.assertEqual(added, 1)
+        self.assertEqual(len(merge_rows(merged, incoming)[0]), 2)
+        self.assertEqual(merged[0]["OTA版本"], "seed")
+        self.assertEqual(merged[0]["机型"], "Friendly name")
+        devices = merge_seeds([], [{"型号": "RMX1", "品牌": "真我", "机型": "GT", "地区": region, "OTA版本": ["a"]} for region in ("CN", "IN")])
+        self.assertEqual(len(devices), 2)
+
+
+if __name__ == "__main__":
+    unittest.main()

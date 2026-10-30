@@ -6,6 +6,7 @@
 import { json, readBody, getUser, migrateLegacy, clientIp, getBan, doCall, sha256Hex, guardRate } from './_lib.js';
 import { verifySolution } from './_altcha.js';
 import { isAllowedC16Url, signC16Url } from './_c16.js';
+import { isDomestic } from './_regions.js';
 
 const RATE_USER_LIMIT = 30;      // 登录用户：每小时 30 条
 const RATE_IP_LIMIT = 30;        // 同一 IP：每小时最多 30 条（含匿名）
@@ -209,6 +210,7 @@ export async function onRequestPost({ request, env }) {
   const seenUrl = new Set();
   const results = [];
   for (const r of arr) {
+    if (!isDomestic(r)) continue;
     if (norm(r['型号']) !== model) continue;
     const typeOk = !type || norm(r['类型']).includes(type);
     if (!typeOk) continue;
