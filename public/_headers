@@ -1,12 +1,12 @@
 /*
-# 注意：worker-src 必须含 blob: 与 data:（ALTCHA 的 PoW 计算 worker 用 blob/data URL 创建）。
+# CAP 使用同源 WASM 与 blob worker；仅开放 WASM 编译，不开放 JavaScript eval。
 # 若把 worker-src 去掉或收紧，人机验证会在点击后一直转圈、永远无法通过。
   X-Frame-Options: DENY
   X-Content-Type-Options: nosniff
   Referrer-Policy: no-referrer
   Strict-Transport-Security: max-age=31536000; includeSubDomains
   Permissions-Policy: geolocation=(), microphone=(), camera=(), payment=(), usb=()
-  Content-Security-Policy: default-src 'self'; script-src 'self'; worker-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'self'
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; worker-src 'self' blob: data:; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'; form-action 'self'
 
 /admin.html
   Cache-Control: no-store, no-cache, must-revalidate

@@ -1,5 +1,6 @@
 name = "oplus-rom-site"
-compatibility_date = "2024-09-01"
+compatibility_date = "2024-09-23"
+compatibility_flags = ["nodejs_compat"]
 pages_build_output_dir = "public"
 
 [[kv_namespaces]]

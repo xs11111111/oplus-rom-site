@@ -9,6 +9,7 @@ test('old KV snapshots cannot expose overseas devices in site APIs', () => {
     { 型号: 'RMX5200', 地区: 'IN' },
     { 版本: '17.0.0.106(EX01)' },
     { 机型: 'OnePlus 15 (GLO)' },
+    { 机型: 'OPPO Band 运动版 (国际版)', 地区: 'CN' },
   ]) assert.equal(isDomestic(row), false);
 });
 

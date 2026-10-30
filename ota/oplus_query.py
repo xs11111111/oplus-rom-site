@@ -25,6 +25,15 @@ REGIONS = {
     "GL": ("Global", "10100111"),
     "IN": ("India", "00011011"),
     "EU": ("Europe", "01000100"),
+    "NA": ("North America", "10100111"),
+    "SG": ("Singapore", "01011010"),
+    "RU": ("Russia", "00110111"),
+    "TR": ("Turkey", "01010001"),
+    "TH": ("Thailand", "00111001"),
+    "ID": ("Indonesia", "00110011"),
+    "TW": ("Taiwan", "00011010"),
+    "MY": ("Malaysia", "00111000"),
+    "VN": ("Vietnam", "00111100"),
 }
 
 # CN 服务器的轮询顺序（失败时换端点）
@@ -34,6 +43,8 @@ SERVER_ORDER = {
     "GL": [0],
     "IN": [2],
     "EU": [3],
+    "NA": [0], "SG": [0], "RU": [0], "TR": [0], "TH": [0],
+    "ID": [0], "TW": [0], "MY": [0], "VN": [0],
 }
 
 REQ = {"total": 0, "ok": 0, "fail": 0, "empty": 0}

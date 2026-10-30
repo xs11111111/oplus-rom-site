@@ -4,7 +4,7 @@
 //         任一字段与任一候选版本串相等即命中；type 可限 卡刷包/线刷包。
 // 限流：每用户 30 次/分，每 IP 60 次/分。
 import { json, readBody, getUser, migrateLegacy, clientIp, getBan, doCall, sha256Hex, guardRate } from './_lib.js';
-import { verifySolution } from './_altcha.js';
+import { consumeCapToken, sameOrigin } from './_cap.js';
 import { isAllowedC16Url, signC16Url } from './_c16.js';
 import { isSiteVisible } from './_regions.js';
 
@@ -123,7 +123,7 @@ export async function onRequestPost({ request, env }) {
 
   // 调用来源：
   //   tool = ROOT 工具（必须携带有效登录令牌，且该工具会话在线）
-  //   其它 = 网站页面（免登录，但必须通过 ALTCHA 人机验证）
+  //   其它 = 网站页面（免登录，CAP 快速验证）
   const clientTag = String(body.client || request.headers.get('X-Client') || '').trim().toLowerCase();
   const isTool = clientTag === 'tool';
 
@@ -158,19 +158,8 @@ export async function onRequestPost({ request, env }) {
     // 工具来源：已通过登录校验，不再要求人机验证
   } else {
 
-    // 网站来源：必须通过 ALTCHA 人机验证
-    const altcha = String(body.altcha || '').trim();
-    if (!altcha) {
-      return json(403, { ok: false, needCaptcha: true, error: '请先完成人机验证' });
-    }
-    const vres = await verifySolution(env, altcha);
-    if (!vres.ok) {
-      return json(403, { ok: false, needCaptcha: true, error: '人机验证失败：' + vres.error });
-    }
-    // 服务端状态校验（替代纯客户端校验）：
-    //   挑战必须是本站签发、未过期、来源一致，且只能使用一次
-    const ipHashA = ip ? await sha256Hex(ip + '|xsroot-altcha') : '';
-    const chk = await doCall(env, 'altcha_check', { salt: vres.salt, ip: ipHashA, consume: true });
+    if (!sameOrigin(request)) return json(403, { ok: false, error: '请求来源无效' });
+    const chk = await consumeCapToken(env, String(body.captcha || ''), request);
     if (!chk || chk.ok !== true) {
       return json(403, {
         ok: false,

@@ -12,6 +12,7 @@
   var curVersions = [];
   var captchaPayload = "";
   var captchaWidget = null;
+  var pendingDownload = null;
   var titleTimer = null;
 
   function $(id) { return document.getElementById(id); }
@@ -73,7 +74,7 @@
     return j;
   }
 
-  // ---------- 人机验证（ALTCHA，弹窗内） ----------
+  // ---------- 同源 CAP/WASM 快速验证，弹窗打开后预先计算 ----------
   function ensureCaptcha() {
     var box = $("dtCaptcha");
     if (!box) return null;
@@ -82,24 +83,45 @@
       if (captchaWidget && captchaWidget.parentNode) {
         try { captchaWidget.parentNode.removeChild(captchaWidget); } catch (e) { }
       }
-      var w = document.createElement("altcha-widget");
+      captchaPayload = "";
+      pendingDownload = null;
+      var w = document.createElement("cap-widget");
       w.id = "captcha";
-      w.setAttribute("challengeurl", "/api/altcha/challenge");
-      w.setAttribute("verifyurl", "/api/altcha/verify");
-      w.setAttribute("hidefooter", "");
-      // ALTCHA 2.x：不设 auto 时只显示可点复选框（需用户手动点击）；
-      // 这里设成 onload 让弹窗打开即自动取题解题。
-      // 注意：必须在 appendChild 之前设置，元素挂载后再改该属性不会触发。
-      w.setAttribute("auto", "onload");
-      w.addEventListener("verified", function (e) {
-        var p = "";
-        try { p = (e && e.detail && (e.detail.payload || e.detail)) || w.value || ""; } catch (err) { p = ""; }
-        if (p) captchaPayload = String(p);
+      w.setAttribute("data-cap-api-endpoint", "/api/cap/");
+      w.setAttribute("data-cap-worker-count", "2");
+      w.setAttribute("data-cap-disable-haptics", "");
+      w.setAttribute("data-cap-i18n-initial-state", "点击快速验证");
+      w.setAttribute("data-cap-i18n-verifying-label", "正在快速验证…");
+      w.setAttribute("data-cap-i18n-solved-label", "验证通过");
+      w.setAttribute("data-cap-i18n-error-label", "验证失败，点击重试");
+      w.addEventListener("solve", function (e) {
+        if (captchaWidget !== w || !w.isConnected) return;
+        captchaPayload = String((e.detail && e.detail.token) || "");
+        syncCaptchaState();
+        var next = pendingDownload;
+        pendingDownload = null;
+        if (next && captchaPayload) next();
+      });
+      w.addEventListener("reset", function () {
+        if (captchaWidget !== w) return;
+        captchaPayload = "";
         syncCaptchaState();
       });
-      w.addEventListener("expired", function () { captchaPayload = ""; syncCaptchaState(); });
+      w.addEventListener("error", function () {
+        if (captchaWidget !== w) return;
+        captchaPayload = "";
+        pendingDownload = null;
+        var btn = $("dtGet");
+        if (btn) btn.disabled = false;
+        syncCaptchaState();
+        var status = $("dtState");
+        if (status) status.textContent = "验证未完成，请点击验证重试";
+      });
       captchaWidget = w;
       box.appendChild(captchaWidget);
+      customElements.whenDefined("cap-widget").then(function () {
+        if (captchaWidget === w && w.isConnected) w.solve().catch(function () {});
+      });
     }
     syncCaptchaState();
     return captchaWidget;
@@ -111,7 +133,7 @@
       st.textContent = "人机验证已通过 ✓（本次有效）";
       st.className = "captcha-state ok";
     } else {
-      st.textContent = "请先完成人机验证，再获取下载链接";
+      st.textContent = "正在准备快速验证，完成后即可获取链接";
       st.className = "captcha-state";
     }
   }
@@ -336,7 +358,7 @@
 
   // ---------- 弹窗：详细信息 + 人机验证 + 获取链接 ----------
   function openModal() { $("modal").classList.remove("hidden"); }
-  function closeModal() { $("modal").classList.add("hidden"); $("modalBody").innerHTML = ""; }
+  function closeModal() { pendingDownload = null; captchaPayload = ""; captchaWidget = null; $("modal").classList.add("hidden"); $("modalBody").innerHTML = ""; }
 
   function openDetail(recs, type) {
     if (!recs || !recs.length) return;
@@ -373,13 +395,10 @@
     var out = $("dtLinks");
     var btn = $("dtGet");
     if (!captchaPayload) {
-      toast("请先完成人机验证");
-      var box = $("dtCaptcha");
-      if (box) {
-        box.classList.add("hl");
-        box.scrollIntoView({ behavior: "smooth", block: "center" });
-        setTimeout(function () { box.classList.remove("hl"); }, 2600);
-      }
+      pendingDownload = function () { fetchLinks(recs, type); };
+      btn.disabled = true;
+      syncCaptchaState();
+      if (captchaWidget && typeof captchaWidget.solve === "function") captchaWidget.solve().catch(function () { btn.disabled = false; });
       return;
     }
     var versions = [];
@@ -394,8 +413,8 @@
     try {
       var res = await fetchJson(SERVER + "/api/link", {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ model: model, versions: versions, type: type, altcha: captchaPayload })
-      }, 2);
+        body: JSON.stringify({ model: model, versions: versions, type: type, captcha: captchaPayload })
+      }, 0);
       if (!res.ok) {
         if (res.notJson) captchaPayload = "";
         resetCaptcha();
@@ -419,12 +438,15 @@
     } catch (e) {
       out.innerHTML = '<div class="loading">网络错误：' + esc(e.message) + '</div>';
     } finally {
+      resetCaptcha();
       btn.disabled = false;
     }
   }
 
   // 重置人机验证组件状态（恢复为「未验证」）
   function resetCaptcha() {
+    captchaPayload = "";
+    pendingDownload = null;
     try {
       if (captchaWidget && typeof captchaWidget.reset === "function") captchaWidget.reset();
     } catch (e) { }

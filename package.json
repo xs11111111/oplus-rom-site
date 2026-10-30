@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build:js": "node tools/protect-js.mjs",
+    "build:js": "node tools/build-captcha.mjs && node tools/protect-js.mjs",
     "check": "node --check src/app.js && node --check src/admin.js && node --check session-worker/src/index.js && node --check functions/session_do.js && node --check functions/api/login.js && node --check functions/api/logout.js && node --check functions/api/verify.js && node --check functions/api/link.js && node --check functions/api/_c16.js && node --check functions/api/admin/ai.js",
     "test": "node --test tests/*.test.mjs"
   },
@@ -12,5 +12,10 @@
   },
   "overrides": {
     "zod": "4.6.6"
+  },
+  "dependencies": {
+    "@cap.js/wasm": "0.0.8",
+    "@cap.js/widget": "0.1.58",
+    "capjs-core": "0.1.6"
   }
 }

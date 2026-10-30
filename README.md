@@ -44,6 +44,21 @@ Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终�
 
 ## 每日更新
 
+### Daniel OTA Catalog + CAP 快速验证（2026-10-31）
+
+- 每日从 `https://roms.danielspringer.at/api/ota.php` 同步全部可用固件历史。
+  小米、红米、POCO 在导入阶段即排除，缓存也不保存这些品牌。
+- CN 固件与真实 OTA 种子合并到网站国行库；其他地区按型号/地区分别归档、查询，绝不加入公开目录或网站查询库。
+  原有卫星通信版、运营商版、手表隐藏规则持续生效。
+- `ota/sync_daniel.py` 支持 ETag/304；网络临时不可用时保留经过品牌筛选的本地缓存。
+  导入统计见 `ota/daniel_sync.json`，数据去重并补全安全补丁、MD5、大小和原始 downloadCheck 链接。
+- 网站下载验证改为自托管 CAP（固定版本 widget/core/WASM），所有资源从本站加载。
+  弹窗打开即开始解题，用户提前点获取链接时验证完成后自动继续。
+- CAP 挑战有 HMAC 签名、三分钟时效和来源绑定；兑换防重放及下载票据消费在 Durable Object 中串行校验。
+  一张验证票据只能查询一次，工具登录认证与下载限流保留。
+- `npm run build:js` 同时生成 CAP 服务端打包文件和前端资源。Pages 需要 `nodejs_compat`。
+  可设置独立 Secret `CAP_SECRET`；迁移期间安全复用现有服务端密钥，不在浏览器暴露。
+
 ### 国行展示 / 海外 Git 归档（2026-10-30）
 
 - 每天北京时间 06:00（GitHub 调度可能延迟）同步 `chlink2025/oplusrom` 全部地区的机型、历史链接和 OTA 种子。

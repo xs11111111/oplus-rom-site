@@ -3,7 +3,7 @@ export function isDomestic(row) {
   const region = String(row['地区'] || 'CN').trim().toUpperCase();
   if (!['CN', 'CHINA', '国行'].includes(region)) return false;
   const text = ['机型', '版本', '型号'].map(k => row[k] || '').join(' ');
-  return !/\bCPH\d+|\b(?:GLO|GLOBAL|EU|IN|RU)\b|\(EX\d+\)/i.test(text);
+  return !/\bCPH\d+|\b(?:GLO|GLOBAL|EU|IN|RU)\b|\(EX\d+\)|国际版|海外版|印度版|欧洲版|北美版|North America/i.test(text);
 }
 
 export function isSiteVisible(row) {

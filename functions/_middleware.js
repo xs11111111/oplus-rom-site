@@ -1,7 +1,7 @@
 // API 安全中间件：
 //   1) 自动封禁检查（请求次数超限的 IP 直接拒绝一切 API 访问）
 //   2) 全站 API 总量限流（每个 IP 每小时上限，超限自动封禁）
-//   3) 仅允许白名单来源的跨域请求；无 Origin（同源/工具客户端）放行
+//   3) 允许当前站点同源请求，跨域仅允许白名单；无 Origin 的工具客户端由接口鉴权
 //   4) 记录最近请求 IP（后台查看 / 封禁）
 import { autoBanGet, guardRate, doCall } from './api/_lib.js';
 
@@ -69,7 +69,7 @@ export async function onRequest(context) {
         }
       } catch (e) { /* 记录失败不影响请求 */ }
       const origin = request.headers.get('Origin') || '';
-      if (origin) {
+      if (origin && origin !== url.origin) {
         let host = '';
         try { host = new URL(origin).host; } catch { /* 非法 Origin 视为跨域 */ }
         if (!host || !ALLOWED_HOSTS.some((h) => host === h || host.endsWith('.' + h))) {

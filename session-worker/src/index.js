@@ -28,6 +28,15 @@ function randomHex(n) {
 export class SessionDO {
   constructor(ctx) {
     this.ctx = ctx;
+    this.capQueue = Promise.resolve();
+  }
+
+  async capLocked(run) {
+    const previous = this.capQueue;
+    let release;
+    this.capQueue = new Promise(resolve => { release = resolve; });
+    await previous;
+    try { return await run(); } finally { release(); }
   }
 
   async fetch(request) {
@@ -35,6 +44,32 @@ export class SessionDO {
     const action = url.searchParams.get('action') || '';
     const body = await request.json().catch(() => ({}));
     const st = this.ctx.storage;
+
+    if (['cap_nonce', 'cap_issue', 'cap_consume'].includes(action)) {
+      return this.capLocked(async () => {
+        const key = String(body.key || '');
+        const isNonce = action === 'cap_nonce';
+        if (!(isNonce ? /^[a-f0-9]{64}$/ : /^[a-f0-9]{16}:[a-f0-9]{64}$/).test(key)) {
+          return Response.json({ ok: false, error: '验证格式错误' });
+        }
+        const storageKey = (isNonce ? 'cap:n:' : 'cap:t:') + key;
+        const now = Date.now();
+        const record = await st.get(storageKey);
+        if (action === 'cap_consume') {
+          if (!record || record.exp <= now || record.used || !body.ip || record.ip !== body.ip) {
+            return Response.json({ ok: false, error: '验证已失效，请重新验证' });
+          }
+          record.used = true;
+          await st.put(storageKey, record);
+          return Response.json({ ok: true });
+        }
+        const exp = Number(body.exp);
+        if (!Number.isFinite(exp) || exp <= now || exp > now + 181000) return Response.json({ ok: false });
+        if (record && record.exp > now) return Response.json({ ok: false, error: '验证已使用' });
+        await st.put(storageKey, { exp, ip: String(body.ip || ''), used: isNonce });
+        return Response.json({ ok: true });
+      });
+    }
 
     // ---- 下载签发 / 消费 / 限额（存 DO SQLite，不依赖 KV 写入，避免 KV put 每日限额）----
     // ---- 人机验证挑战状态（服务端一次性 + 来源绑定 + 短时效）----
