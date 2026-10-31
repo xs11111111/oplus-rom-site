@@ -46,6 +46,8 @@ Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终�
 
 ### 本地目录整合 / 最终链接复制（2026-10-31）
 
+- ColorOS 16/17 问题清单中的 291 个既有 `downloadCheck` 入口已复核实际单字节下载；203 个国行卡刷版本通过，其中新增 74 条、更新 120 个已有版本、9 个无需修改。仅保存原始入口，未把临时签名直链写入库。补录记录见 `ota/verified_downloadcheck_import_20261031.json`。
+- 以原始 317 个问题版本为范围，尚有 114 个缺少有效卡刷入口（OPPO 48、一加 9、真我 57）；逐项清单见 `ota/downloadcheck_remaining_20261031.json`。这是指定清单的未解决数量，不代表整个网站的固件缺失数。
 - 按用户确认的卡刷类型补录 `直链结果_最终.json`：365 条非 16/17 国行记录中，357 条通过官方直链单字节 Range 校验并加入卡刷库；8 条返回 404，保留在 `ota/direct_card_import_20261031.json` 待补。已有 OTA 版本及补丁字段沿用来源，来源为空时保持为空。
 - 两份 `oneplus_ota_final.json` 按校验和保存到 `ota/sources/local_catalogs/`，国行合并到网站库，海外按地区独立归档。
 - `ota/extract_catalog_meta.py` 用 HTTP Range 读取固件元数据并缓存真实 OTA 版本，未取得版本时保留明确状态；显示版本号不冒充 OTA 种子。

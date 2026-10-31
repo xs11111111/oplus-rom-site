@@ -1,0 +1,2536 @@
+{
+  "统计": {
+    "生成时间": "2026-10-31T19:51:47+08:00",
+    "原始待修复版本数": 317,
+    "现有入口复核数": 291,
+    "已确认可下载版本数": 203,
+    "可下载入口数": 250,
+    "仍缺少有效入口版本数": 114,
+    "仍缺失品牌分布": {
+      "OPPO": 48,
+      "一加": 9,
+      "真我": 57
+    },
+    "说明": [
+      "范围为此前317个ColorOS16/17国行卡刷缺包/403/异常版本，不代表整个网站所有固件的缺失数。",
+      "不开展反推或新的链接搜索；仅复核现有来源中的入口。",
+      "实际GET单字节下载通过206、Content-Range与大于1GB ZIP检查；未完整下载固件。"
+    ],
+    "补录批次": "verified-downloadcheck-20261031",
+    "新增卡刷记录": 74,
+    "更新已有版本": 120,
+    "已有无需修改版本": 9,
+    "补录前库记录数": 7947,
+    "补录后库记录数": 8021,
+    "新增品牌分布": {
+      "OPPO": 48,
+      "真我": 21,
+      "一加": 5
+    },
+    "线刷包保持一致": true,
+    "非16和17版本保持一致": true
+  },
+  "版本": [
+    {
+      "品牌": "一加",
+      "型号": "PLK110",
+      "标准版本标识": "V:16.0.3.502:",
+      "来源版本": "16.0.3.502",
+      "网站版本": [
+        "PLK110_16.0.3.502(CN01)",
+        "16.0.3.502"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6b9ce6e83094e2f8d551d217dee6bbe9&p=a6c78fdd3754888a3dcedfac10966363c478f8e8196e54a4d7b85abec27956c6ebb7378ae37c6475b569d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b3715b3daa301a5c5764fc3b6e3339cb92e7339ee6490&g=10eab6008d5642cf42abd2aa41f847cb&id=6959ad4e9e207b017baa9d25&taste=1&supportDLTaste=0&mode=1&s=96ea7b279373f87bd015b0e1838ced21",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e409a21a52eee29472b67e1435f72b68&p=a6c78fdd3754888a3dcedfac10966363c478f8e8196e54a4d7b85abec27956c6ebb7378ae37c6475b569d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6959ad4e9e207b017baa9d25&taste=1&supportDLTaste=0&mode=1&s=b6a6451bec46a976c9a76243da2f16ba"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PKR110",
+      "标准版本标识": "V:16.0.0.204:",
+      "来源版本": "PKR110_16.0.0.204(CN01)",
+      "网站版本": [
+        "PKR110_16.0.0.204(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b2d7b59ef9cdfc145b8c82888d527ac5&p=a6c78cdd3655888938cedca8429764629572abe84f3054a380bc5aec9f7b58c7edec34d2e77a3875bb3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6904920c9e207b014162e746&taste=1&supportDLTaste=0&s=a4a4d1886def4f37ecb1a204f9f9d1f3",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=32d914e2a8003cbf27da87636bfa60ce&p=a6c78cdd3655888938ced9ac169f36369325fae44c6054f280ef00ba942858c7bfea33d8ee7a3575be68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=692d7e1e007ddc017e7797f9&taste=0&supportDLTaste=0&mode=1&s=11b1368ae7ae32d099f491c08c18c52f"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PLR110",
+      "标准版本标识": "V:16.0.1.308:",
+      "来源版本": "16.0.1.308",
+      "网站版本": [
+        "PLR110_16.0.1.308(CN01)",
+        "16.0.1.308"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=09672e9b4878f7f3c6f2412ed4302527&p=a6c78cdd3657888b3eced5fe179b3763c123aee4186e54f0d1ba00bc977d079ab8ed6388b37e3674b96ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=694916e79e207b017baa8917&taste=1&supportDLTaste=0&mode=1&s=f9ef06d5c14451838430f800e7573887"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "OPD2513",
+      "标准版本标识": "V:17.0.0.105:",
+      "来源版本": "OPD2513_17.0.0.105(CN01)",
+      "网站版本": [
+        "OPD2513_17.0.0.105(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=4a8694f55858dd4bb8feae8f20942ad8&p=a6c78fdd3655888a3eceddfc4bcb67669076abb51b3554a486be00b1c42e52c3eabe3389ee7f3476e86dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac65a4692ce7c01836a7c1a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=905d5b35140c26a3b169598a63763604",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d7c01fea00383ed380cbdced9706143a&p=a6c78fdd3655888a3eceddfc4bcb67669076abb51b3554a486be00b1c42e52c3eabe3389ee7f3476e86dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6acdf551350d39017fff0c23&taste=1&supportDLTaste=0&mode=1&tr=manual&s=cd243cbfed19a17788bc46e6f286fc0b"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5200",
+      "标准版本标识": "V:16.0.5.704:",
+      "来源版本": "RMX5200_16.0.5.704(CN01)",
+      "网站版本": [
+        "RMX5200_16.0.5.704(CN01)",
+        "RMX5200_UI RMX5200_16.0.5.704(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=155813a97324d17f2636f97ee6bc3f89&p=a6c78fdd3751888b3cced5a74a9d37379777fdb44f3554f4d7b85aed93285892bfee34dee22d392fb56ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b3715b3daa301a5c5764fc3b6e3339cb92e7339ee6490&g=10eab6008d5642cf42abd2aa41f847cb&id=69fe7f519e207b01827c2a7e&taste=0&supportDLTaste=0&mode=1&tr=auto&s=4a4216b488810c9f4c8f9919cf2de4aa",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b05645c4e3c0dddedadacd4f9a598cb4&p=a6c78fdd3751888b3cced5a74a9d37379777fdb44f3554f4d7b85aed93285892bfee34dee22d392fb56ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=ca0c8de1c6127a7cb4167d4a74581781&id=69e96d679e207b01827c1ccb&taste=0&supportDLTaste=0&mode=1&s=22ee2218dd7dde5f869dcebd434d4be6",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b05645c4e3c0dddedadacd4f9a598cb4&p=a6c78fdd3751888b3cced5a74a9d37379777fdb44f3554f4d7b85aed93285892bfee34dee22d392fb56ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=40d50fc457801342a9ab133e9feae92c&id=69e96d679e207b01827c1ccb&taste=0&supportDLTaste=0&mode=1&s=3c5188652bda47cbd1ee68c611bc239f",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b05645c4e3c0dddedadacd4f9a598cb4&p=a6c78fdd3751888b3cced5a74a9d37379777fdb44f3554f4d7b85aed93285892bfee34dee22d392fb56ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=823037538fd7c3adcf7bcdea4855ed71&id=69e73c5d007ddc01813daa88&taste=0&supportDLTaste=0&mode=1&s=cd3a44e6f53507081da8b466c622068e"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2515",
+      "标准版本标识": "V:16.0.9.401:",
+      "来源版本": "ColorOS OPD2515_16.0.9.401(CN01)",
+      "网站版本": [
+        "OPD2515_16.0.9.401(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d374212d8b4a93b081d19df7ed56d259&p=a6c78fdd3752888a3ecedcaf149738329325fcb74e6f54f48ced5aeec02b5194ecea37dfb2716621ba69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a59d24e007ddc01813e1349&taste=1&supportDLTaste=0&mode=1&tr=manual&s=f48e06a2c6d0c6a006584ec674ba7d96"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2515",
+      "标准版本标识": "V:17.0.0.103:",
+      "来源版本": "ColorOS OPD2515_17.0.0.103(CN01)",
+      "网站版本": [
+        "OPD2515_17.0.0.103(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=91004d1366f8016fe7c0029200f9bf7f&p=a6c78fdd3655888a3ecedea646ce636c9e22abe64f6754f684ec03b9957b00c6e8eb6a8de0713425ef32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6acdf233350d39017fff0c21&taste=1&supportDLTaste=0&mode=1&tr=manual&s=0dce45305c3d75fe659433b16ab3328d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2601",
+      "标准版本标识": "V:16.0.10.500:",
+      "来源版本": "ColorOS OPD2601_16.0.10.500(CN01)",
+      "网站版本": [
+        "OPD2601_16.0.10.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=99353eb50e14b0fe0d6715421a869f0e&p=a6c78fdd375d888a3cced9ae14966431c471a8b7196154a587ed5be9c42a5495bcee30dde32a642eec69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a7292bc92ce7c01806f5919&taste=1&supportDLTaste=0&mode=1&tr=manual&s=42bcd14efdb34f785601b42614ed4509"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGFM10",
+      "标准版本标识": "V:16.0.5.1301:",
+      "来源版本": "ColorOS PGFM10_16.0.5.1301(CN01)",
+      "网站版本": [
+        "PGFM10_16.0.5.1301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=3e13fb837c69aa58d909f9485a6b43bd&p=a6c78fdd375c888939cedfac4a9d33359776abe14c6354f4d6ed00ee967c5697eabb67dab47d3226bf3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6abcb73976d168017ee802e9&taste=1&supportDLTaste=0&mode=1&tr=manual&s=13c23e7c12b8ea77e3c7e95a432d9179"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGW110",
+      "标准版本标识": "V:16.0.5.1301:",
+      "来源版本": "ColorOS PGW110_16.0.5.1301(CN01)",
+      "网站版本": [
+        "PGW110_16.0.5.1301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=471df7d5464000953876bc6821f3468e&p=a6c78fdd3655888b3ccedba914c964659375f4b74e3554a482e803bcc77b0790eeb765dab67a6422ec3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6adb1b16350d39017fff203a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=da2efa16667eb31fbdf6f9df666b3aa7"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PHU110",
+      "标准版本标识": "V:16.0.5.1301:",
+      "来源版本": "ColorOS PHU110_16.0.5.1301(CN01)",
+      "网站版本": [
+        "PHU110_16.0.5.1301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=de3ed6ba89c87c2ccd928e2c47e99062&p=a6c78fdd375c888a30ce8bfb46963164c578ffe61f6054f683e85bb8922802c3ebbf308ab47b3423b46fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aa0b0cf92ce7c01836a5bd9&taste=1&supportDLTaste=0&mode=1&tr=manual&s=3739d44aaa8cea84c7ebff9d56e947b1"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PJH110",
+      "标准版本标识": "V:16.0.5.1300:",
+      "来源版本": "ColorOS PJH110_16.0.5.1300(CN01)",
+      "网站版本": [
+        "PJH110_16.0.5.1300(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a612cbf463388f3be00b7650f7e95d0f&p=a6c78fdd3655888b30ce8bfc4bcb6332c277fbb31e3354f2d3ef03bd927c07c0edb860dce57a6320b86ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad5ce5e7d8131017f15751a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=73259523d0219ace1a37c7f3d8b22c79"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLW110",
+      "标准版本标识": "V:16.0.10.600:",
+      "来源版本": "ColorOS PLW110_16.0.10.600(CN01)",
+      "网站版本": [
+        "PLW110_16.0.10.600(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=61777ba88da2202abf862b9c85d2a040&p=a6c78fdd3655888a31cedca843cb3166c322f9b51c6254a4d6b800bf902e5997eceb638fb4796676bd6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac79d4d92ce7c01836a7d92&taste=1&supportDLTaste=0&mode=1&tr=manual&s=2a4ecbdbf5c0a0e6b699e5bfaa0a3f2a"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PJJ110",
+      "标准版本标识": "V:16.0.5.1301:",
+      "来源版本": "ColorOS PJJ110_16.0.5.1301(CN01)",
+      "网站版本": [
+        "PJJ110_16.0.5.1301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=5acf0d123d22b932640ade12c469a46e&p=a6c78fdd3655888b3fcedefe459962359023a9e24f6154f381ef5aeb907c03c7ebb960ddb67b3326e86ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad197a5350d39017fff1210&taste=1&supportDLTaste=0&mode=1&tr=manual&s=91bb0b9365d71a0cfdbc667eff3ba5b9"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PJV110",
+      "标准版本标识": "V:16.0.5.1300:",
+      "来源版本": "ColorOS PJV110_16.0.5.1300(CN01)",
+      "网站版本": [
+        "PJV110_16.0.5.1300(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=524661dfbed3612697bd4af8ba833173&p=a6c78fdd3655888839ced8fb14ce3136c323ffe2426154a3d0ec00e9c0200792beb867dbb3783125ef6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad6e0867d8131017f1576aa&taste=1&supportDLTaste=0&mode=1&tr=manual&s=ab46dbd0ee12baf7b780e6b071ec10b5"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKP110",
+      "标准版本标识": "V:16.0.5.1301:",
+      "来源版本": "ColorOS PKP110_16.0.5.1301(CN01)",
+      "网站版本": [
+        "PKP110_16.0.5.1301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=4877636e6a69fbd127e4169caab7ed5b&p=a6c78fdd3655888b30ce8bfa4a98636dc470f8e4496f54ffd6bc00ea907e57c4e8bc61d3b27d322eeb69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad5f30e7d8131017f15755b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=f3dc4576ad26ea283719facf5b4630d9"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKS110",
+      "标准版本标识": "V:16.0.5.1301:",
+      "来源版本": "ColorOS PKS110_16.0.5.1301(CN01)",
+      "网站版本": [
+        "PKS110_16.0.5.1301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=731912e2235f38ed40323d91cd9fc1e8&p=a6c78fdd3655888839cedca7419c3067c574fab5186754f586b803bb912a04c1e2eb64dde2293925ee32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad75fdf7d8131017f1577be&taste=1&supportDLTaste=0&mode=1&tr=manual&s=f7aba26a857d602fbe4a5205efad5115"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKW110",
+      "标准版本标识": "V:16.0.5.1200:",
+      "来源版本": "ColorOS PKW110_16.0.5.1200(CN01)",
+      "网站版本": [
+        "PKW110_16.0.5.1200(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f5c894d9b554b50856192557c5859860&p=a6c78fdd375d888b30ce8bab479764679e79fee1426454fe85be00bac4205096ecec6a8fb1793373bb3ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a8589d792ce7c01836a3ed9&taste=1&supportDLTaste=0&mode=1&tr=manual&s=82e71ae304bc6945c106b46309c7b053"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLP110",
+      "标准版本标识": "V:16.0.9.400:",
+      "来源版本": "ColorOS PLP110_16.0.9.400(CN01)",
+      "网站版本": [
+        "PLP110_16.0.9.400(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=22a224b805f2bbe057c6c2580ae94227&p=a6c78fdd375388883cced9aa4b9f33669579fdb2436e54a2d6bc00b0c57b04c4bcec6bdeb3783020e838d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a576f819e207b01827c7fd1&taste=1&supportDLTaste=0&mode=1&tr=manual&s=052319de5a9f883dcf6571e5829d0eb4"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PME110",
+      "标准版本标识": "V:16.0.9.402:",
+      "来源版本": "ColorOS PME110_16.0.9.402(CN01)",
+      "网站版本": [
+        "PME110_16.0.9.402(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b59ad44136cf0f5c147a24cb87b6b6da&p=a6c78fdd3753888831ced4a816cc3331c473ffe4496754f6d6eb5aea957d5990b9ba3188b67f6274bc32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a5214279e207b01827c7b6d&taste=1&supportDLTaste=0&mode=1&tr=manual&s=ad7f6b4391b2cb12e7f1637002dbb43e"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMG110",
+      "标准版本标识": "V:16.0.8.300:",
+      "来源版本": "ColorOS PMG110_16.0.8.300(CN01)",
+      "网站版本": [
+        "PMG110_16.0.8.300(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=9a61a66eabf292fa0c1ece6915187119&p=a6c78fdd3753888b3cce8faa43cb34359772f8e44f6f54f581ec5abb942d5197bbb6668ae5786472b56ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a3e4fc4007ddc01813dfafb&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f37253082c9e349ad5d88dbab5297a2d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMG110",
+      "标准版本标识": "V:16.0.9.400:",
+      "来源版本": "ColorOS PMG110_16.0.9.400(CN01)",
+      "网站版本": [
+        "PMG110_16.0.9.400(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=797d138f4e2cbf77d848ccc5b8e635a7&p=a6c78fdd3752888b3ace8ef9149b35609571fdb34c6454ffd7ec03be957e0296e8be64deef2e3027bf3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a548212007ddc01813e0db8&taste=1&supportDLTaste=0&mode=1&tr=manual&s=f5addc9c713b8fcba97f73d33f7dc63f"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMW110",
+      "标准版本标识": "V:17.0.0.115:",
+      "来源版本": "ColorOS PMW110_17.0.0.115(CN01)",
+      "网站版本": [
+        "PMW110_17.0.0.115(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=cac14eb896bbf840a141bdb433aba080&p=a6c78fdd3655888b3acedefc179e32329425fcb24c6e54a18dbd03ee902a55c4bcbc66dab3713427be6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6acd798976d168017ee80eb9&taste=1&supportDLTaste=0&mode=1&tr=manual&s=400bd0e080b51217d78543dc15d2f756"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMH110",
+      "标准版本标识": "V:16.0.9.400:",
+      "来源版本": "ColorOS PMH110_16.0.9.400(CN01)",
+      "网站版本": [
+        "PMH110_16.0.9.400(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=8ca8adb346e7ee0e7ba0606fe6084345&p=a6c78fdd3752888b3dce8efe119b35329274fee44d6e54f68ded00ec97295992bfbe3389e2703920e86ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a55a0a0007ddc01813e1032&taste=1&supportDLTaste=0&mode=1&tr=manual&s=72e4c9ef1647c96aa9c3ee752444e4ed"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMW110",
+      "标准版本标识": "V:17.0.0.109:",
+      "来源版本": "ColorOS PMW110_17.0.0.109(CN01)",
+      "网站版本": [
+        "PMW110_17.0.0.109(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a45dcb1b8692effa04a2ad9fdf3e303f&p=a6c78fdd375c888838cedda744ce63619625f9e9486054a6d0eb03bcc27e57c1bbbd678fb52e3925ba68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab26e8f92ce7c01836a7054&taste=1&supportDLTaste=0&mode=1&tr=manual&s=94a8fad77a2f1b80979277175d0463f6"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKQ110",
+      "标准版本标识": "V:16.0.5.1000:",
+      "来源版本": "PKQ11024055_16.0.5.1000(CN01)",
+      "网站版本": [
+        "PKQ110_16.0.5.1000(CN01)",
+        "PKQ11024055_16.0.5.1000(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b59244736fd65a9a2ec594071117cb42&p=a6c78fdd3753888a30ced8fa409662619176afb41e6554f281bc03ecc72a0395e9eb66dfb37c3324e868d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a4f92d19e207b01827c794b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=11e42f29ed5c8459ff5b954008fe4f0d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMX110",
+      "标准版本标识": "V:17.0.0.109:",
+      "来源版本": "ColorOS PMX110_17.0.0.109(CN01)",
+      "网站版本": [
+        "PMX110_17.0.0.109(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e26264407e8fed30d6514b08cf91253b&p=a6c78fdd375c888b30cedffe449f3137c425a8b3436054a382bd5aebc22a58c0b9be348fef783625ee6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab26fbc76d168017ee7f8c2&taste=1&supportDLTaste=0&mode=1&tr=manual&s=0902b7d3a0367667efc864e4136de9c9"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKQ110",
+      "标准版本标识": "V:16.0.5.1200:",
+      "来源版本": "PKQ11024055_16.0.5.1200(CN01)",
+      "网站版本": [
+        "PKQ11024055_16.0.5.1200(CN01)",
+        "PKQ110_16.0.5.1200(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b4b51bb5fce2862ec652f6931f85e47c&p=a6c78fdd375d888b39ced5aa179c336dc378fee11b6f54f4d7ed5bbac0295991edbf62dfee293622eb3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a79e5ee92ce7c01806f6126&taste=1&supportDLTaste=0&mode=1&tr=manual&s=2cf4232b0601136d5a1809833a55a298"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMX110",
+      "标准版本标识": "V:17.0.0.115:",
+      "来源版本": "ColorOS PMX110_17.0.0.115(CN01)",
+      "网站版本": [
+        "PMX110_17.0.0.115(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=ac0f8f493c706027561b3d5ff4c13640&p=a6c78fdd3655888b3acedaa64ac93760c476f8e34d6154f385ed03eb932c54c4e3b962daef2d3225e83bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6acdf03c7d8131017f156a9e&taste=1&supportDLTaste=0&mode=1&tr=manual&s=1b89b6637352531d891fe36263c139d7"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PNA110",
+      "标准版本标识": "V:17.0.0.109:",
+      "来源版本": "ColorOS PNA110_17.0.0.109(CN01)",
+      "网站版本": [
+        "PNA110_17.0.0.109(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=fc059b28c08e15c269479919cbbe4582&p=a6c78fdd375c888b30ce8cfb459d30369324f8e84e6354a6d3ea5ab091285796efee62d2b3713876b969d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ab26a1176d168017ee7f89b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=bc1900faeffe7bcdac5fdbe6429b16a9"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3948",
+      "标准版本标识": "V:16.0.2.429:",
+      "来源版本": "RMX3948_16.0.2.429(CN01)",
+      "网站版本": [
+        "RMX3948_16.0.2.429(CN01)",
+        "RMX3948_UI RMX3948_16.0.2.429(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a2d1247eba419aecae030054bc493c3a&p=a6c78fdd3751888b3acedbad46963935c421f4e61c6154ff87ba00b093290595e9ed36d9e07b3925b933d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a06f2c5007ddc01813dc6b7&taste=0&supportDLTaste=0&mode=1&tr=manual&s=00f09f0e8aba82da0d66078ece2f2c1d"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5062",
+      "标准版本标识": "V:17.0.0.105:",
+      "来源版本": "ColorOS RMX5062_17.0.0.105(CN01)",
+      "网站版本": [
+        "RMX5062_17.0.0.105(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=2b44cdec1b6c6509bf3e444e4efbf797&p=a6c78fdd365588883bce8fae479b3960c272fee94f3054f6d6bc5bbb947c569ab9b837d3ee7b3776be3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad980dc7d8131017f157b8f&taste=1&supportDLTaste=0&mode=1&tr=manual&s=ff1edadf13f890fa961e775fbbc97139"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5060",
+      "标准版本标识": "V:17.0.0.105:",
+      "来源版本": "ColorOS RMX5060_17.0.0.105(CN01)",
+      "网站版本": [
+        "RMX5060_17.0.0.105(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d30acdfbb744121ca808728a7d32fb17&p=a6c78fdd365588883bce8bfd4a9838679175ace71c6f54a2d6ea5bbfc27951c3bce96bdee17c3876ba38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad97ff67d8131017f157b8b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=4dda2362f659316ea595161b3d3dcd91"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5090",
+      "标准版本标识": "V:17.0.0.111:",
+      "来源版本": "ColorOS RMX5090_17.0.0.111(CN01)",
+      "网站版本": [
+        "RMX5090_17.0.0.111(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f34dd2e751228c38bad50717b4e16eef&p=a6c78fdd3655888a3ecedba7469f6335c671a9b3186554f085bb5becc57903c6eaee6ad2b578352fee3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac642df92ce7c01836a7c0b&taste=1&supportDLTaste=0&mode=1&tr=manual&s=193198c67bfc87bfc349b351149fc685"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6688",
+      "标准版本标识": "V:17.0.0.100:",
+      "来源版本": "ColorOS RMX6688_17.0.0.100(CN01)",
+      "网站版本": [
+        "RMX6688_17.0.0.100(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=5ed445af4b4ecbc3ae759fd67a6600dd&p=a6c78fdd365588883bce89ae149f386d9e26aee64b6054a583ed5bb091205396eaec64dfb27c6273eb6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad8e41c350d39017fff1b90&taste=1&supportDLTaste=0&mode=1&tr=manual&s=43db39b4732c87f2b66afd8e68a23a03"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6699",
+      "标准版本标识": "V:17.0.0.111:",
+      "来源版本": "ColorOS RMX6699_17.0.0.111(CN01)",
+      "网站版本": [
+        "RMX6699_17.0.0.111(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=725b3adfcaba5b07e9b24c628ea25782&p=a6c78fdd3655888a3eced8af179632639f74f5e01b6554f284bb03bd922a5496e2b866dfb37b3321bc6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ac6130a76d168017ee803bb&taste=1&supportDLTaste=0&mode=1&tr=manual&s=810f5faba6ca5a10029575d4dec53bbd"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6699",
+      "标准版本标识": "V:17.0.0.112:",
+      "来源版本": "ColorOS RMX6699_17.0.0.112(CN01)",
+      "网站版本": [
+        "RMX6699_17.0.0.112(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=73df574f326987c3fd5884ab61921529&p=a6c78fdd3655888839cedefc10ce6466c672f5e5426054a38cbc5aed97285092e9ec3188b2796425b43bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad73acc350d39017fff1887&taste=1&supportDLTaste=0&mode=1&tr=manual&s=b1d2982808451f2c921d1c8f78d1340c"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKB110",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "ColorOS PKB110_16.0.5.700(CN01)",
+      "网站版本": [
+        "PKB110_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=15f1c512868541819119965da06e1bb8&p=a6c78fdd3756888a3fced9fb459d63329f79f4e9486654a2d4ea03e9c02005c7b8ed66dfe3293476b53ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=5a11b99eefa48c0683706c22cdbdd8c5&id=69aa3a24007ddc017e03fefe&taste=1&supportDLTaste=0&mode=1&s=27ba2a5ca757266094601256b9028348"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5055",
+      "标准版本标识": "V:16.0.0.230:",
+      "来源版本": "RMX5055_16.0.0.230(CN01)",
+      "网站版本": [
+        "RMX5055_16.0.0.230(CN01)",
+        "RMX5055_UI RMX5055_16.0.0.230(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=881c4031427389453efb705cbdc58c15&p=a6c78fdd3754888a30ce88a9449d65619379a9b51b6154f68ded5abd967d0492e3b76189b27f3620bf6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=bb92dc131005c78212ad97d56af8ca8b&id=6979d03f9e207b017baad07a&taste=0&supportDLTaste=0&mode=1&s=198fd10df3cade73f2a2feb9b3cb1e67"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5080",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "Realme UI RMX5080_16.0.5.700(CN01)",
+      "网站版本": [
+        "RMX5080_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=afa9a3cf9b890a2e72259a8f537e64bd&p=a6c78fdd3756888b3fce89a943ce3062c325aee61b6654a6d7bc00bcc2790393b8ec63dfe27b3374e833d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=4b2e334e73d1697c78ffdfdf8e66fa51&id=69c47f659e207b017bab1fa0&taste=0&supportDLTaste=0&mode=1&s=a264c93a01c143eeeec985a522962136"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5200",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "Realme UI RMX5200_16.0.5.701(CN01)",
+      "网站版本": [
+        "RMX5200_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=12eaad5d9f1ff224a28b078d37a784f8&p=a6c78fdd3756888b39ce8ba746cd3067c425fee91b3254a5d4bc5ae9c77e52c6bcba66dee72b6671bd3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=13baffebfb0a4781155e4537b3126447&id=69bca4a1007ddc017e0418d1&taste=0&supportDLTaste=0&mode=1&s=51d22244f1398027032a469cee64c140"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5200",
+      "标准版本标识": "V:16.0.8.301:",
+      "来源版本": "Realme UI RMX5200_16.0.8.301(CN01)",
+      "网站版本": [
+        "RMX5200_16.0.8.301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=90586b5cd943101a5117abffa2fe8dfd&p=a6c78fdd3753888a3ccedeab47cb36639622f8e74c3254ff83ed5bbe927c5191b9bc658dee2c6121b933d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=0536f123fafb64c580e6b45f5323fd27&id=6a3b8f34007ddc01813df7c4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=9f6ab4fc3062778c2477c42f276a3d39"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKH110",
+      "标准版本标识": "V:16.0.2.401:",
+      "来源版本": "PKH110_16.0.2.401(CN01)",
+      "网站版本": [
+        "PKH110_16.0.2.401(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=565ae3efcfbdeac4587afbb3cc361494&p=a6c78cdd3657888a31ced8ae449967619225aee4196454f686bb5abcc320039bb8ee33deb2716622b868d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=694505149e207b017baa8499&taste=1&supportDLTaste=0&mode=1&s=0b4360306f335f5cf2ffce898c94304b"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLJ110",
+      "标准版本标识": "V:16.0.10.501:",
+      "来源版本": "PLJ110_16.0.10.501(CN01)",
+      "网站版本": [
+        "PLJ110_16.0.10.501(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=74dcfb539393c2fa1b704b975c83dac2&p=a6c78fdd3752888939ce8cae45c96266c622feb44a3454a182b75bbc902f509beeb834dab12b3023bd3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a6ac38592ce7c01806f53d5&taste=1&supportDLTaste=0&mode=1&tr=manual&s=0679392a12158d0a349e502cb384dba4",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a1d1f1929fd0559dbb1b3febf8afea3b&p=a6c78fdd3752888939ce8cae45c96266c622feb44a3454a182b75bbc902f509beeb834dab12b3023bd3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a6ac38592ce7c01806f53d5&taste=1&supportDLTaste=0&mode=1&tr=manual&s=a43f7b2f02a2ae66b1e111a615856530",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e095c8c83499852b92acd281e78e4491&p=a6c78fdd3752888939cedef94ac967609079ffb44c6454f383b65abec47b5192eebb34deb4796220bf33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a6ac38592ce7c01806f53d6&taste=1&supportDLTaste=0&mode=1&tr=manual&s=bd2fce0cf8ff88d384196cd9b5039e8a"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLG110",
+      "标准版本标识": "V:16.0.10.500:",
+      "来源版本": "PLG110_16.0.10.500(CN01)",
+      "网站版本": [
+        "PLG110_16.0.10.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e718639a43a7e3aef17d762cb48505c1&p=a6c78fdd3752888939ce89af16ce37659f76afe3196254f180bc5bb99f7c51c1b8b9648fe37d3576b86fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a6ab90692ce7c01806f53cb&taste=1&supportDLTaste=0&mode=1&tr=manual&s=3dc0417921ef268b5c633b04122f9027",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=798c28773c2b591232d091e014bc542e&p=a6c78fdd3752888939ce89a7409c33649074f4e7436654f080bf5bb8c37b55c0e9bd678ee5716126bc3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a6ab90676d168017f1d6eba&taste=1&supportDLTaste=0&mode=1&tr=manual&s=49d3b1f40fe2a78539ddcf41e7619cfb"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLV110",
+      "标准版本标识": "V:16.0.10.500:",
+      "来源版本": "PLV110_16.0.10.500(CN01)",
+      "网站版本": [
+        "PLV110_16.0.10.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=548d2279edc860542e7217b2ed77f5c9&p=a6c78fdd375d888b39ce88a7429d646d9678fae1486154ffd0b65abdc52a52c3e3b86b89b27b6327b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a79454176d168017f1d7a21&taste=1&supportDLTaste=0&mode=1&tr=manual&s=b6ceb3b6691f99857635eaed76709d0e",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=8d6318766b97da53e1c111bfd8b38758&p=a6c78fdd375d888b39ce88a7429d646d9678fae1486154ffd0b65abdc52a52c3e3b86b89b27b6327b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a8eaf7492ce7c01836a4904&taste=1&supportDLTaste=0&mode=1&tr=manual&s=16d4d4e7f438b70d084b9f502f0eb19a"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3888",
+      "标准版本标识": "V:16.0.5.710:",
+      "来源版本": "RMX3888_UI RMX3888_16.0.5.710(CN01)",
+      "网站版本": [
+        "RMX3888_16.0.5.710(CN01)",
+        "RMX3888_UI RMX3888_16.0.5.710(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d99eb2e4c0c7d346856a3b9dbbdc9715&p=a6c78fdd3751888b3ccedafd169f39619776aeb44e6754f7d6bf5beb962b509abebd6189b1783773ef3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a0c4a349e207b01827c3853&taste=0&supportDLTaste=0&mode=1&tr=manual&s=542a6e53b11058fce1a9a749f2870ec5"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3888",
+      "标准版本标识": "V:16.0.7.201:",
+      "来源版本": "RMX3888_16.0.7.201(CN01)",
+      "网站版本": [
+        "RMX3888_16.0.7.201(CN01)",
+        "RMX3888_UI RMX3888_16.0.7.201(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=c4423751ba6e03b6b8ceb61e61ab56f0&p=a6c78fdd3750888b3dceddfd42cd34329777a8e54e6454a487e85bbf967c07c4ebe963d3b62c6671b538d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a2fded09e207b01827c5d23&taste=0&supportDLTaste=0&mode=1&tr=manual&s=86414ca41a049cc64954aec75a9e4c72",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a5cea54b744cc0b7f96b4e7e63d9f37c&p=a6c78fdd3750888b3dceddfd42cd34329777a8e54e6454a487e85bbf967c07c4ebe963d3b62c6671b538d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a4221869e207b01827c6b1d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f4b30b4e7248af1931a51fb2395f08a7"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PHY110",
+      "标准版本标识": "V:16.0.7.200:",
+      "来源版本": "PHY110_16.0.7.200(CN01)",
+      "网站版本": [
+        "PHY110_16.0.7.200(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6647debb8e45e14952a5dd67e2ab05dd&p=a6c78fdd3750888b31ce8ef914983531c174fbb5426054f282ed5abbc52e529abbeb6b8fb32b6424ee3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=820d8d7a59e4214be4b38e8174e66e89&id=6a0a65269e207b01827c3590&taste=1&supportDLTaste=0&mode=1&tr=manual&s=be2c5b56b98c4014ea136a1046ac2b34",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6647debb8e45e14952a5dd67e2ab05dd&p=a6c78fdd3750888b31ce8ef914983531c174fbb5426054f282ed5abbc52e529abbeb6b8fb32b6424ee3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=508619515c328aeff01e84215e1bd5a2&id=6a0a65269e207b01827c3590&taste=1&supportDLTaste=0&mode=1&tr=manual&s=9dccc6d559363be754cff6670be42d85",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6647debb8e45e14952a5dd67e2ab05dd&p=a6c78fdd3750888b31ce8ef914983531c174fbb5426054f282ed5abbc52e529abbeb6b8fb32b6424ee3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=b7c97824ac3b0eb1483cd192ef2fabe3&id=6a13c725007ddc01813dd178&taste=1&supportDLTaste=0&mode=1&tr=manual&s=9bf29a3d21272b38ce198748a4fc81de"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PHY110",
+      "标准版本标识": "V:16.0.8.300:",
+      "来源版本": "PHY110_16.0.8.300(CN01)",
+      "网站版本": [
+        "PHY110_16.0.8.300(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=52ad6ca16d8adb89d0f359906786fe26&p=a6c78fdd3753888b3bcedeaf16973436c370a8b7196554f080b600bd9e7e0090e8ea3089e5793524e839d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=d3d208048f44aac8c4496d5f0f662ae8&id=6a2bdb6c9e207b01827c5ab7&taste=1&supportDLTaste=0&mode=1&tr=manual&s=1084d6212f954d541551d3d29e0b3308",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=2f44936b8dbadc906f53d1a73510960f&p=a6c78fdd3753888b3bcedeaf16973436c370a8b7196554f080b600bd9e7e0090e8ea3089e5793524e839d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a4e3fb6007ddc01813e0911&taste=0&supportDLTaste=0&mode=1&tr=manual&s=805a85ae9da851c34d73c244701f85fd",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=52ad6ca16d8adb89d0f359906786fe26&p=a6c78fdd3753888b3bcedeaf16973436c370a8b7196554f080b600bd9e7e0090e8ea3089e5793524e839d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=d1675a8698c242007e82f7404f0fb8b9&id=6a2bdb6c9e207b01827c5ab7&taste=1&supportDLTaste=0&mode=1&tr=manual&s=aef4bee70c3f534ba217eb572dd278f0",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=52ad6ca16d8adb89d0f359906786fe26&p=a6c78fdd3753888b3bcedeaf16973436c370a8b7196554f080b600bd9e7e0090e8ea3089e5793524e839d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=227cc824fe3f3570296aa7c35ba59f30&id=6a2bdb6c9e207b01827c5ab7&taste=1&supportDLTaste=0&mode=1&tr=manual&s=84cdf82ac6314afa65c1306cbb59f53c"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGEM10",
+      "标准版本标识": "V:16.0.1.300:",
+      "来源版本": "PGEM10_16.0.1.300(CN01)",
+      "网站版本": [
+        "PGEM10_16.0.1.300(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a2763377d740429ca4395584d25f59c7&p=a6c78cdd3654888839ced8fb179637379275fbe3426754f087eb5ae9c32c51c3ebe937dce22e3976bc38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=694947d9007ddc017e038d8f&taste=0&supportDLTaste=0&mode=1&s=c46ece02a2faffef60bf0f1c000f6594"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGEM10",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "PGEM10_16.0.3.500(CN01)",
+      "网站版本": [
+        "PGEM10_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=44202c6ad7fe2d70a3481043f0659529&p=a6c78fdd375488883ccedfab179d35379276ffb41c6754a6d4ba00ba917e029ae8b833ddb17a6421e83bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=697609f49e207b017baac9d5&taste=1&supportDLTaste=0&mode=1&s=14216ac2301b08df69cf64bace5dc504"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "NE2210",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "NE2210_16.0.3.500(CN01)",
+      "网站版本": [
+        "NE2210_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=7559b8849705769d3f10819ada98f6a9&p=a6c78fdd3754888b31cedeac449730669179fce1486154f3d4e85abe972d5892bbe96bd8b27f3723bc68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=696cd0639e207b017baabd96&taste=1&supportDLTaste=0&mode=1&s=ffc4cc76f878eb737943bd7499e4cf2e"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5200",
+      "标准版本标识": "V:17.0.0.105:",
+      "来源版本": "RMX5200_17.0.0.105(CN01)",
+      "网站版本": [
+        "RMX5200_17.0.0.105(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a9f725b2f4fe0f4532dce104b972fa79&p=a6c78fdd375c88883dcedda81798366dc273fde41b6454a2d4ed5bb8c220549aebbb378fe62e612fe93dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=33c774d1860b083738d36fa47387b0d4&id=6ab4759f92ce7c01836a7301&taste=1&supportDLTaste=0&mode=1&tr=manual&s=b347bd62418090fd2cdbfad4b3aaca91",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=4f16c0e1c3763cc1378c09c943b88cec&p=a6c78fdd375c88883dce8efb139a346d9f21fbe24d6454a484eb00ebc22d0391edee3488b17e6623b93bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b3715b3daa301a5c5764fc3b6e3339cb92e7339ee6490&g=1b9c00642f2a6c87a51abae56c9f1aa9&id=6ab4759f76d168017ee7fb58&taste=1&supportDLTaste=1&mode=1&tr=auto&s=0f7ae14ad7410b7745312e1c1664103f",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a9f725b2f4fe0f4532dce104b972fa79&p=a6c78fdd375c88883dcedda81798366dc273fde41b6454a2d4ed5bb8c220549aebbb378fe62e612fe93dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=6b77dc6af22c26eef3c39bd231b6e79d&id=6ab4759f92ce7c01836a7301&taste=1&supportDLTaste=0&mode=1&tr=manual&s=b20027137ff45664d413e650abff9d47",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a9f725b2f4fe0f4532dce104b972fa79&p=a6c78fdd375c88883dcedda81798366dc273fde41b6454a2d4ed5bb8c220549aebbb378fe62e612fe93dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=947b8987ecb064e654a7142221b0c28e&id=6ab4759f92ce7c01836a7301&taste=1&supportDLTaste=0&mode=1&tr=manual&s=44c0c02316b3063c46c10596030d2f3a"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2601",
+      "标准版本标识": "V:16.0.8.301:",
+      "来源版本": "ColorOS OPD2601_16.0.8.301(CN01)",
+      "网站版本": [
+        "OPD2601_16.0.8.301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e8f11023254b6a71c457f623bfe97bbf&p=a6c78fdd375388883cced8f9119b33369621f8e8426354f58def5bbb967c59c6e8b761daef7b6225e939d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a4fa762007ddc01813e0b11&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8fdf7c051ad94cefb2d6f3b02c1c7abb"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLW110",
+      "标准版本标识": "V:16.0.8.300:",
+      "来源版本": "PLW110_16.0.8.300(CN01)",
+      "网站版本": [
+        "PLW110_16.0.8.300(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=7e84b0255de81066664d55b09f02e0eb&p=a6c78fdd3753888a30ce8efd109f67369777a9e1496254f785b65abd912b5192bee960d9e17f392eef3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a43605d9e207b01827c6c82&taste=0&supportDLTaste=0&mode=1&tr=manual&s=46d4af60a3b9fef50b54bebe12e10c73"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLB110",
+      "标准版本标识": "V:16.0.9.400:",
+      "来源版本": "PLB110_16.0.9.400(CN01)",
+      "网站版本": [
+        "PLB110_16.0.9.400(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=0b56505d651a4ad1bc43bee6de0b10b6&p=a6c78fdd3752888a3bce8efa47cb6735c379a8b51f3754f683b600ea972f0293e8bd678eb37a3971be3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a5a018e9e207b01827c81f6&taste=1&supportDLTaste=0&mode=1&tr=manual&s=71f01d3a748124577647575593f885a2"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLL110",
+      "标准版本标识": "V:16.0.5.1001:",
+      "来源版本": "PLL110_16.0.5.1001(CN01)",
+      "网站版本": [
+        "PLL110_16.0.5.1001(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a238da77855189d81e06f57be426eb4d&p=a6c78fdd3753888b3bce8ead459c65319577aee54b6554f7d7ba00ea90210792bfed6789ee2e3273be6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a44da569e207b01827c6e18&taste=0&supportDLTaste=0&mode=1&tr=manual&s=80f518c72240268fcb0071da44ff0276"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMD110",
+      "标准版本标识": "V:16.0.8.301:",
+      "来源版本": "PMD110_16.0.8.301(CN01)",
+      "网站版本": [
+        "PMD110_16.0.8.301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=85882718af58b0e74e2475da37aaceb0&p=a6c78fdd3753888a30cedbfe109e3035c125a9e24e6154f686bd03bbc27b5190e3bc63d8e67c3227b43fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a4e2e74007ddc01813e08fa&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7ad32d6a0140ac4254f8a4fe9102dae3"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGT110",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "PGT110_16.0.5.701(CN01)",
+      "网站版本": [
+        "PGT110_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d8b4e0b1938cf39e3aa2d944e9d6ce3d&p=a6c78fdd3751888a3ace8caf439a63629676ffb04e3054ff82ed00bf927e04c7bbe930dce22c3673ba6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69e6c5a1007ddc01813da978&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0b7c25529e4cfeebb5097a14d4b4f753"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PHT110",
+      "标准版本标识": "V:16.0.3.510:",
+      "来源版本": "PHT110_16.0.3.510(CN01)",
+      "网站版本": [
+        "PHT110_16.0.3.510(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=1dfa6d37e12914d02e7ee4be2053293a&p=a6c78fdd3756888b3ecedaa645ca3164c222a9e64c6654f283b75bbf97200795bfed61d9e479302fbb39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d5f8f6007ddc01813d9452&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7fd932e8c206a915fb5b5024da103f18"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PJR110",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "PJR110_16.0.5.700(CN01)",
+      "网站版本": [
+        "PJR110_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=5bd829169ffba150db225f89b310805c&p=a6c78fdd3756888839cedaa6409f34369573fab2196654f485b85bbf957e5797eeea6289b17c352eb53fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69dcebcc9e207b01827c0bcd&taste=0&supportDLTaste=0&mode=1&tr=manual&s=55fc9419ccbd651bace822c280143c02"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLD110",
+      "标准版本标识": "V:16.0.5.1000:",
+      "来源版本": "PLD110_16.0.5.1000(CN01)",
+      "网站版本": [
+        "PLD110_16.0.5.1000(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e0a5d453d6caa53b072a5dd1cd436c70&p=a6c78fdd3752888b39ce8baa46cc3465c672a9b34f3354a484bb03eb907d009bbcba37dfb229622ebd6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a508bb59e207b01827c79fe&taste=1&supportDLTaste=0&mode=1&tr=manual&s=c0e0f6fe703f7f969b75735a27f7a345"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2501",
+      "标准版本标识": "V:16.0.5.1000:",
+      "来源版本": "OPD2501_16.0.5.1000(CN01)",
+      "网站版本": [
+        "OPD2501_16.0.5.1000(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=8e334442c0fcec8afdf83bc163690e1b&p=a6c78fdd3753888b3cce8cfa46ca67669f77f4e21c3054a2d6bb5ae9c27b57c0e2b86688e67c3472ef6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a446d9b9e207b01827c6d8e&taste=1&supportDLTaste=0&mode=1&tr=manual&s=930b5621afb0d3d8f430cab7fd2758d2"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3850",
+      "标准版本标识": "V:16.0.5.702:",
+      "来源版本": "RMX3850_UI RMX3850_16.0.5.702(CN01)",
+      "网站版本": [
+        "RMX3850_UI RMX3850_16.0.5.702(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=93ebab974e4d9f31452ceeb73b750096&p=a6c78fdd3751888b3fcedaac41cc626d9771acb0486754a68dbb5bea9e295094e2be63dfe77e3622b438d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69fd9042007ddc01813dbb96&taste=0&supportDLTaste=0&mode=1&tr=manual&s=84e09d995e0c7e554df1dbc714079120"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3946",
+      "标准版本标识": "V:16.0.2.429:",
+      "来源版本": "RMX3946_16.0.2.429(CN01)",
+      "网站版本": [
+        "RMX3946_16.0.2.429(CN01)",
+        "RMX3946_UI RMX3946_16.0.2.429(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=601e71b9c9c676b96d0433a5d61159df&p=a6c78fdd3751888b3acedcac40996062c678fee9486354fe87bb00e9902e0792bced61d9e37c3420be39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a06f2c69e207b01827c34ae&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c3154482a78872022bc54990a706bda8"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3946",
+      "标准版本标识": "V:16.0.5.720:",
+      "来源版本": "RMX3946_UI RMX3946_16.0.5.720(CN01)",
+      "网站版本": [
+        "RMX3946_UI RMX3946_16.0.5.720(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=c286d29b6f68feffcf9dff64ea4ee441&p=a6c78fdd375088883ecedfa743ca33639479f8b74d3354a184b75abb927e5595eab96189b4703725bb3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a3bc87b9e207b01827c6691&taste=0&supportDLTaste=0&mode=1&tr=manual&s=43f2f15126d0b1e4670fd6a1f8783d64"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5100",
+      "标准版本标识": "V:16.0.5.703:",
+      "来源版本": "RMX5100_UI RMX5100_16.0.5.703(CN01)",
+      "网站版本": [
+        "RMX5100_UI RMX5100_16.0.5.703(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=eae2e287bacbe0af5a460ce3a87cd845&p=a6c78fdd3751888839cedbac46c96032c423a9b74f6f54a487bf03b0c32f52c1e3bf36dfb57c3324e96fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a031d069e207b01827c30af&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6529d21404463c20cc5d44622bd51ec1"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5112",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "RMX5112_UI RMX5112_16.0.5.701(CN01)",
+      "网站版本": [
+        "RMX5112_16.0.5.701(CN01)",
+        "RMX5112_UI RMX5112_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=444971967dcecf97fe5787befbec5c60&p=a6c78fdd375088883bce8caa409960359622a9e0426e54f585ef03ea93205192e9b734dae62a6275bf6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a56ea379e207b01827c7f2b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=1dd19906edfbf93d600c3aadb1c8b27d"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3993",
+      "标准版本标识": "V:16.0.5.1210:",
+      "来源版本": "RMX3993_16.0.5.1210(CN01)",
+      "网站版本": [
+        "RMX3993_16.0.5.1210(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b5aaadff3949ca28d6f667415d24616f&p=a6c78fdd375d888b31ce8ffb10ca3236c673a8e24c6054f08cbb5aee97215596eeb865d3b179662ebd68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aa29aef76d168017ee7e7c4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b1eb220e15b79da83d9252e399ce31d4"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3992",
+      "标准版本标识": "V:16.0.5.1210:",
+      "来源版本": "RMX3992_16.0.5.1210(CN01)",
+      "网站版本": [
+        "RMX3992_16.0.5.1210(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=bacf1bbf5b9ebf3490873044c3090738&p=a6c78fdd375c888a30cedafb469760679677ffb54f3754f186ba03b8c57e5095b9eb64d9b57f3676bd68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a96879376d168017ee7d9a8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=724d094ce7c236b507800b1bb85cd678"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5050",
+      "标准版本标识": "V:16.0.5.1200:",
+      "来源版本": "RMX5050_16.0.5.1200(CN01)",
+      "网站版本": [
+        "RMX5050_16.0.5.1200(CN01)",
+        "RMX5050_UI RMX5050_16.0.5.1200(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=3af0ca72e389d56e5eb7c106e9cee118&p=a6c78fdd3752888831ced9ac4b9b62369321ffb71f6354f586ba5bb89f205690bced608ae4296471ec33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a8fb32892ce7c01836a49eb&taste=0&supportDLTaste=0&mode=1&tr=manual&s=160f010f12f6cf4bdad6c90234e3fedb"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5050",
+      "标准版本标识": "V:16.0.5.705:",
+      "来源版本": "RMX5050_UI RMX5050_16.0.5.705(CN01)",
+      "网站版本": [
+        "RMX5050_UI RMX5050_16.0.5.705(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a879e80e14f3f45505c85fd00f4fd733&p=a6c78fdd3751888b3cceddad119c3464c470fcb74f6754f3d0b65bbcc728009aebb6338de27a3721bc69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a1412b09e207b01827c4074&taste=0&supportDLTaste=0&mode=1&tr=manual&s=08ca89609f1fd97a8a43f7ee7c0e31c0"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5105",
+      "标准版本标识": "V:16.0.5.1210:",
+      "来源版本": "RMX5105_16.0.5.1210(CN01)",
+      "网站版本": [
+        "RMX5105_16.0.5.1210(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=174bd6f68e8c3de888a66fd7b32ca74d&p=a6c78fdd375d88883fce88a7459738679f72fde21f6554f3d6b803ba932c0497e2b66289e77a3672bf3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6aa11f9676d168017ee7e555&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ab34951fd902bf7f6a343595772b8864"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3843",
+      "标准版本标识": "V:16.0.2.400:",
+      "来源版本": "RMX3843_UI RMX3843_16.0.2.400(CN01)",
+      "网站版本": [
+        "RMX3843_16.0.2.400(CN01)",
+        "RMX3843_UI RMX3843_16.0.2.400(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=1ca794820d9a9c233bcf94b663d25fa7&p=a6c78fdd3757888b3acedfa811996367c675fee14e3754f783eb5ab89f2a0292e3b631d9e4783272e832d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69bbc9bb007ddc017e0417b5&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7c65aba3b7c1207c0a4e21b763f0bf20"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3841",
+      "标准版本标识": "V:16.0.2.400:",
+      "来源版本": "RMX3841_UI RMX3841_16.0.2.400(CN01)",
+      "网站版本": [
+        "RMX3841_16.0.2.400(CN01)",
+        "RMX3841_UI RMX3841_16.0.2.400(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=58cb1cf36885809c83267d8066d8317d&p=a6c78fdd3757888b3acedcac149c6266c271a9e34a6354a4d3ef5bba962851c3e2bc6a8de4293821b83fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69bbca18007ddc017e0417b6&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f0d0f17872aa2daeae922862ef61317e"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5002",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "RMX5002_UI RMX5002_16.0.5.700(CN01)",
+      "网站版本": [
+        "RMX5002_16.0.5.700(CN01)",
+        "RMX5002_UI RMX5002_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6c56d3066900135f56c0aa11cb366062&p=a6c78fdd3751888b3ccedfaa449e6460c221fae6436154f5d7be00b8c32853c7efb8348fb12d6627bb39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a0690c7007ddc01813dc626&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b032016a9062f579ee0175bcdc0c4d86"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5050",
+      "标准版本标识": "V:16.0.0.230:",
+      "来源版本": "RMX5050_UI RMX5050_16.0.0.230(CN01)",
+      "网站版本": [
+        "RMX5050_16.0.0.230(CN01)",
+        "RMX5050_UI RMX5050_16.0.0.230(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=34edac0a48ba85dfa9dd179b54eb2b92&p=a6c78fdd3754888b3bce89fe10cd646d9575a9e21e6e54f1d4eb5aeb962f02c1bcba30dbb17f6474bf38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=698094449e207b017baadb5e&taste=0&supportDLTaste=0&mode=1&tr=manual&s=731e9091eb6ac5c39130e37d0f4d0e1b"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5100",
+      "标准版本标识": "V:16.0.0.206:",
+      "来源版本": "RMX5100_UI RMX5100_16.0.0.206(CN01)",
+      "网站版本": [
+        "RMX5100_16.0.0.206(CN01)",
+        "RMX5100_UI RMX5100_16.0.0.206(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=722b4c41a238a8fdda2961541827ac25&p=a6c78fdd3754888838cedff9149c3432c275f9b51c6e54f5d4b75be99e7a55c4eabc6bd3b570382fee39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69ea03769e207b01827c1dca&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e7ea9ac7d90f9e8679d5651e210e5d56"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3888",
+      "标准版本标识": "V:16.0.0.220:",
+      "来源版本": "RMX3888_16.0.0.220(CN01)",
+      "网站版本": [
+        "RMX3888_16.0.0.220(CN01)",
+        "RMX3888_UI RMX3888_16.0.0.220(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d2f90930a619d227935e5e71d7463639&p=a6c78cdd365488883ece89ab409738649276ace64b3454a482bd00ee9f2954c0eaee638ae57d3176ee68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=692f918f007ddc017e036a5a&taste=0&supportDLTaste=0&s=d3cd31ca7301187e274f6b4a21099c9e"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2515",
+      "标准版本标识": "V:16.0.7.220:",
+      "来源版本": "ColorOS OPD2515_16.0.7.220(CN01)",
+      "网站版本": [
+        "OPD2515_16.0.7.220(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=98e37a0f0ef2e0283c175cdeb1389c77&p=a6c78fdd3750888b3bce8bae479832309676abe11b6154f7d6ba03ed902a5097b8be678ab32a6220e939d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a02c6359e207b01827c2fb9&taste=0&supportDLTaste=0&mode=1&tr=manual&s=95be0bb0796dc9d4a1df85f2321057a2"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2515",
+      "标准版本标识": "V:16.0.7.202:",
+      "来源版本": "ColorOS OPD2515_16.0.7.202(CN01)",
+      "网站版本": [
+        "OPD2515_16.0.7.202(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=530d476c453c77feb575f2588dac8b69&p=a6c78fdd375188883dce8ca811cd60669777fee74d3354f7d4ec5bb9c32f02c3b8b862dcb32c3173ee38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69f1e5109e207b01827c239d&taste=0&supportDLTaste=0&mode=1&s=0d1d9b005f0bc1a92955439cb3a97daf"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PJT110",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "ColorOS PJT110_16.0.3.500(CN01)",
+      "网站版本": [
+        "PJT110_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=ce72b996fc7243a11153cb949fd58f8a&p=a6c78fdd375788883cce89a617986760c124acb01b6554f684b800b99f7d53c7e2bc618aee703871ef69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=699e92b5007ddc017e03f1aa&taste=1&supportDLTaste=0&mode=1&s=6e9c30738125dc458ed80a4702a6d2e5"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKJ110",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "ColorOS PKJ110_16.0.5.701(CN01)",
+      "网站版本": [
+        "PKJ110_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=99197edb2bcfa4f3244a292a8329e05d&p=a6c78fdd3756888a3fcedafc459930649371a8e74d6f54f4d3bf5aed9f2f02c6ebed6b8eb57e3323ef33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69bd34c99e207b017bab17bf&taste=0&supportDLTaste=0&mode=1&s=4bcb2209909707635177c8a64becce1f"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLG110",
+      "标准版本标识": "V:16.0.5.702:",
+      "来源版本": "ColorOS PLG110_16.0.5.702(CN01)",
+      "网站版本": [
+        "PLG110_16.0.5.702(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d8997bd48c3b90dd6eb202c64dd5dba5&p=a6c78fdd375688883fcedfa6169c34309e74f9b41e3254a680e85abcc42a5491b9bc61d8e47b3922bd39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d775949e207b01827c0520&taste=0&supportDLTaste=0&mode=1&s=0fee6630702dafb0172c57fa245f5121"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLN110",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "PLN110_16.0.5.701(CN01)",
+      "网站版本": [
+        "PLN110_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=71c318d272939e4457a457210fa0097f&p=a6c78fdd3751888b3acedeaa419e33309126fcb31b6454a480ba00b8932f50c4bfb830d9e02d6375ee6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69ef45c79e207b01827c2194&taste=0&supportDLTaste=0&mode=1&tr=manual&s=da841c9c4bba006f61d5131649209636"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PMB110",
+      "标准版本标识": "V:16.0.8.300:",
+      "来源版本": "ColorOS PMB110_16.0.8.300(CN01)",
+      "网站版本": [
+        "PMB110_16.0.8.300(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f8285d54f61498e959ff3c7bf517e80f&p=a6c78fdd3753888a31ce8cad139a656dc523fde6426454a2d3ea03bcc52155c3ecbf318def7d6220bb3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a3a003f007ddc01813df61d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0eaaeb80ffe2bcbe6a4294a1c6a5942f",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f8285d54f61498e959ff3c7bf517e80f&p=a6c78fdd3753888a31ce8cad139a656dc523fde6426454a2d3ea03bcc52155c3ecbf318def7d6220bb3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a31f0b0007ddc01813df135&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c6c45319ea688034130393022e2e123d"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PMB110",
+      "标准版本标识": "V:16.0.7.202:",
+      "来源版本": "ColorOS PMB110_16.0.7.202(CN01)",
+      "网站版本": [
+        "PMB110_16.0.7.202(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=80069cb427759c81ee5e29ef21a215d1&p=a6c78fdd3750888b31ce89af45cc3661c276ffb04c3054ff80b95abdc22c03c1eeb933dce72a6520be32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a1cf621007ddc01813ddcca&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4167f42c460d236bc3f09d6e994a90d6",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=9484920cc5fda1784b805221108623f6&p=a6c78fdd3750888b31ce89af45cc3661c276ffb04c3054ff80b95abdc22c03c1eeb933dce72a6520be32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a17a9279e207b01827c46a1&taste=1&supportDLTaste=0&mode=1&tr=manual&s=a55b8f395c439448b3b657e96324b590",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=9484920cc5fda1784b805221108623f6&p=a6c78fdd3750888b31ce89af45cc3661c276ffb04c3054ff80b95abdc22c03c1eeb933dce72a6520be32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a16970d9e207b01827c4494&taste=1&supportDLTaste=0&mode=1&tr=manual&s=8d8f378402dcbaf606aef404f8f5aa3e"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PMB110",
+      "标准版本标识": "V:16.0.7.201:",
+      "来源版本": "ColorOS PMB110_16.0.7.201(CN01)",
+      "网站版本": [
+        "PMB110_16.0.7.201(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e842a3c377d9c4e7098c89a0023a8944&p=a6c78fdd375188883aced4ad469e6336c522a8e64c3454a382b75bbbc72f51c0e8bc63d9e12b652feb3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a043664007ddc01813dc3f2&taste=0&supportDLTaste=0&mode=1&tr=manual&s=65ef9b9d1024ab282dbdd551db287d8a"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PME110",
+      "标准版本标识": "V:16.0.7.211:",
+      "来源版本": "ColorOS PME110_16.0.7.211(CN01)",
+      "网站版本": [
+        "PME110_16.0.7.211(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=2e1caf635e25b1e8e43bd3c7cd830701&p=a6c78fdd3750888839ce8cfb17976266c426fbe21c6054f781bb5abc977e02c6bbb737d2e12a3324ec68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a169f6e007ddc01813dd66b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=986685df138c11f825bf1e0ba440f0fd"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PME110",
+      "标准版本标识": "V:16.0.7.202:",
+      "来源版本": "ColorOS PME110_16.0.7.202(CN01)",
+      "网站版本": [
+        "PME110_16.0.7.202(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=0ae579ffbe526928346ee5e6513fd8aa&p=a6c78fdd3751888b31ce8cfb4b9b37369671a9e6436754a680b900ecc42b5293efee65dae4713925b83ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69e35dd7007ddc01813da6ab&taste=0&supportDLTaste=0&mode=1&s=59bc879bf88c85ba6e1bee87e476df09"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3800",
+      "标准版本标识": "V:16.0.2.410:",
+      "来源版本": "Realme UI RMX3800_16.0.2.410(CN01)",
+      "网站版本": [
+        "RMX3800_16.0.2.410(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f3c95c50dd1e88537efa3766f2db11dd&p=a6c78cdd365788883bcedfaf409a316d9572fee64b3054fe80be5abcc57a54c3e9eb6788ef2c3223ec38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69676617007ddc017e03b7c8&taste=0&supportDLTaste=0&mode=1&s=37e4f394d443e32642eba1e631bd9e93"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3850",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "Realme UI RMX3850_16.0.5.701(CN01)",
+      "网站版本": [
+        "RMX3850_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=9b418cea96c67113f1fefcd52f1d8831&p=a6c78fdd3756888839ced9f9119f3935c673abb34c6354a385bc03eb947a0797e2b761d3ef7a3725bd3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d4bb25007ddc01813d9216&taste=0&supportDLTaste=0&mode=1&s=9439a5f1ebb800ec4b9fe7190675d25a"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3852",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "Realme UI RMX3852_16.0.5.701(CN01)",
+      "网站版本": [
+        "RMX3852_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=45a59482b9974039d358883568c9b008&p=a6c78fdd3756888839cedea64a9b3964c277fce81c6254a683b85becc52053c1ebb66adaef716325ba6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d4bb47007ddc01813d9217&taste=0&supportDLTaste=0&mode=1&s=bb1272e0212823b7b093a2030e052604"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5062",
+      "标准版本标识": "V:16.0.5.710:",
+      "来源版本": "Realme UI RMX5062_16.0.5.710(CN01)",
+      "网站版本": [
+        "RMX5062_16.0.5.710(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=0006111f591bbdd28bf1333d89a678eb&p=a6c78fdd375688883dceddfa45cb30669725fae54b6354fed1b75aeb902b0297e3b733deb47a3875bf6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69dc84fb9e207b01827c0ac8&taste=0&supportDLTaste=0&mode=1&s=1b78f73ba114b3a5bcbb5d3ed3b53bfc"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5100",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "Realme UI RMX5100_16.0.3.500(CN01)",
+      "网站版本": [
+        "RMX5100_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d8328ec85ce6fa5f6e15607c1489eaa8&p=a6c78fdd375788883ccedfaa459c30609422ace9436454a4d7be5bb1947a59c7eee936dae5293276b93dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ccc1139e207b01827bfa58&taste=0&supportDLTaste=0&mode=1&s=1e0de6098113111520fe65f528e536f9"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6688",
+      "标准版本标识": "V:16.0.2.401:",
+      "来源版本": "Realme UI RMX6688_16.0.2.401(CN01)",
+      "网站版本": [
+        "RMX6688_16.0.2.401(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=62b6aa59ca2394cc4c1ea19495bce91f&p=a6c78cdd3657888839cedcae169a3031c677a9e84d3054a184b75bee9e7957c4beea6a8aef7b6422bd38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=695f1adf9e207b017baaa815&taste=0&supportDLTaste=0&mode=1&s=98eb400f1fd4f385757a0b76fc686749"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6699",
+      "标准版本标识": "V:16.0.2.473:",
+      "来源版本": "Realme UI RMX6699_16.0.2.473(CN01)",
+      "网站版本": [
+        "RMX6699_16.0.2.473(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=1d1d2e659807d660500c8d07c0faef1b&p=a6c78cdd3657888839ce8fa643983736c622f8b7193754a6d0bc5be99720029bb9be638dee796175be3ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=697342899e207b017baac85c&taste=0&supportDLTaste=0&mode=1&s=75693e42fa478b48fcead3bfa91b722c"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX8899",
+      "标准版本标识": "V:16.0.5.753:",
+      "来源版本": "Realme UI RMX8899_16.0.5.753(CN01)",
+      "网站版本": [
+        "RMX8899_16.0.5.753(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e77b7d05dc21af142c5bba9a1d0a4dfa&p=a6c78fdd3756888b3eced4fb14c9626c9374aee6186354a5d7bd03eec520079bbeec66deb47c3823ba3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d75265007ddc01813d96cf&taste=0&supportDLTaste=0&mode=1&s=71d66186cd7f7ce12b746391ac2792f0"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PHU110",
+      "标准版本标识": "V:16.0.2.401:",
+      "来源版本": "PHU110_16.0.2.401(CN01)",
+      "网站版本": [
+        "PHU110_16.0.2.401(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=0703320429440469732fe8f97ba574f3&p=a6c78fdd3754888a3ccedfac16ce3560c578feb2493454a5d0eb5abd9f2e03c7eebe318ee47e372ebf6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69831d9c9e207b017baae001&taste=0&supportDLTaste=0&mode=1&tr=manual&s=38a9b5909e45eaa6011b8b66a65edaba",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=1125e7927a522946cbd1f4256158cf75&p=a6c78fdd3754888a3ccedfac16ce3560c578feb2493454a5d0eb5abd9f2e03c7eebe318ee47e372ebf6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69831d9c9e207b017baae001&taste=0&supportDLTaste=0&mode=1&tr=manual&s=bb9642585cf41834ab6f03098b6c1123"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PKG110",
+      "标准版本标识": "V:16.0.1.300:",
+      "来源版本": "ColorOS PKG110_16.0.1.300(CN01)",
+      "网站版本": [
+        "PKG110_16.0.1.300(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=43b4f5609cf9622e2520496fd26cdf77&p=a6c78cdd3654888b31cedfa714ca36319177f4e91c6e54a586bb5ae9917a5891e3ed658fb12e6426bb32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6932a3499e207b017baa6c3d&taste=1&supportDLTaste=0&s=5712023a54e5072f1041bb3ee70b47af"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2401",
+      "标准版本标识": "V:16.0.1.301:",
+      "来源版本": "ColorOS OPD2401_16.0.1.301(CN01)",
+      "网站版本": [
+        "OPD2401_16.0.1.301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=57ec0ab804537f9eac73dec3ebe8b62a&p=a6c78cdd365488883dced8fd4a9c34379022ffb2486254f783b65bbdc42b0490bbb9628db27e392ebc68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6939907b9e207b017baa73bd&taste=0&supportDLTaste=0&mode=1&s=7ea9be14a845f663ed0699e82e704bf9"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2510",
+      "标准版本标识": "V:16.0.5.711:",
+      "来源版本": "OPD2510_16.0.5.711(CN01)",
+      "网站版本": [
+        "OPD2510_16.0.5.711(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=4e6ac1fcbfcf3ee410f69d4de234e39c&p=a6c78fdd3750888838ced5a94ace326c9523a9e5193354f48de803eb902a0497b9eb308de37f3424b43cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a1ed2a79e207b01827c4d6a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f2d9f88055791e0a2cee3d921325bacf"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLM110",
+      "标准版本标识": "V:16.0.3.501:",
+      "来源版本": "PLM110_16.0.3.501(CN01)",
+      "网站版本": [
+        "PLM110_16.0.3.501(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6a23d4c1d8facb50172ed1ace5a73a80&p=a6c78fdd375488883fce8cfd40ce6563c176fbe94d6354a4d6ed00b19e2e5692edb764dfb47a6473ba6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=698333f49e207b017baae01d&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6c56369c3de8ad58e6bc088d9fe9e12a"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PFEM10",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "PFEM10_16.0.3.500(CN01)",
+      "网站版本": [
+        "PFEM10_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=987cf675a7b04621c13edd9c28508c01&p=a6c78fdd3754888b31ce8ffe409932359673f5e61c3054ffd4bb00ec9e2f03c7e9b96588ef7f3071bb3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69a57914007ddc017e03f8dc&taste=0&supportDLTaste=0&mode=1&tr=manual&s=99dbef1d6ae6bc3887a86c4bdaae6d08"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PFEM10",
+      "标准版本标识": "V:16.0.3.510:",
+      "来源版本": "PFEM10_16.0.3.510(CN01)",
+      "网站版本": [
+        "PFEM10_16.0.3.510(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=4af755f868004cc72dc70d13975f0629&p=a6c78fdd3756888b30ce8ff9469836649023a9e11b6454a4d7ea5bb0957b0591eae96bdbe3706422b832d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69dcaf47007ddc01813d9d0b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0a644e377054c0b35c93a9f3c656391d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKQ110",
+      "标准版本标识": "V:16.0.2.403:",
+      "来源版本": "PKQ110_16.0.2.403(CN01)",
+      "网站版本": [
+        "PKQ110_16.0.2.403(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=64ee4a650eca62ff24b35c7f50dcf0a9&p=a6c78cdd3657888830ce8ba710993361c576ffb3196354a3d1b900ec907900c7bfb661dee22b6622ec3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=696609bc9e207b017baab0ea&taste=0&supportDLTaste=0&mode=1&s=baf015c22780cddaa48af0025a05b0a3",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=64ee4a650eca62ff24b35c7f50dcf0a9&p=a6c78cdd3657888830ce8ba710993361c576ffb3196354a3d1b900ec907900c7bfb661dee22b6622ec3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6969f140007ddc017e03be87&taste=0&supportDLTaste=0&mode=1&s=7585bcfef0252409b055e772fd16a4ae"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKQ110",
+      "标准版本标识": "V:16.0.2.406:",
+      "来源版本": "PKQ110_16.0.2.406(CN01)",
+      "网站版本": [
+        "PKQ110_16.0.2.406(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=808d6031b3f167ddfb5e35cbd5adcc90&p=a6c78fdd375688883dcedcab4b9630319f26fcb5186454a68dec00ba927e5493ebbd308eb42a3473b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69c2006e007ddc017e041ed1&taste=1&supportDLTaste=0&mode=1&s=f6f446e9afa14da5a5defc0db118a61a",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=191c4c3c3dd4945aac51039d176d4cac&p=a6c78fdd375688883dcedcab4b9630319f26fcb5186454a68dec00ba927e5493ebbd308eb42a3473b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69e748269e207b01827c18ec&taste=0&supportDLTaste=0&mode=1&tr=manual&s=bbc40183e712a00af318e1b46ab6158f"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGU110",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "PGU110_16.0.5.700(CN01)",
+      "网站版本": [
+        "PGU110_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=290aa5aab3fc71a81a07f22d178aa7c9&p=a6c78fdd3751888b3ecedeab11c93663c626ace7436054ff87be5abc9f7e53c3efb836deb629322fec69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a16e3279e207b01827c4620&taste=0&supportDLTaste=0&mode=1&tr=manual&s=94444b8d54d721714ca6f52248c21a23",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=11092bb78247cb28bb2e8acaea253f32&p=a6c78fdd3751888b3ecedeab11c93663c626ace7436054ff87be5abc9f7e53c3efb836deb629322fec69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a16e3279e207b01827c4620&taste=0&supportDLTaste=0&mode=1&tr=manual&s=c37b4103f64cb0101f4665535399793f"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGU110",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "PGU110_16.0.3.500(CN01)",
+      "网站版本": [
+        "PGU110_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f893cb6792c7d5c9371546f980b4d311&p=a6c78fdd3757888831ce8bad45cc386d9124fde9483454a3d4ba5aea902a53c4b8be64d3b6713624b83dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ba7adb007ddc017e041557&taste=0&supportDLTaste=0&mode=1&s=161ce21f319a7e3faab15ef9c36cdb67"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGT110",
+      "标准版本标识": "V:16.0.2.401:",
+      "来源版本": "PGT110_16.0.2.401(CN01)",
+      "网站版本": [
+        "PGT110_16.0.2.401(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=660cb38ea4bf799ce89cfd209f780103&p=a6c78cdd3657888939cedcae179d65679526fce74e6454a686b65abac07b57c1e2b6368eb47b3123ec68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=697091899e207b017baac3ed&taste=0&supportDLTaste=0&mode=1&s=18edbf6f696925f3d214ea3e8e9c9bdc"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PGT110",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "PGT110_16.0.3.500(CN01)",
+      "网站版本": [
+        "PGT110_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f54d3502e3f597e7668052e8d68d4969&p=a6c78fdd3757888a3cced4fb4ac967669426a9e14c3754a687be03b09e205390efbd36d8b279372ebf3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69aa2d069e207b017baafbf8&taste=0&supportDLTaste=0&mode=1&s=3602a5e6cfc9907f66500e51f79e9a6d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKH110",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "PKH110_16.0.5.700(CN01)",
+      "网站版本": [
+        "PKH110_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a708a5d93f54f33edf77f30826b1672c&p=a6c78fdd3756888a3dce8ffd13963265c575f4e9426254fed1bc5ae9922f0394efee34ddee7b3571b96ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69c10f70007ddc017e041d36&taste=0&supportDLTaste=0&mode=1&s=c98144b0fe1207555a5a4181371782bd"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMA110",
+      "标准版本标识": "V:16.0.8.304:",
+      "来源版本": "PMA110_16.0.8.304(CN01)",
+      "网站版本": [
+        "PMA110_16.0.8.304(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=2f742c8da4d85ba6d1891bdfb91d2ca1&p=a6c78fdd3750888938ced5a747c932309470aeb24c6354a5d3ed5ab9957a5493edbb6289e27e3076e969d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a1bcd8d007ddc01813ddc4d&taste=1&supportDLTaste=0&mode=1&tr=manual&s=0431e91b0a9212949a3c149beb1996fe"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKC110",
+      "标准版本标识": "V:16.0.3.502:",
+      "来源版本": "PKC110_16.0.3.502(CN01)",
+      "网站版本": [
+        "PKC110_16.0.3.502(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=76f2de2ba02956000a3aec93f9e7a64b&p=a6c78fdd3754888831ced8fa409935609e22a9b3486654a68cea5bb8952e51c3e2be66dbe3713726b93ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a5730d9e207b017baaf60c&taste=0&supportDLTaste=0&mode=1&s=cb775f29a63c36aa39c1b8cade71ae2e"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKC110",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "PKC110_16.0.5.700(CN01)",
+      "网站版本": [
+        "PKC110_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=0faa41d57d619f2130ea150a3663c131&p=a6c78fdd3756888a3ccedbae17ce38629273abb24c3254f48cb65bbc97285991bcbf61dde22c3026be6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69df072e9e207b01827c0e19&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f700d0e8bf186528ed23346839b03901",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=0faa41d57d619f2130ea150a3663c131&p=a6c78fdd3756888a3ccedbae17ce38629273abb24c3254f48cb65bbc97285991bcbf61dde22c3026be6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69df072e9e207b01827c0e19&taste=0&supportDLTaste=0&mode=1&s=1a37c39767cc4ef1cc9db4418fb312c7"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMA110",
+      "标准版本标识": "V:16.0.7.205:",
+      "来源版本": "PMA110_16.0.7.205(CN01)",
+      "网站版本": [
+        "PMA110_16.0.7.205(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=7331a196d8c60baad53e03e939352cce&p=a6c78fdd375188883eced9f9479b36679276f4e84a6254a3d4ed5bb0c57d569ae2ee61dab4716627ec38d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69f95d5f007ddc01813db6a2&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6d4e54ed108200448cb50ca4596b5445"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLB110",
+      "标准版本标识": "V:16.0.7.200:",
+      "来源版本": "PLB110_16.0.7.200(CN01)",
+      "网站版本": [
+        "PLB110_16.0.7.200(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=23a224d1ee756f5bc53e47d467835317&p=a6c78fdd3750888a3fced9f9449a3463c672fde9196e54f5d3ec00edc22e5794eabd618de07a3527ba3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a1fe4169e207b01827c4e30&taste=0&supportDLTaste=0&mode=1&tr=manual&s=fa1621258bf997c0b25f99145776fe69",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e478fcea5db6491d1410cf1abc898ae6&p=a6c78fdd3750888a3fced9f9449a3463c672fde9196e54f5d3ec00edc22e5794eabd618de07a3527ba3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a1fe4169e207b01827c4e30&taste=0&supportDLTaste=0&mode=1&tr=manual&s=1835261df1fca555dbf714422737d7c1",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=23a224d1ee756f5bc53e47d467835317&p=a6c78fdd3750888a3fced9f9449a3463c672fde9196e54f5d3ec00edc22e5794eabd618de07a3527ba3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a1817d4007ddc01813dd95e&taste=1&supportDLTaste=0&mode=1&tr=manual&s=962fca633fa40e90956dad1d7d55647e",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=23a224d1ee756f5bc53e47d467835317&p=a6c78fdd3750888a3fced9f9449a3463c672fde9196e54f5d3ec00edc22e5794eabd618de07a3527ba3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a0ee7f29e207b01827c3c40&taste=1&supportDLTaste=0&mode=1&tr=manual&s=3b0dd201370ac2704f042304a3d7d0c1"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLB110",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "PLB110_16.0.5.701(CN01)",
+      "网站版本": [
+        "PLB110_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a3d3a4809b9173c1d861565fe99b379f&p=a6c78fdd3756888a3fced4fa40cc62319225f4e7186754a18db75bbbc77e03c7e3bf62ddb27a6124ba3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d476839e207b01827bffb8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=257f486dc8dfd2ff0125690a965d4cc7",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a3d3a4809b9173c1d861565fe99b379f&p=a6c78fdd3756888a3fced4fa40cc62319225f4e7186754a18db75bbbc77e03c7e3bf62ddb27a6124ba3bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d476839e207b01827bffb8&taste=0&supportDLTaste=0&mode=1&s=e5af2418fbb4bc1478e324f83f6425f5"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLB110",
+      "标准版本标识": "V:16.0.3.502:",
+      "来源版本": "PLB110_16.0.3.502(CN01)",
+      "网站版本": [
+        "PLB110_16.0.3.502(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=215effcd7a6d795dd62b15da9619b777&p=a6c78fdd375488883fced8fd139a37679470fae5423454f3d3b603bc902f5297bbb96ad2e27c6227ee32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a28554007ddc017e03f5a8&taste=0&supportDLTaste=0&mode=1&s=22a42fe8e1e7c0f746ffacddefdf007d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKJ110",
+      "标准版本标识": "V:16.0.5.702:",
+      "来源版本": "PKJ110_16.0.5.702(CN01)",
+      "网站版本": [
+        "PKJ110_16.0.5.702(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=ad1cd6c2cddfe1198ea5e5de0e45ec73&p=a6c78fdd3751888b39cedaaa459f31319774acb34a3054f387bc5aba9e2c03c7eaea30ddb47f3627bd6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69fc83709e207b01827c287b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0e785204f7968829626110e14c77c6ef"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKT110",
+      "标准版本标识": "V:16.0.7.200:",
+      "来源版本": "PKT110_16.0.7.200(CN01)",
+      "网站版本": [
+        "PKT110_16.0.7.200(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=43ec30f069ccf93682fddd5637e473eb&p=a6c78fdd3750888a3fce8efc409b6332c672f5b71e6654f48deb5bb1c4215595efee3388b5786322ec3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a01cfb7007ddc01813dc07c&taste=1&supportDLTaste=0&mode=1&tr=manual&s=296edd2e100a7b35778d3636322e070d",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=815df346429777c756be676bc3176ef8&p=a6c78fdd3750888a3fce8efc409b6332c672f5b71e6654f48deb5bb1c4215595efee3388b5786322ec3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a1a4a93007ddc01813ddc34&taste=0&supportDLTaste=0&mode=1&tr=manual&s=8ce5de8b033a75e2f207cb11237dd9e6",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=43ec30f069ccf93682fddd5637e473eb&p=a6c78fdd3750888a3fce8efc409b6332c672f5b71e6654f48deb5bb1c4215595efee3388b5786322ec3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a179590007ddc01813dd82e&taste=1&supportDLTaste=0&mode=1&tr=manual&s=bfe7975f509443d6df0f19718ee5bc74",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=43ec30f069ccf93682fddd5637e473eb&p=a6c78fdd3750888a3fce8efc409b6332c672f5b71e6654f48deb5bb1c4215595efee3388b5786322ec3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a0eb36e9e207b01827c3b25&taste=1&supportDLTaste=0&mode=1&tr=manual&s=c2bfc61bf9e4a07abfbfbc8687ed1045"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKT110",
+      "标准版本标识": "V:16.0.3.501:",
+      "来源版本": "PKT110_16.0.3.501(CN01)",
+      "网站版本": [
+        "PKT110_16.0.3.501(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=81d5e239163835d865c2fdb91e7ab878&p=a6c78fdd3754888b3cce8cad179633359f77f5e34d6354a185ec5ab99f7c5592e3eb62d2ee7f6571ef6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69774b7c007ddc017e03cf53&taste=0&supportDLTaste=0&mode=1&s=6e441ab40a442c59a808e540dec6e482",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=81d5e239163835d865c2fdb91e7ab878&p=a6c78fdd3754888b3cce8cad179633359f77f5e34d6354a185ec5ab99f7c5592e3eb62d2ee7f6571ef6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6979fcdc007ddc017e03d4b6&taste=0&supportDLTaste=0&mode=1&s=13a74e95a27ab80f5bc804aa3cdc8367"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKT110",
+      "标准版本标识": "V:16.0.1.301:",
+      "来源版本": "PKT110_16.0.1.301(CN01)",
+      "网站版本": [
+        "PKT110_16.0.1.301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=dc457062c6bd462fa39bed20e65bd314&p=a6c78cdd3654888b39ced9af11cd60619522fbb71e6254f485ef00eb91200394e8b9318db12e3124bf3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69315bf09e207b017baa69b5&taste=0&supportDLTaste=0&s=d1bb3228afdc75a9d13e7054fad90672"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKJ110",
+      "标准版本标识": "V:16.0.3.502:",
+      "来源版本": "PKJ110_16.0.3.502(CN01)",
+      "网站版本": [
+        "PKJ110_16.0.3.502(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=35f1cab6dbf9093ba02e4f7df0793ca6&p=a6c78fdd375488883aced9fe1196326d9474a9e2486554f485ba5be9c52e5897e2b961dbb37f3976ba6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a162c5007ddc017e03f478&taste=0&supportDLTaste=0&mode=1&s=ab8da429466181bd0c323e7ec43fadc8"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLG110",
+      "标准版本标识": "V:16.0.1.301:",
+      "来源版本": "PLG110_16.0.1.301(CN01)",
+      "网站版本": [
+        "PLG110_16.0.1.301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=effee2e684576c312ce84b3fd69a3a13&p=a6c78cdd3654888b31ce88fa46ca63329573a9b7196354ff82b85aee977a5492eebb618fb22c6527eb69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=691fc44a007ddc017e778557&taste=0&supportDLTaste=0&s=4b5b0a68a258b5f253b4de632e822b6d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLG110",
+      "标准版本标识": "V:16.0.3.504:",
+      "来源版本": "PLG110_16.0.3.504(CN01)",
+      "网站版本": [
+        "PLG110_16.0.3.504(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=46ffda2dcd397ec38d07e691481b1427&p=a6c78fdd3754888838cedea6409e6765c379a8e2186f54f783b65ae99f7959c3e3b86188b3296525bc33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6979d39f007ddc017e03d3f7&taste=0&supportDLTaste=0&mode=1&s=3ec6a9ba590160817bfec5a66328e54d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLG110",
+      "标准版本标识": "V:16.0.0.223:",
+      "来源版本": "PLG110_16.0.0.223(CN01)",
+      "网站版本": [
+        "PLG110_16.0.0.223(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=4c210638a9989f9b640f65153a087f6c&p=a6c78cdd3654888a3eced9fe419865319779fce34f3554f2d1b603ea927e509abcee348db5713622be3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69144c639e207b017bdeb3a8&taste=0&supportDLTaste=0&s=4dd008c5492f1b7f194ab5c57b1e3418"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLJ110",
+      "标准版本标识": "V:16.0.1.305:",
+      "来源版本": "PLJ110_16.0.1.305(CN01)",
+      "网站版本": [
+        "PLJ110_16.0.1.305(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=467c1c55fdba3026f0c6c3dc96454cbc&p=a6c78cdd3654888839cedfaf139e6461c323f5e94b3354a384bb03bfc02907c4bceb36dde02d6325b83bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69290fef9e207b017bded248&taste=0&supportDLTaste=0&s=9d5b1f4edb4907a6e2400f9db84d5c55"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLJ110",
+      "标准版本标识": "V:16.0.0.223:",
+      "来源版本": "PLJ110_16.0.0.223(CN01)",
+      "网站版本": [
+        "PLJ110_16.0.0.223(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6b69b7c623043882a294d573b4fa5684&p=a6c78cdd3654888a3ecedba8169965309377a9b3196654a6d1eb00eb942a589ab9b63089ee2c3972ee3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6913e9e4007ddc017e7771f9&taste=0&supportDLTaste=0&s=2fecea8daa36560cc204f825defacdec"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLJ110",
+      "标准版本标识": "V:16.0.1.301:",
+      "来源版本": "PLJ110_16.0.1.301(CN01)",
+      "网站版本": [
+        "PLJ110_16.0.1.301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=1d8d5eed1b70a2f2d4e2ada9eabb6141&p=a6c78cdd3654888b3bce8efc419837369171a9e9186754a485ea03bd932f0494b9ec3188b179342fe933d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69203daa9e207b017bdec5f2&taste=0&supportDLTaste=0&s=830dd295f79eb4c28ed1872f6213713b"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2405",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "OPD2405_16.0.5.700(CN01)",
+      "网站版本": [
+        "OPD2405_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=df6eb5297d99602afa6bed60a52ad751&p=a6c78fdd3756888b31ced4af179c316d9378fce2486254ffd0bb5bbcc22c0794efbf338dee2d3325e83bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ba49e89e207b017bab11b6&taste=1&supportDLTaste=0&mode=1&s=13887d7c9b52fc862c3196ba3096e040"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2501",
+      "标准版本标识": "V:16.0.5.703:",
+      "来源版本": "OPD2501_16.0.5.703(CN01)",
+      "网站版本": [
+        "OPD2501_16.0.5.703(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=95850dbd9c9edc8c0b897766624286a6&p=a6c78fdd3751888b3fce88fa449c31379625ace7186254f181b95abb922d079bb9ea34d9b2796273e83cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ec81649e207b01827c2097&taste=0&supportDLTaste=0&mode=1&s=54d5baa6758549a94250105739dd8311"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2417",
+      "标准版本标识": "V:16.0.3.501:",
+      "来源版本": "OPD2417_16.0.3.501(CN01)",
+      "网站版本": [
+        "OPD2417_16.0.3.501(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a00f611432c3a45605a7dd54dedda4b2&p=a6c78fdd375788883bce8cae13cb39359075feb44e6e54f087b95be995205393b9b833d9e32d6373b539d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=699a7caa007ddc017e03ef95&taste=0&supportDLTaste=0&mode=1&s=62c667960118e88c23f9705738fcf209"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PHU110",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "PHU110_16.0.5.700(CN01)",
+      "网站版本": [
+        "PHU110_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=9a10a7b151272356f3a8dc0edbbbe6bf&p=a6c78fdd375688883ace8bae149863659174fbb34d6254ff8db803ecc77d5493bbba608ee17b6676bf32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69c0fca8007ddc017e041cdf&taste=1&supportDLTaste=0&mode=1&s=2985af85cd0edd00a3d23c207f5b3881",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=8cf85782de9dc5ca4b4ad40c0cd81fcb&p=a6c78fdd375688883ace8bae149863659174fbb34d6254ff8db803ecc77d5493bbba608ee17b6676bf32d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69e221c19e207b01827c1449&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4983b4d36de94e8b5c5e7e08b21331ef"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKK110",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "PKK110_16.0.3.500(CN01)",
+      "网站版本": [
+        "PKK110_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=8d254cd9d220024d4a23d4adb548125f&p=a6c78fdd3754888831ce8ea7179c3864c275ace2196654f68cb95bea922153c0bbea36dee67c3221ee33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69b153579e207b017bab0670&taste=0&supportDLTaste=0&mode=1&tr=manual&s=12bdcdb1fe3e92197cf62a5dc6a20c77"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2506",
+      "标准版本标识": "V:16.0.3.501:",
+      "来源版本": "OPD2506_16.0.3.501(CN01)",
+      "网站版本": [
+        "OPD2506_16.0.3.501(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=ea9c11c6413a8cfd4b42334471400cf9&p=a6c78fdd3754888a3ecedefd419832609674acb31e3354a686b800bfc3285291eeee6ad2b27a6173be3ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69684c039e207b017baab588&taste=0&supportDLTaste=0&mode=1&s=60a260b0241e366e76f414072bb7ba30"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2506",
+      "标准版本标识": "V:16.0.2.401:",
+      "来源版本": "OPD2506_16.0.2.401(CN01)",
+      "网站版本": [
+        "OPD2506_16.0.2.401(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=321123e90ea92d741438b05dd719277e&p=a6c78cdd3657888a3bce8bfb10993661c526fae51b6454a48dec03bec42f0590bce9318fe47a662eb538d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=693a431e9e207b017baa7414&taste=0&supportDLTaste=0&s=b0896b4c427efae0ebc0c2d803f40848"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "OPD2506",
+      "标准版本标识": "V:16.0.1.301:",
+      "来源版本": "OPD2506_16.0.1.301(CN01)",
+      "网站版本": [
+        "OPD2506_16.0.1.301(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=206db0cea1b2c69a14e5a0b1d5555a57&p=a6c78cdd3654888b38ce88fe4b9c3465c375f5b74d6454a4d3be00eb977d539be8bf6289ef713875be33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=691d7783007ddc017e778186&taste=0&supportDLTaste=0&s=00b763b3375d784f4b4fb903bed1f2f3"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKZ110",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "PKZ110_16.0.3.500(CN01)",
+      "网站版本": [
+        "PKZ110_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=251c19a523ce5539065336ba8c28d4df&p=a6c78fdd3754888b3bcedefc43cb36639572a8b4196e54fe85ef00ea932a0491e8b9378fee7a652ebd3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6979dcff9e207b017baad0ab&taste=0&supportDLTaste=0&mode=1&s=34aaf8965d250d7353cc3269081ac25d",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=251c19a523ce5539065336ba8c28d4df&p=a6c78fdd3754888b3bcedefc43cb36639572a8b4196e54fe85ef00ea932a0491e8b9378fee7a652ebd3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6980a0139e207b017baadb8d&taste=0&supportDLTaste=0&mode=1&s=3158903f252a98abf64db96916510be0"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLW110",
+      "标准版本标识": "V:16.0.7.200:",
+      "来源版本": "PLW110_16.0.7.200(CN01)",
+      "网站版本": [
+        "PLW110_16.0.7.200(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=3fe3a073f3a7a9bf6c6ee65625448d50&p=a6c78fdd3750888b38cedcfa139764679577ffe1433254fe81ec03b0c72a5191e8bd64deb37a3327bc68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a1fa7399e207b01827c4ddf&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ba9bcc390004a5b8081c245576439be2",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=2d85ad3c5cc75f14e021fd73b8a3dcca&p=a6c78fdd3750888b38cedcfa139764679577ffe1433254fe81ec03b0c72a5191e8bd64deb37a3327bc68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a1fa7399e207b01827c4ddf&taste=0&supportDLTaste=0&mode=1&tr=manual&s=d3612e16a346d34d1bae3d0da0631e60"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLW110",
+      "标准版本标识": "V:16.0.5.705:",
+      "来源版本": "PLW110_16.0.5.705(CN01)",
+      "网站版本": [
+        "PLW110_16.0.5.705(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=49945a0c7aab7c3284989ed56b2f4cc8&p=a6c78fdd3751888838ced4af139d316d9f71fee0186654f283ba03bcc57e5995b9bd6489e07d3923ee3ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ff16769e207b01827c2c37&taste=1&supportDLTaste=0&mode=1&tr=manual&s=a8ee6c7df4147c21087c13164fb53296"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLW110",
+      "标准版本标识": "V:16.0.5.704:",
+      "来源版本": "PLW110_16.0.5.704(CN01)",
+      "网站版本": [
+        "PLW110_16.0.5.704(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6d51704581c8a475f5444352bbeca861&p=a6c78fdd375688883cce89f9469d63629371a9e44f6754f181b803b0c42e03c7eeb862dcb37c362fef68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69c74dc29e207b017bab23ac&taste=1&supportDLTaste=0&mode=1&s=f6e11990d6a4cffaaac3ffe4ae575330",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=6d51704581c8a475f5444352bbeca861&p=a6c78fdd375688883cce89f9469d63629371a9e44f6754f181b803b0c42e03c7eeb862dcb37c362fef68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69dcde5f007ddc01813d9d9a&taste=0&supportDLTaste=0&mode=1&s=9673056a4d6c2b0cd4386b1d0e0c2edf"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMD110",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "PMD110_16.0.5.701(CN01)",
+      "网站版本": [
+        "PMD110_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=52f9f92e807c0bfa357a1761a5658dd3&p=a6c78fdd3756888b39ce89fa10cd39629270ace81c6354f58db65bee97295094efea63dee37a6376b933d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ccf1119e207b01827bfb09&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e8b026439051f9ce0499288a9d1de6d0",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=52f9f92e807c0bfa357a1761a5658dd3&p=a6c78fdd3756888b39ce89fa10cd39629270ace81c6354f58db65bee97295094efea63dee37a6376b933d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ccf1119e207b01827bfb09&taste=0&supportDLTaste=0&mode=1&s=85ab34952fa18217b051200610656553"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3992",
+      "标准版本标识": "V:16.0.2.410:",
+      "来源版本": "RMX3992_UI RMX3992_16.0.2.410(CN01)",
+      "网站版本": [
+        "RMX3992_UI RMX3992_16.0.2.410(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=2c58dd818d40005ed0b5c263d613e838&p=a6c78fdd3756888a30ce8bfa4ace38649e77f9e6196054f4d4b75bbe9e7a02c3beb6608eb22c3925e932d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ba86e9007ddc017e04155d&taste=0&supportDLTaste=0&mode=1&s=853a588a623445cd1b0725d7a784ce54"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3993",
+      "标准版本标识": "V:16.0.2.410:",
+      "来源版本": "RMX3993_UI RMX3993_16.0.2.410(CN01)",
+      "网站版本": [
+        "RMX3993_UI RMX3993_16.0.2.410(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=9b4c8562f4ff1604424e29c4dfa2c533&p=a6c78fdd3756888a3bceddaf10ca33309772aee4423254a1d4bc5bbe917a0590bfbf368db27d3675ba6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ba8b5e9e207b017bab122c&taste=0&supportDLTaste=0&mode=1&s=5f561058b488ef52f46a31b3bfe90004"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5002",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "RMX5002_UI RMX5002_16.0.3.500(CN01)",
+      "网站版本": [
+        "RMX5002_UI RMX5002_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=429a3e076e50138949f8d809d809e5fb&p=a6c78fdd3756888b3fce8ef94bcd38319578a9b54f3754a68ce85bb8927e0092ebba64d9e77c6575e96ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69cf286e9e207b01827bfd35&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cd1c39a91ea4b176a1488d1108157b7f"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5002",
+      "标准版本标识": "V:16.0.0.204:",
+      "来源版本": "RMX5002_UI RMX5002_16.0.0.204(CN01)",
+      "网站版本": [
+        "RMX5002_UI RMX5002_16.0.0.204(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=de078c129d88c3009fa1dd5f71e8d20e&p=a6c78fdd3757888a3dcedfa746cd37309022f8e21f6054a48cba00b9927a5195e3ba30dbb37b3825e83dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=698400039e207b017baae114&taste=0&supportDLTaste=0&mode=1&s=62683bd03b39481f19f5d7778b90a784"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5075",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "RMX5075_UI RMX5075_16.0.5.701(CN01)",
+      "网站版本": [
+        "RMX5075_UI RMX5075_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=ab2ee0eb3f2814e83315623c64e3e714&p=a6c78fdd3756888838cedafa41cd3537c272afe1186554a3d1ef5aed952b03c1e8ba62dde17c3120b569d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d772f7007ddc01813d9704&taste=0&supportDLTaste=0&mode=1&tr=manual&s=83cae2f4323bcdecb24db4c73c4eaa36"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5075",
+      "标准版本标识": "V:16.0.3.502:",
+      "来源版本": "RMX5075_UI RMX5075_16.0.3.502(CN01)",
+      "网站版本": [
+        "RMX5075_UI RMX5075_16.0.3.502(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=3348d942e470191a3dcad3203c838278&p=a6c78fdd3754888830ced9ab40c93263c174ffb24e3354f3d3bc5ab9c020509bbbb937dce07e3373b538d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a590d8007ddc017e03f90b&taste=0&supportDLTaste=0&mode=1&s=c372fe8a28dcd5794a0ef0c5e814509f"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3989",
+      "标准版本标识": "V:16.0.2.402:",
+      "来源版本": "RMX3989_UI RMX3989_16.0.2.402(CN01)",
+      "网站版本": [
+        "RMX3989_UI RMX3989_16.0.2.402(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=97807e676a1b7a58591bc3c57f94151b&p=a6c78fdd375688883dcedffd419867329e23afb74e6454a6d0e803bdc32e5194e9b66bd2e5703875bb6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d4d9f29e207b01827c0075&taste=0&supportDLTaste=0&mode=1&tr=manual&s=5989c27ab38c0143e8241425903dbc57"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3989",
+      "标准版本标识": "V:16.0.2.400:",
+      "来源版本": "RMX3989_UI RMX3989_16.0.2.400(CN01)",
+      "网站版本": [
+        "RMX3989_UI RMX3989_16.0.2.400(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=5714a6790226f43ec14792284ad6a144&p=a6c78fdd3754888831ce8bf945963437c422fbe71b6054f283b95bb0c77a5591b9bf6a8eb5786222ee6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a5563e9e207b017baaf511&taste=0&supportDLTaste=0&mode=1&s=10ffd4558cc4cca8915f3ec4159b207d"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3920",
+      "标准版本标识": "V:16.0.2.400:",
+      "来源版本": "RMX3920_UI RMX3920_16.0.2.400(CN01)",
+      "网站版本": [
+        "RMX3920_UI RMX3920_16.0.2.400(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=889c66adff51afc9b608c98d4c6da0e6&p=a6c78fdd3754888831ced9ac139a37629273fbb71b6054a580bd5bbe962a51c7edec608ab529342eb932d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a5587d9e207b017baaf549&taste=0&supportDLTaste=0&mode=1&s=bca5e25224fd7ccad198d37d117df68a"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5105",
+      "标准版本标识": "V:16.0.5.710:",
+      "来源版本": "RMX5105_UI RMX5105_16.0.5.710(CN01)",
+      "网站版本": [
+        "RMX5105_UI RMX5105_16.0.5.710(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a86c609036cffc5e90683ad346726611&p=a6c78fdd3751888a3bce88fc45cb3963c379ffe11b6254f6d4e800bfc07c589beabb61d3e5783827b439d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69df3e94007ddc01813da0cd&taste=0&supportDLTaste=0&mode=1&tr=manual&s=790cd2959db685a71542bbc0368d7471"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5055",
+      "标准版本标识": "V:16.0.5.730:",
+      "来源版本": "RMX5055_UI RMX5055_16.0.5.730(CN01)",
+      "网站版本": [
+        "RMX5055_UI RMX5055_16.0.5.730(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=cb41021512cf195ed49e32c0dbcd4cfb&p=a6c78fdd3750888b38ced5f94acd676cc626ace84d3054f284ba5abb912a53c3ecea6a8ae37f6274ec33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6a0eaf989e207b01827c3b20&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cd1cd5599cbb794da0c96a018dc57a3d"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5105",
+      "标准版本标识": "V:16.0.3.510:",
+      "来源版本": "RMX5105_UI RMX5105_16.0.3.510(CN01)",
+      "网站版本": [
+        "RMX5105_UI RMX5105_16.0.3.510(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=7af2526d9489a114d572b45753b85e12&p=a6c78fdd3754888830cedffb14cd35669271f8b01f6f54f4d7ed5abd902a589bedb6378def2e3574ec33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a551e69e207b017baaf504&taste=0&supportDLTaste=0&mode=1&s=1ce7344b2ea05ce8d68c524a515721da",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=7af2526d9489a114d572b45753b85e12&p=a6c78fdd3754888830cedffb14cd35669271f8b01f6f54f4d7ed5abd902a589bedb6378def2e3574ec33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a7e3b59e207b017baaf8da&taste=0&supportDLTaste=0&mode=1&s=9c9fdcb1294531ae82dde2a6380fcaa0"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5055",
+      "标准版本标识": "V:16.0.5.720:",
+      "来源版本": "RMX5055_UI RMX5055_16.0.5.720(CN01)",
+      "网站版本": [
+        "RMX5055_UI RMX5055_16.0.5.720(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=73acf883f0f4005c3bb1afa9ecebe621&p=a6c78fdd3751888b3aced5fa4acb64319f71f8e4496e54f7d3b803b095795693e9eb3788ee7c642fb53fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69e89413007ddc01813dadeb&taste=0&supportDLTaste=0&mode=1&tr=manual&s=d6ab3ea9b7e5c380d19cd814ab7e9071"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5055",
+      "标准版本标识": "V:16.0.3.510:",
+      "来源版本": "RMX5055_UI RMX5055_16.0.3.510(CN01)",
+      "网站版本": [
+        "RMX5055_UI RMX5055_16.0.3.510(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=673f71aec788053ca09229582baff362&p=a6c78fdd3754888830ce8ef9459732369374fce91e6e54a28dbd5bbf9479549bbfed61d9e22b3420be39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a298d99e207b017baaf2d6&taste=0&supportDLTaste=0&mode=1&s=0b7d90dd1d3181caa13c69eadeeea977"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3850",
+      "标准版本标识": "V:16.0.3.500:",
+      "来源版本": "RMX3850_UI RMX3850_16.0.3.500(CN01)",
+      "网站版本": [
+        "RMX3850_UI RMX3850_16.0.3.500(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=be9c657ac79662fed8a5ca66dbc233d9&p=a6c78fdd3754888838cedcaa479639329776fab54b6454a682ef03ebc529539aedbc60dae12e6327bc3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a7ec89007ddc017e03fbfd&taste=0&supportDLTaste=0&mode=1&s=83e2afc87c38d0d615e49b22e8411027",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=be9c657ac79662fed8a5ca66dbc233d9&p=a6c78fdd3754888838cedcaa479639329776fab54b6454a682ef03ebc529539aedbc60dae12e6327bc3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69aead6a007ddc017e04048a&taste=0&supportDLTaste=0&mode=1&s=39341657fedf539bea8792dcabf3291f"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3850",
+      "标准版本标识": "V:16.0.2.499:",
+      "来源版本": "RMX3850_UI RMX3850_16.0.2.499(CN01)",
+      "网站版本": [
+        "RMX3850_UI RMX3850_16.0.2.499(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=3bc642ddf0e340281269d3363b9e62ec&p=a6c78cdd3657888939cedcab479f37369075fae4496154a487ec5beec4215094ecb963dfe62b6623ef33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6977312e007ddc017e03cef2&taste=0&supportDLTaste=0&mode=1&s=d7fe52727a24065059e1b84f1732a05f"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5071",
+      "标准版本标识": "V:16.0.3.502:",
+      "来源版本": "RMX5071_UI RMX5071_16.0.3.502(CN01)",
+      "网站版本": [
+        "RMX5071_UI RMX5071_16.0.3.502(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=8f38882d0e118753430bebb9b728632a&p=a6c78fdd3754888830ced4ac11cd65649021fce71c3054f787ec03ee902a00c6bfbf6688e27e3324ec69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a2b437007ddc017e03f660&taste=0&supportDLTaste=0&mode=1&s=cb2fb10aff9aa5c4a491f3856c345d8f",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=8f38882d0e118753430bebb9b728632a&p=a6c78fdd3754888830ced4ac11cd65649021fce71c3054f787ec03ee902a00c6bfbf6688e27e3324ec69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a590d8007ddc017e03f90c&taste=0&supportDLTaste=0&mode=1&s=45d0aedf02d971cc7f815e8ff8ee31b9"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5071",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "RMX5071_UI RMX5071_16.0.5.701(CN01)",
+      "网站版本": [
+        "RMX5071_UI RMX5071_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d5813f3b790c6a55cc7153f20f50ac85&p=a6c78fdd3756888838cedefe139937659f78abb54c3054f48ce85ab8c02b059ae8eb34ddb32b3524b83dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d772f79e207b01827c051b&taste=0&supportDLTaste=0&mode=1&tr=manual&s=2f06414d5b4adb850b535d77400fdb94",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d5813f3b790c6a55cc7153f20f50ac85&p=a6c78fdd3756888838cedefe139937659f78abb54c3054f48ce85ab8c02b059ae8eb34ddb32b3524b83dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d772f79e207b01827c051b&taste=0&supportDLTaste=0&mode=1&s=60d4c7556c7cc20316ba7dc6d3b83b1d"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6688",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "RMX6688_UI RMX6688_16.0.5.701(CN01)",
+      "网站版本": [
+        "RMX6688_UI RMX6688_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=baa81d829ac007aae2e91f5e468f12bc&p=a6c78fdd3751888b3dced4ab44ca65329073abe34e3454a685ef00bac27a0096efb730dbb57f3527ef68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69fe84899e207b01827c2a7f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=20cb55e5b2c74cab31b8769ee60637f0",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=cdc16431c510ea93ec29bbeb620a0967&p=a6c78fdd3751888b3dced4ab44ca65329073abe34e3454a685ef00bac27a0096efb730dbb57f3527ef68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69fe84899e207b01827c2a7f&taste=0&supportDLTaste=0&mode=1&tr=manual&s=054044b8124a34d0004d21b221a14906"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6688",
+      "标准版本标识": "V:16.0.3.502:",
+      "来源版本": "RMX6688_UI RMX6688_16.0.3.502(CN01)",
+      "网站版本": [
+        "RMX6688_UI RMX6688_16.0.3.502(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d229a75c671f33a8cadcfa8de8496167&p=a6c78fdd3757888b39cedcfa46cc33359223fde94f6054f28dbe03bf967b00c3e2eb33d3b27d3924b53bd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ae88129e207b017bab0115&taste=0&supportDLTaste=0&mode=1&s=02de3da7608510be95187ec5cffe271f"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6688",
+      "标准版本标识": "V:16.0.3.501:",
+      "来源版本": "RMX6688_UI RMX6688_16.0.3.501(CN01)",
+      "网站版本": [
+        "RMX6688_UI RMX6688_16.0.3.501(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a5a44391cdf515a1e0d634ef0b1e4f52&p=a6c78fdd3754888830ce8fa9119635659173ffb31c3254f5d0bb03bb952b04c4e8b831d3b62c3620b86dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=698982cf9e207b017baae533&taste=0&supportDLTaste=0&mode=1&s=4ba01533b52e56ba02ee3bbed5abcb17",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a5a44391cdf515a1e0d634ef0b1e4f52&p=a6c78fdd3754888830ce8fa9119635659173ffb31c3254f5d0bb03bb952b04c4e8b831d3b62c3620b86dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=698c1c55007ddc017e03eb21&taste=0&supportDLTaste=0&mode=1&s=ca059c9fa90b9361e6749c014c937dea"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5090",
+      "标准版本标识": "V:16.0.0.221:",
+      "来源版本": "RMX5090_UI RMX5090_16.0.0.221(CN01)",
+      "网站版本": [
+        "RMX5090_UI RMX5090_16.0.0.221(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=c2a56840cf7abfb600149cde2aef775b&p=a6c78cdd3654888839cedcaa4bc93364c475a9b74f3054f287bc03bd977a03c6edb6648db571622eb43cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=691e8cbd007ddc017e778365&taste=0&supportDLTaste=0&s=3356863293e90fe555265fdbe76be5ab"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6699",
+      "标准版本标识": "V:16.0.0.263:",
+      "来源版本": "RMX6699_UI RMX6699_16.0.0.263(CN01)",
+      "网站版本": [
+        "RMX6699_UI RMX6699_16.0.0.263(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f2cde4cb1c3991667df262c6b5ba15d1&p=a6c78cdd3657888a3dced9a7149b626c9e73f9e04d6254f7d0b800be917d50c3bbbb31dbe47b6425eb3dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=693812509e207b017baa714e&taste=0&supportDLTaste=0&s=bb74a654d6073c6b4622ca9210748381"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3995",
+      "标准版本标识": "V:16.0.2.410:",
+      "来源版本": "RMX3995_UI RMX3995_16.0.2.410(CN01)",
+      "网站版本": [
+        "RMX3995_UI RMX3995_16.0.2.410(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=3236b9dace48edb170fa8b50b67f125d&p=a6c78fdd3756888a3bced5ad4a9f3365c478fde54c6f54fe8db75bbac27d0095bfbf338db3293026bf3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ba8c769e207b017bab1231&taste=0&supportDLTaste=0&mode=1&s=2d695e31b9e34e91c72c6378f61231fc"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5200",
+      "标准版本标识": "V:16.0.0.291:",
+      "来源版本": "RMX5200_UI RMX5200_16.0.0.291(CN01)",
+      "网站版本": [
+        "RMX5200_UI RMX5200_16.0.0.291(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e34a5fd4242c69353e3392e0e9508ed0&p=a6c78cdd3655888830ced4f9419a62359079fbe84d3454f085ec5bbb93200293eded6089b17a3771bb6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69058f11007ddc01411f4137&taste=0&supportDLTaste=0&s=27ba8ed74de8db2d23a074bbb1a02380"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5200",
+      "标准版本标识": "V:16.0.0.294:",
+      "来源版本": "RMX5200_UI RMX5200_16.0.0.294(CN01)",
+      "网站版本": [
+        "RMX5200_UI RMX5200_16.0.0.294(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e5e5e82656b3e640d26796ce9b497f13&p=a6c78cdd3654888b39ceddaf4acb3560c376fce61e3754a185bd03bec3215991eebf36dee37d3172b539d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69169c729e207b017bdeb793&taste=0&supportDLTaste=0&s=9f3da70495bb8e82aaf389616bc891c5"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3948",
+      "标准版本标识": "V:16.0.2.410:",
+      "来源版本": "RMX3948_UI RMX3948_16.0.2.410(CN01)",
+      "网站版本": [
+        "RMX3948_UI RMX3948_16.0.2.410(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a6be52167a6d36eb09014ef30cdcb7a7&p=a6c78fdd3756888a3bce88f9419a3932c479fce21b3054ffd1ef5abdc47e03c3eab660d3e4783424b568d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69bcc2439e207b017bab15da&taste=0&supportDLTaste=0&mode=1&tr=manual&s=4f07a27f04768fd81313b6900c33946c"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3948",
+      "标准版本标识": "V:16.0.0.220:",
+      "来源版本": "RMX3948_UI RMX3948_16.0.0.220(CN01)",
+      "网站版本": [
+        "RMX3948_UI RMX3948_16.0.0.220(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f9e51ab9f1ac9c3cc9f122511be40c74&p=a6c78fdd3757888a3cce8eaa43c964629174fbe71b3554f48db65abbc42e0492e8b7668de12b3371be3ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a7e50a9e207b017baaf8e7&taste=0&supportDLTaste=0&mode=1&s=66518e61f5504f8c6882f7dd0f3cd9e7"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3948",
+      "标准版本标识": "V:16.0.0.216:",
+      "来源版本": "RMX3948_UI RMX3948_16.0.0.216(CN01)",
+      "网站版本": [
+        "RMX3948_UI RMX3948_16.0.0.216(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=5a54f056fae509db653025605e4882bd&p=a6c78fdd3754888b3aced5a6179b38319179fae14f6754f6d3b85bb1962a5094ebbc6389ee7f3523bd39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=697abb939e207b017baad1c0&taste=0&supportDLTaste=0&mode=1&s=d1e5f107655cdf8b4fabe603520860d8"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3946",
+      "标准版本标识": "V:16.0.2.410:",
+      "来源版本": "RMX3946_UI RMX3946_16.0.2.410(CN01)",
+      "网站版本": [
+        "RMX3946_UI RMX3946_16.0.2.410(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=728684b2bd43490ca136cdd38b0983b3&p=a6c78fdd3756888a3bce88fc119636609e70a9e34c3554f482b65ae993200594e9bd3789e32d3522eb6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ba5c589e207b017bab11d6&taste=0&supportDLTaste=0&mode=1&s=0f6f5eca90e9be24ac2d937ed121af45"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3946",
+      "标准版本标识": "V:16.0.0.216:",
+      "来源版本": "RMX3946_UI RMX3946_16.0.0.216(CN01)",
+      "网站版本": [
+        "RMX3946_UI RMX3946_16.0.0.216(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=8b48414b1c73a345bd86be43f5a76e4d&p=a6c78fdd3754888b3ace8eaf1497336cc176fae4186654f2d1bb00be977a049ae8b733dfb42a6372bc6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=697abb939e207b017baad1c2&taste=0&supportDLTaste=0&mode=1&s=b06aebf13864b760522afbff3cb22df2"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3953",
+      "标准版本标识": "V:16.0.0.220:",
+      "来源版本": "RMX3953_UI RMX3953_16.0.0.220(CN01)",
+      "网站版本": [
+        "RMX3953_UI RMX3953_16.0.0.220(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=bc02e0e6cd4f8f03b9a9776d9dcb6181&p=a6c78fdd3757888a3ccedfa7459e32369579acb41f6154a185bd5bb19e795091eaee338ae17d3321ee39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a2c1ef007ddc017e03f695&taste=0&supportDLTaste=0&mode=1&s=5784bdc38fcaaf6229308ccc2a8ff60a"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX3953",
+      "标准版本标识": "V:16.0.2.410:",
+      "来源版本": "RMX3953_UI RMX3953_16.0.2.410(CN01)",
+      "网站版本": [
+        "RMX3953_UI RMX3953_16.0.2.410(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d25b4c2492eb0de06e72e26be5fc4d42&p=a6c78fdd3757888831cedbac11c930619075f9e4426f54fe86ef00bb97215392e2b93488ef2d6125bf3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69b802f29e207b017bab0e9a&taste=0&supportDLTaste=0&mode=1&s=226b6af2b57badf7a107ab5e14d0abbb"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLS120",
+      "标准版本标识": "V:16.0.4.600:",
+      "来源版本": "PLS120_16.0.4.600(CN01)",
+      "网站版本": [
+        "PLS120_16.0.4.600(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d41d8e6708dfde05b85779df95dd9f50&p=a6c78fdd3756888a3dced8af43c934319077f8e01c6454f2d1b95abac02f0091eebd608eb57d3324b533d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69cb6dbe007ddc01813d8a18&taste=0&supportDLTaste=0&mode=1&tr=manual&s=e7e83a8e66f1441d63e7a81e76e211eb"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PHT110",
+      "标准版本标识": "V:16.0.0.205:",
+      "来源版本": "PHT110_16.0.0.205(CN01)",
+      "网站版本": [
+        "PHT110_16.0.0.205(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=47244fdf52d8754a443dac304713fab0&p=a6c78cdd365588883ecedea6419f30609f24fde9193454a3d1ef5abd94295692ece96bdfef7a3276b96fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69258de29e207b017bdecd03&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3f14bace62f919abfdc11a120966f53a"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLV110",
+      "标准版本标识": "V:16.0.3.503:CN01M001",
+      "来源版本": "PLV110UDP001_16.0.3.503(CN01M001)",
+      "网站版本": [
+        "PLV110UDP001_16.0.3.503(CN01M001)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=0fc78bc162638e317107712f3c17f8c9&p=a6c78fdd3756888b3bcedbae4398646c9472f8e71c3354a2d4ef00bc917e00c4eeeb37d8e47a332fbc39d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69b225e5007ddc017e0409ef&taste=0&supportDLTaste=0&mode=1&tr=manual&s=7dc286c797fbecc97c72d29a09282ae7"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLW110",
+      "标准版本标识": "V:16.0.3.503:CN01M004",
+      "来源版本": "PLW110UDP004_16.0.3.503(CN01M004)",
+      "网站版本": [
+        "PLW110UDP004_16.0.3.503(CN01M004)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=4ce8217598cfac525702abd879809e43&p=a6c78fdd3756888b3bce8fa747c962309421a9e51f6154f086be5abac42a539abcb8608db579392ee933d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69b2247a9e207b017bab06f4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6bc3c4c9d966bda8f7c2654c554244b0"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PHK110",
+      "标准版本标识": "V:16.0.1.300:CN01M005",
+      "来源版本": "PHK110YS_16.0.1.300(CN01M005)",
+      "网站版本": [
+        "PHK110YS_16.0.1.300(CN01M005)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d4e89041854bad4902e8cb0d0414057f&p=a6c78cdd3657888a3ccedaad14963765c323f9b51c6254f384ec00b9912a0490bcbf61d8b57f3375bd3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69aa78e49e207b017baafc71&taste=0&supportDLTaste=0&mode=1&tr=manual&s=d41634d2fb61f08ce635230a523dc7f8"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PJE110",
+      "标准版本标识": "V:16.0.1.300:CN01M001",
+      "来源版本": "PJE110YS_16.0.1.300(CN01M001)",
+      "网站版本": [
+        "PJE110YS_16.0.1.300(CN01M001)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d55da441f167fc7316791b22240dec1e&p=a6c78cdd3654888b31ce8bf9469a3431c624a8b2486654a486eb5aec9e2804c6b9ed318fef7c6121ba6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6964e577007ddc017e03b263&taste=0&supportDLTaste=0&mode=1&tr=manual&s=850731169925bb08dffc5846fdb24d5c"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PKT110",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "ColorOS PKT110_16.0.5.701(CN01)",
+      "网站版本": [
+        "PKT110_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=08c7d5db36ccfd0237e89de2739a362d&p=a6c78fdd3756888a3fce8ffc11ce346cc422fee84a3254a2d3ba00eac22c59c7e8b930d8ef2a3873bb6ad3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d475c6007ddc01813d91bc&taste=0&supportDLTaste=0&mode=1&s=bfea356f3efee07c0dcab94bdc10a91c"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLP110",
+      "标准版本标识": "V:16.0.8.302:",
+      "来源版本": "ColorOS PLP110_16.0.8.302(CN01)",
+      "网站版本": [
+        "PLP110_16.0.8.302(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=44e4bfbc6e7ac9c87b4030120823fb7e&p=a6c78fdd3753888b38cedea81496336d9273ffb24b6654a281b803b8c52b0791e9ec6b8ee3716527bb6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a378a85007ddc01813df417&taste=0&supportDLTaste=0&mode=1&tr=manual&s=97fe8e2629e8bf22dab8502d119de35d",
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=44e4bfbc6e7ac9c87b4030120823fb7e&p=a6c78fdd3753888b38cedea81496336d9273ffb24b6654a281b803b8c52b0791e9ec6b8ee3716527bb6ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a31f2119e207b01827c5fbf&taste=0&supportDLTaste=0&mode=1&tr=manual&s=3913ab0bccae8786b4740fdb46049438"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLP110",
+      "标准版本标识": "V:16.0.7.203:",
+      "来源版本": "ColorOS PLP110_16.0.7.203(CN01)",
+      "网站版本": [
+        "PLP110_16.0.7.203(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=aafbde047e1f69d32ff8c1a21cb96319&p=a6c78fdd3750888b3dcedefb4bcc6462c277fee01c6f54a286b603bfc77b59c1e2e930d8ee2c3425b43cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a1539b8007ddc01813dd37a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=68d22edb15746a486fb8911fc7426eb3"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLP110",
+      "标准版本标识": "V:16.0.7.201:",
+      "来源版本": "ColorOS PLP110_16.0.7.201(CN01)",
+      "网站版本": [
+        "PLP110_16.0.7.201(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=bb64f17d8348abc3dea1a7dd9fa8aeea&p=a6c78fdd375188883dceddad44cb38679679ffb7436054fe81b700b1927b52c6bcbd6ad8b47c6173b933d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69fd881d9e207b01827c2964&taste=1&supportDLTaste=0&mode=1&tr=manual&s=696d59cbbc7f0f390919ee5917e79845"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLP110",
+      "标准版本标识": "V:16.0.5.705:",
+      "来源版本": "ColorOS PLP110_16.0.5.705(CN01)",
+      "网站版本": [
+        "PLP110_16.0.5.705(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=358503e403e6609573a7f8839c5522b4&p=a6c78fdd3751888a30ce8ca614cc35309471fdb34c6654a38cb65bbec0215290ebec6089b17b6224b438d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ead3f9007ddc01813db057&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f8f81fbf090ab7c28a1e6c119d0c9de9"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLP110",
+      "标准版本标识": "V:16.0.5.703:",
+      "来源版本": "ColorOS PLP110_16.0.5.703(CN01)",
+      "网站版本": [
+        "PLP110_16.0.5.703(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=cf830d05e75c6ef41f5544f6b3cd709c&p=a6c78fdd375688883fce8cf9139636369478a9e7426654f58db65beb962158c4eebb648fe6706121e832d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d5f31e9e207b01827c024c&taste=0&supportDLTaste=0&mode=1&s=5c8847b8dee6f0cddfb43786725c535a"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLV110",
+      "标准版本标识": "V:16.0.5.703:",
+      "来源版本": "ColorOS PLV110_16.0.5.703(CN01)",
+      "网站版本": [
+        "PLV110_16.0.5.703(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=d998b7890db2d4afa3541146f2e9a75e&p=a6c78fdd375688883cce8cad47996763c323ffe51f6f54a4d3bf5aeb9620589bb9e961dee62e3176ee6dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69d5bba39e207b01827c01b6&taste=0&supportDLTaste=0&mode=1&s=d0e6b2c1ca805fb88928805f12b4662f"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PLV110",
+      "标准版本标识": "V:16.0.3.505:",
+      "来源版本": "ColorOS PLV110_16.0.3.505(CN01)",
+      "网站版本": [
+        "PLV110_16.0.3.505(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=e45820c0ea836bc021795854c3a22adb&p=a6c78fdd375488883aced5f9429765309123ffe64c6e54ffd1b75bb8c32c59c3e8b86bd9e7786176ba3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6989b8d89e207b017baae5af&taste=0&supportDLTaste=0&mode=1&s=8ea4cacc06b112c1919712590a5c05d7"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMA110",
+      "标准版本标识": "V:16.0.7.202:",
+      "来源版本": "ColorOS PMA110_16.0.7.202(CN01)",
+      "网站版本": [
+        "PMA110_16.0.7.202(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=7d14458402069aaccecbf21efee38a04&p=a6c78fdd3751888b3ece8bfc169739619e79afb04a6654f7d7b900b9c72d529ae2eb3789b17c3625eb33d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69e1eaca007ddc01813da5db&taste=0&supportDLTaste=0&mode=1&s=8fffa15aee5fa44bab2dcdc60c0f8bbe"
+      ]
+    },
+    {
+      "品牌": "一加",
+      "型号": "PLY110",
+      "标准版本标识": "V:16.0.3.505:",
+      "来源版本": "ColorOS PLY110_16.0.3.505(CN01)",
+      "网站版本": [
+        "PLY110_16.0.3.505(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=644e62bf8a6dba32ffacfebab9c70216&p=a6c78fdd3757888b3acedbab43ce33379623f4e4483754f485ea03b0952f0093bebc33d3e62e3624bb68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69a245c09e207b017baaf21a&taste=0&supportDLTaste=0&mode=1&s=5e4d59dd2cdccab0872505f87abb7844"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PME110",
+      "标准版本标识": "V:16.0.8.304:",
+      "来源版本": "ColorOS PME110_16.0.8.304(CN01)",
+      "网站版本": [
+        "PME110_16.0.8.304(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=5a87a815b95f3cd435625ac4c748d3f5&p=a6c78fdd3750888938ced4ab46ca31629376f9b51b3454f2d4e800bd902b509be2ba33d8b6793623b93fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a30aae49e207b01827c5de4&taste=0&supportDLTaste=0&mode=1&tr=manual&s=cf5e50c8b5b3785a304ac5c52574fe5f"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMG110",
+      "标准版本标识": "V:16.0.7.200:",
+      "来源版本": "ColorOS PMG110_16.0.7.200(CN01)",
+      "网站版本": [
+        "PMG110_16.0.7.200(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=12f6ec5c95d0ba963550ad323301ef26&p=a6c78fdd3750888b3bce8cfc14c934309277ffb2186154f487ef5abcc3200491eeb733d9e7296371ec68d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6a1d45739e207b01827c4b78&taste=0&supportDLTaste=0&mode=1&tr=manual&s=57a57778a4be1c0aa47d3618afb8c5af"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMG110",
+      "标准版本标识": "V:16.0.5.704:",
+      "来源版本": "ColorOS PMG110_16.0.5.704(CN01)",
+      "网站版本": [
+        "PMG110_16.0.5.704(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=c47d797e2a1d1b51b9d230acf8fe8dc5&p=a6c78fdd375688883cce8ffb479a6061c225f9e44f6354f4d4ef03bd90215991b9bb3388e5296221ba6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69c3292d007ddc017e042058&taste=0&supportDLTaste=0&mode=1&s=5c89b78dd3bb9b821d8b9ba8a4406e0d"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMH110",
+      "标准版本标识": "V:16.0.5.708:",
+      "来源版本": "ColorOS PMH110_16.0.5.708(CN01)",
+      "网站版本": [
+        "PMH110_16.0.5.708(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=a308eb2c1131c0a5962b46142ee09cab&p=a6c78fdd3751888b3ecedeaf16ca6267c170a8e11b6754ffd6b65ab9972f55c4b8ba338fb57f3275bd3fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=69f021cb9e207b01827c2219&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6503ff48b87a4d79f23c54d49951a748"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PMH110",
+      "标准版本标识": "V:16.0.5.707:",
+      "来源版本": "ColorOS PMH110_16.0.5.707(CN01)",
+      "网站版本": [
+        "PMH110_16.0.5.707(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=68e5aac89385a17633202f579d9a8900&p=a6c78fdd375688883ece89fa139d6037c526a8e54d6454f781b95abc902951c1eeb9348db6783423e833d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69c67c31007ddc017e042635&taste=0&supportDLTaste=0&mode=1&s=360364d7fc30740716fe6213fd11fd19"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5060",
+      "标准版本标识": "V:16.0.5.710:",
+      "来源版本": "Realme UI RMX5060_16.0.5.710(CN01)",
+      "网站版本": [
+        "RMX5060_16.0.5.710(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=fd16c4772ef0b02d63741f6fd812033e&p=a6c78fdd375688883dcedbab4bcd62609026a8e44a6f54a484ba03bcc42a04c4b9bc6bdee52b6375be69d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69dc85449e207b01827c0ac9&taste=0&supportDLTaste=0&mode=1&s=af4ccb4326357f6ec8bc81df3c431989"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5090",
+      "标准版本标识": "V:16.0.5.701:",
+      "来源版本": "Realme UI RMX5090_16.0.5.701(CN01)",
+      "网站版本": [
+        "RMX5090_16.0.5.701(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=338de60470e45cbc9e27dd24940a981e&p=a6c78fdd3756888b3ece8bfe41cd34359223ffb5493054a582bd5abfc07a589aeaea37dfb67e3376bc3ed3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69cf0fe59e207b01827bfd01&taste=0&supportDLTaste=0&mode=1&s=c1d621f767c193a3372761a3a8091a2d"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX6688",
+      "标准版本标识": "V:16.0.5.700:",
+      "来源版本": "Realme UI RMX6688_16.0.5.700(CN01)",
+      "网站版本": [
+        "RMX6688_16.0.5.700(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=b7a1ab85522346ff43b9827f30e8d6e6&p=a6c78fdd3756888a30ced9ab439e39639770fce3193054f5d1bd03bcc42851c7b8b83089ee7b6123bb6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69ccb9d5007ddc01813d8c10&taste=0&supportDLTaste=0&mode=1&s=b644aa5b3bb27842e7cf3b904b0fd1ed"
+      ]
+    },
+    {
+      "品牌": "OPPO",
+      "型号": "PHN110",
+      "标准版本标识": "V:16.0.0.203:",
+      "来源版本": "ColorOS PHN110_16.0.0.203(CN01)",
+      "网站版本": [
+        "PHN110_16.0.0.203(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=74c5e1d12e4230ff1259011d2b65c36f&p=a6c78cdd3655888831ced9aa16ce3437c278fcb04f6354f3d3e85bedc5200493ece966dcb27c3926bf3cd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69005ba0007ddc01411f3411&taste=1&supportDLTaste=0&s=91b1c9b16cb98472f69b6da447c9bde5"
+      ]
+    },
+    {
+      "品牌": "真我",
+      "型号": "RMX5062",
+      "标准版本标识": "V:16.0.2.401:",
+      "来源版本": "Realme UI RMX5062_16.0.2.401(CN01)",
+      "网站版本": [
+        "RMX5062_16.0.2.401(CN01)"
+      ],
+      "链接": [
+        "https://component-ota-cn.allawntech.com/downloadCheck?c=f6cc201e464b3c67cf9a0393875f4651&p=a6c78cdd3657888839ce8ef9109f6735c123f5b04f3354a4d3e803b8c52e519aeeba33d9b5793376ba6fd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=69606ccd007ddc017e03ad8f&taste=0&supportDLTaste=0&mode=1&s=b0d9b6adf3c1fd1ddc29d409beb2821b"
+      ]
+    }
+  ]
+}
