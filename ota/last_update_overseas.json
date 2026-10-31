@@ -1,15 +1,46 @@
 {
-  "生成时间": "2026-10-30 20:03:14",
+  "生成时间": "2026-10-31 01:28:07",
   "范围": "overseas",
-  "查询机型地区数": 18,
-  "状态": "接口查询异常，保留历史及上游同步数据",
-  "新增版本数": 0,
+  "查询机型地区数": 149,
+  "状态": "完成",
+  "新增版本数": 3,
   "请求统计": {
-    "total": 18,
-    "ok": 0,
+    "total": 540,
+    "ok": 179,
     "fail": 18,
-    "empty": 0
+    "empty": 343
   },
-  "失败机型数": 0,
-  "失败机型": []
+  "失败机型数": 5,
+  "失败机型": [
+    {
+      "品牌": "OPPO",
+      "机型": "OPPO Find N6",
+      "型号": "CPH2765",
+      "错误": "ValueError: Unsupported OTA region: APC; upstream sync remains available"
+    },
+    {
+      "品牌": "OPPO",
+      "机型": "OPPO Find X9 Pro",
+      "型号": "CPH2791",
+      "错误": "ValueError: Unsupported OTA region: APC; upstream sync remains available"
+    },
+    {
+      "品牌": "OPPO",
+      "机型": "OPPO Find X9 Ultra",
+      "型号": "CPH2841",
+      "错误": "ValueError: Unsupported OTA region: APC; upstream sync remains available"
+    },
+    {
+      "品牌": "OPPO",
+      "机型": "OPPO Find X9 Ultra",
+      "型号": "CPH2841",
+      "错误": "ValueError: Unsupported OTA region: JP; upstream sync remains available"
+    },
+    {
+      "品牌": "OPPO",
+      "机型": "OPPO Find X9 Ultra",
+      "型号": "CPH2841",
+      "错误": "ValueError: Unsupported OTA region: MX; upstream sync remains available"
+    }
+  ]
 }

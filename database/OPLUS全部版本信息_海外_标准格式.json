@@ -1,6 +1,6 @@
-{
- "生成时间": "2026-10-31 01:22:08",
- "说明": "OPLUS 海外 OTA 归档；海外不发布到网站",
+﻿{
+ "生成时间": "2026-10-31 01:28:07",
+ "说明": "OPLUS 全部版本信息（海外仅 Git 归档）",
  "结果": [
   {
    "品牌": "一加",
@@ -5280,8 +5280,8 @@
    "版本": "CPH2691_17.0.0.105(EX01)",
    "OTA版本": "CPH2691_11.H.31_3310_202610211518",
    "安全补丁": "2026-10-01",
-   "链接": "https://component-ota-in.allawnos.com/downloadCheck?c=39073e9eedcbdc20541c6eb952abb674&p=a50845bd664f8546c660144e3e4b72d77bd81aac114e44625326debea599d9d50f59f0cf92c885f6e45b4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=10eab6008d5642cf42abd2aa41f847cb&id=6ad9d9327d8131017f157c1d&taste=1&supportDLTaste=0&mode=1&tr=manual&s=0d979fe999e40453c26e38302129669a",
-   "来源": "https://roms.danielspringer.at/api/ota.php",
+   "链接": "https://component-ota-in.allawnos.com/downloadCheck?c=d7e0c4998c9d66739c7dbac9424b81ea&p=a50845bd664f8546c6604113681d7cd32f8948ab4c464434537685bef0c18e87005ba597c3ca80aab7594b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=3749fb4ee1730a605d14bfa89e958b3d&id=6ae463947d8131017f158a0a&taste=1&supportDLTaste=0&mode=1&tr=manual&s=25a16023c8833a6edb7814bd2f3d1a5c",
+   "来源": "chlink2025/oplusrom",
    "来源ID": "d9f0e084a668a92eb383c688",
    "状态": "ok",
    "错误": "",
@@ -13010,6 +13010,48 @@
    "MD5": "58c9ca140426fe3ff735843f5f124088",
    "大小": 10065860512,
    "更新日志": "https://gauss-componentotamanual.allawnofs.com/remove-4c6b253ea3a8af6678c663901785a1b1/component-ota/26/10/22/71a1296c0b764afb93bab88690de39f5.html"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 Pro 5G",
+   "型号": "CPH2781",
+   "类型": "卡刷包",
+   "版本": "CPH2781_16.0.5.700(EX01)",
+   "OTA版本": "CPH2781_11.C.56_1560_202604091151",
+   "安全补丁": "2026-04-01",
+   "地区": "MY",
+   "链接": "https://component-ota-sg.allawnos.com/downloadCheck?c=1d0a0926f7a7db171f96b1bf465380d2&p=f088224e006f1389a4bc9454176f8565137915922c65c0eb291c9dd3c991803516b63048f9057db31002452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=6c177c4aac6a63465a2dfaeab7c5aac5&id=6a1d57399e207b01827c4bb1&taste=0&supportDLTaste=0&mode=1&tr=manual&s=6bab6bb0da6d8b6633dc938e85718220",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A6 Pro 5G",
+   "型号": "CPH2781",
+   "类型": "卡刷包",
+   "版本": "CPH2781_16.0.5.1201(EX01)",
+   "OTA版本": "CPH2781_11.C.59_1590_202608101941",
+   "安全补丁": "2026-08-01",
+   "地区": "MY",
+   "链接": "https://component-ota-sg.allawnos.com/downloadCheck?c=1a1d8d39f206095a13aaeb9d6d100f03&p=f088224e00631389a5bc9a51113184374f75429d7a67c0e92b4e9d879bc2823410e16c19a9057ce51109452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=38d18af8734cdc2ae8e47f40a2b37dc1&id=6a97f6d592ce7c01836a53ed&taste=0&supportDLTaste=0&mode=1&tr=manual&s=ab3832f5bb3ca8b5e91a8e7855807b80",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 10 Pro",
+   "型号": "NE2213",
+   "类型": "卡刷包",
+   "版本": "NE2213_16.0.3.500(EX01)",
+   "OTA版本": "NE2213_11.J.91_4910_202601172256",
+   "安全补丁": "2026-01-01",
+   "地区": "GL",
+   "链接": "https://component-ota-sg.allawnos.com/downloadCheck?c=3b2581aadfd4bc0e70cb112b6097d4be&p=f088224e006a1389acbcc7014231d163432913c27f63c0bd761a9d87cc93d66413b36345f45c7ae5145e452b5ef4&d=b7ce601143611397f3f2d646007a853e1a3c4ed07f2b97f43c4dd1d191cbd2714cbd320fe30771e9&g=e1686d8b6a6de79078d90b1a09f486cf&id=698b0196007ddc017e03eaa3&taste=0&supportDLTaste=0&mode=1&tr=manual&s=1c380507e9a68967df154e623c51403b",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
   }
  ]
 }
