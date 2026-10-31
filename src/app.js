@@ -171,15 +171,23 @@
     $("modelCount").textContent = "";
     try {
       var d = await loadBrand(b);
-      renderModels(d["机型"] || []);
+      renderModels(d["机型"] || [], d["版本"] || []);
     } catch (e) {
       $("modelList").innerHTML = '<div class="loading">加载机型失败：' + esc(e.message) + '</div>';
     }
   }
 
   // ---------- 机型（竖直、靠左） ----------
-  function renderModels(models) {
+  function renderModels(models, versions) {
     var box = $("modelList");
+    var recordsByModel = Object.create(null), versionCounts = Object.create(null);
+    (versions || []).forEach(function (v) {
+      var code = String(v["型号"] || "").toUpperCase();
+      (recordsByModel[code] || (recordsByModel[code] = [])).push(v);
+    });
+    Object.keys(recordsByModel).forEach(function (code) {
+      versionCounts[code] = groupVersions(recordsByModel[code]).length;
+    });
     $("modelCount").textContent = models.length + " 个";
     function paint(list) {
       box.innerHTML = "";
@@ -189,7 +197,7 @@
         el.className = "model-item";
         el.setAttribute("data-model", String(m["型号"] || ""));
         el.innerHTML = '<div class="mi-name">' + esc(m["机型"] || "") + '</div>' +
-                       '<div class="mi-sub">' + esc(m["型号"] || "") + " · " + (m["版本数"] || 0) + " 个版本</div>";
+                       '<div class="mi-sub">' + esc(m["型号"] || "") + " · " + (versionCounts[String(m["型号"] || "").toUpperCase()] || 0) + " 个版本</div>";
         el.onclick = function () { selectModel(m["型号"] || "", m["机型"] || ""); };
         box.appendChild(el);
       });
@@ -210,12 +218,20 @@
   // ---------- 版本（同版本聚合，尾部类型可点击） ----------
   // 去掉尾部日期/时间戳
   function stripTail(s) {
-    return String(s || "").replace(/[_-]\d{12,}$/, "").replace(/[_-]\d{6}$/, "");
+    return String(s || "").trim().replace(/[_-](?:\d{14}|\d{12}|\d{10}|\d{6})$/, "");
   }
   // 去掉前导型号前缀（OPD2101_ / PEEM00_ / PGFM10_ / PHK110_ / PJD110_ ...）
   function stripModelPrefix(s) {
     // 支持 OPD2101_ / PHK110_ / PEEM00_ / PEEM00FLU_ / PGP110Ovt_ 等变体（大小写不敏感）
-    return String(s || "").replace(/^[A-Za-z]{2,6}\d{2,5}[A-Za-z]{0,5}[_-]/, "");
+    var value = String(s || "").trim(), previous;
+    // 来源可能重复拼接型号和 UI 标签，例如 RMX3708_UI RMX3708_16...。
+    // 仅规范显示/分组，原记录和查询使用的版本串完整保留。
+    do {
+      previous = value;
+      value = value.replace(/^(?:realme[\s_-]*UI|真我[\s_-]*UI|UI)[\s:：_-]+/i, "")
+        .replace(/^[A-Za-z]{2,6}\d{2,5}[A-Za-z]{0,5}[_-]/i, "").trim();
+    } while (value !== previous);
+    return value.replace(/^(\d+)_([A-Z])\./i, "$1.$2.");
   }
   // 识别型号变体（FLU = 摄影师版）
   function variantOf(rec) {
@@ -227,7 +243,8 @@
   // 规范化 key：去掉型号前缀/日期后缀/(CN01)，但**保留变体标识**（避免把不同变体合并）
   function baseVerKey(s) {
     var v = stripModelPrefix(stripTail(s));
-    v = v.replace(/[（(][A-Za-z0-9]{2,6}[)）]$/, "");
+    // 无后缀与标准 CN01 可合并，其余渠道/补丁标识保留，避免混包。
+    v = v.replace(/（/g, "(").replace(/）/g, ")").replace(/\(CN01\)$/i, "");
     return v.toLowerCase();
   }
   function normVer(s, rec) {
@@ -240,7 +257,7 @@
     return stripModelPrefix(stripTail(s));
   }
   function groupVersions(list) {
-    var map = {}, order = [];
+    var map = Object.create(null), order = [];
     list.forEach(function (v) {
       var k = normVer(v["版本"], v);
       if (!k || k === "|") k = "ota:" + String(v["OTA版本"] || "") + "|" + String(v["版本"] || "") + "|" + variantOf(v);
@@ -367,7 +384,7 @@
     if (rec["机型"]) rows += "<div>机型：<b>" + esc(rec["机型"]) + "</b></div>";
     if (rec["型号"]) rows += "<div>型号：<b>" + esc(rec["型号"]) + "</b></div>";
     if (rec["类型"]) rows += "<div>类型：<b>" + esc(rec["类型"]) + "</b></div>";
-    if (rec["版本"]) rows += "<div>版本：<b>" + esc(rec["版本"]) + "</b></div>";
+    if (rec["版本"]) rows += "<div>版本：<b>" + esc(displayVer(rec["版本"])) + "</b></div>";
     if (rec["OTA版本"]) rows += "<div>OTA版本：<b>" + esc(rec["OTA版本"]) + "</b></div>";
     if (rec["安全补丁"]) rows += "<div>安全补丁：<b>" + esc(rec["安全补丁"]) + "</b></div>";
     if (rec["地区"]) rows += "<div>地区：<b>" + esc(rec["地区"]) + "</b></div>";
@@ -479,7 +496,7 @@
       item.className = "detail-item";
       item.innerHTML = '<div class="d-head"><span class="badge ' +
         (String(r["类型"] || "").indexOf("卡刷") >= 0 ? "card" : "flash") + '">' + esc(r["类型"] || "") + '</span></div>' +
-        '<div class="d-rows"><div>版本：<b>' + esc(r["版本"] || "") + '</b></div>' +
+        '<div class="d-rows"><div>版本：<b>' + esc(displayVer(r["版本"])) + '</b></div>' +
         (r["OTA版本"] ? "<div>OTA版本：<b>" + esc(r["OTA版本"]) + "</b></div>" : "") +
         (r["安全补丁"] ? "<div>安全补丁：<b>" + esc(r["安全补丁"]) + "</b></div>" : "") +
         (r["地区"] ? "<div>地区：<b>" + esc(r["地区"]) + "</b></div>" : "") + '</div>';
