@@ -1,6 +1,6 @@
 // OPLUS ROM 查询前端
 // 左：品牌（横向）→ 机型（竖直靠左）
-// 右：版本列表（尾部「线刷包 / 卡刷包」可点击）→ 弹窗显示详细信息 → 人机验证 → 获取下载链接
+// 右：版本详情 → 点击获取链接 → 人机验证 → 自动显示最终链接
 (function () {
   "use strict";
   var SERVER = "";
@@ -74,7 +74,7 @@
     return j;
   }
 
-  // ---------- 同源 CAP/WASM 快速验证，弹窗打开后预先计算 ----------
+  // ---------- 同源 CAP/WASM 验证，仅在点击获取链接后开始 ----------
   function ensureCaptcha() {
     var box = $("dtCaptcha");
     if (!box) return null;
@@ -110,18 +110,14 @@
       w.addEventListener("error", function () {
         if (captchaWidget !== w) return;
         captchaPayload = "";
-        pendingDownload = null;
         var btn = $("dtGet");
-        if (btn) btn.disabled = false;
+        if (btn) { btn.disabled = false; btn.textContent = "重试验证"; }
         syncCaptchaState();
         var status = $("dtState");
         if (status) status.textContent = "验证未完成，请点击验证重试";
       });
       captchaWidget = w;
       box.appendChild(captchaWidget);
-      customElements.whenDefined("cap-widget").then(function () {
-        if (captchaWidget === w && w.isConnected) w.solve().catch(function () {});
-      });
     }
     syncCaptchaState();
     return captchaWidget;
@@ -133,7 +129,7 @@
       st.textContent = "人机验证已通过 ✓（本次有效）";
       st.className = "captcha-state ok";
     } else {
-      st.textContent = "正在准备快速验证，完成后即可获取链接";
+      st.textContent = pendingDownload ? "请完成人机验证，通过后自动显示链接" : "点击获取链接后进行人机验证";
       st.className = "captcha-state";
     }
   }
@@ -379,15 +375,14 @@
 
     $("modalBody").innerHTML =
       rows +
-      '<div class="dt-captcha" id="dtCaptcha"></div>' +
+      '<div class="dt-captcha hidden" id="dtCaptcha"></div>' +
       '<div class="dt-actions">' +
         '<button class="btn primary" id="dtGet">获取链接</button>' +
-        '<span class="captcha-state" id="dtState">请先完成人机验证，再获取下载链接</span>' +
+        '<span class="captcha-state" id="dtState">点击获取链接后进行人机验证</span>' +
       '</div>' +
       '<div class="dt-links" id="dtLinks"></div>';
 
-    openModal();                     // 先显示弹窗，再挂载人机验证组件
-    ensureCaptcha();
+    openModal();
     $("dtGet").onclick = function () { fetchLinks(recs, type); };
   }
 
@@ -395,10 +390,20 @@
     var out = $("dtLinks");
     var btn = $("dtGet");
     if (!captchaPayload) {
+      $("dtCaptcha").classList.remove("hidden");
+      var widget = ensureCaptcha();
       pendingDownload = function () { fetchLinks(recs, type); };
       btn.disabled = true;
+      btn.textContent = "正在验证…";
       syncCaptchaState();
-      if (captchaWidget && typeof captchaWidget.solve === "function") captchaWidget.solve().catch(function () { btn.disabled = false; });
+      customElements.whenDefined("cap-widget").then(function () {
+        if (captchaWidget === widget && widget.isConnected && pendingDownload) return widget.solve();
+      }).catch(function () {
+        if (captchaWidget !== widget || !widget.isConnected) return;
+        btn.disabled = false;
+        btn.textContent = "重试验证";
+        $("dtState").textContent = "验证未完成，请重试";
+      });
       return;
     }
     var versions = [];
@@ -409,12 +414,15 @@
     });
     var model = String((recs[0] || {})["型号"] || "");
     btn.disabled = true;
+    btn.textContent = "正在获取…";
+    $("dtState").textContent = "验证通过，正在获取最终链接…";
     out.innerHTML = '<div class="loading">查询下载链接中…</div>';
     try {
       var res = await fetchJson(SERVER + "/api/link", {
         method: "POST", headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ model: model, versions: versions, type: type, captcha: captchaPayload })
       }, 0);
+      if ($("dtLinks") !== out) return;
       if (!res.ok) {
         if (res.notJson) captchaPayload = "";
         resetCaptcha();
@@ -436,10 +444,14 @@
       captchaPayload = "";
       resetCaptcha();
     } catch (e) {
-      out.innerHTML = '<div class="loading">网络错误：' + esc(e.message) + '</div>';
+      if ($("dtLinks") === out) out.innerHTML = '<div class="loading">网络错误：' + esc(e.message) + '</div>';
     } finally {
-      resetCaptcha();
-      btn.disabled = false;
+      if ($("dtLinks") === out) {
+        resetCaptcha();
+        btn.disabled = false;
+        btn.textContent = "获取链接";
+        if (out.querySelector(".copy-btn")) $("dtState").textContent = "链接已就绪，可直接复制";
+      }
     }
   }
 
@@ -450,6 +462,8 @@
     try {
       if (captchaWidget && typeof captchaWidget.reset === "function") captchaWidget.reset();
     } catch (e) { }
+    var box = $("dtCaptcha");
+    if (box) box.classList.add("hidden");
     syncCaptchaState();
   }
 

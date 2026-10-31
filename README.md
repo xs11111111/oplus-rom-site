@@ -70,7 +70,7 @@ Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终�
 - `ota/sync_daniel.py` 支持 ETag/304；网络临时不可用时保留经过品牌筛选的本地缓存。
   导入统计见 `ota/daniel_sync.json`，数据去重并补全安全补丁、MD5、大小和原始 downloadCheck 链接。
 - 网站下载验证改为自托管 CAP（固定版本 widget/core/WASM），所有资源从本站加载。
-  弹窗打开即开始解题，用户提前点获取链接时验证完成后自动继续。
+  点击“获取链接”后才显示并开始验证；验证通过后自动获取并显示最终链接，无需再次点击。
 - CAP 挑战有 HMAC 签名、三分钟时效和来源绑定；兑换防重放及下载票据消费在 Durable Object 中串行校验。
   一张验证票据只能查询一次，工具登录认证与下载限流保留。
 - `npm run build:js` 同时生成 CAP 服务端打包文件和前端资源。Pages 需要 `nodejs_compat`。
