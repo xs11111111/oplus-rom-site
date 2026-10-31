@@ -35,6 +35,9 @@ jobs:
       - name: Sync Daniel OTA catalog (exclude Xiaomi Redmi POCO)
         run: python ota/sync_daniel.py
 
+      - name: Merge retained local CN and overseas catalogs
+        run: python ota/import_local_catalogs.py ota/sources/local_catalogs/catalog-*.json --metadata ota/catalog_metadata.json --apply
+
       - name: Discover all CN and overseas models (including pending OTA seeds)
         continue-on-error: true
         run: python ota/sync_model_catalog.py

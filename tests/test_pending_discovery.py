@@ -7,6 +7,7 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'ota'))
 from discover_pending import candidate_versions, pending_models, firmware_row, discover
 from oplus_query import query_with_retry
+from oplus_query import REGIONS, SERVER_ORDER
 
 
 DEVICE = {'品牌': 'OPPO', '机型': 'OPPO test', '型号': 'PNA110', '地区': 'CN'}
@@ -18,6 +19,23 @@ def response(ota='PNA110_11.A.10_0100_202610310000', url='https://component-ota-
 
 
 class PendingDiscoveryTests(unittest.TestCase):
+    def test_every_local_catalog_region_has_an_explicit_carrier_and_server(self):
+        for region in ('CN', 'IN', 'EU', 'ID', 'TH', 'MY', 'SA', 'PH', 'TW', 'MEA', 'VN', 'SG', 'LATAM', 'APC', 'LK', 'EG', 'BR', 'KZ', 'OCA', 'MX', 'RU', 'GL', 'TR', 'NA'):
+            self.assertRegex(REGIONS[region][1], r'^[01]{8}$')
+            self.assertTrue(SERVER_ORDER[region])
+        self.assertEqual(REGIONS['SG'][1], '00101100')
+        self.assertEqual(REGIONS['KZ'][1], '01011010')
+
+    def test_full_seed_run_queries_every_seed_and_preserves_working_model(self):
+        import update_daily as daily
+        device = {**DEVICE, '地区': 'EU', '版本': ['seed1', 'seed2', 'seed3', 'seed4'], '查询型号': 'PNA110EUEX'}
+        with patch.object(daily, 'MAX_SEEDS', 0), patch.object(daily, 'MAX_ROUNDS', 1), patch.object(daily, 'MAX_EMPTY', 1), patch.object(daily, 'DEADLINE', float('inf')), patch.object(daily, 'query_with_retry', return_value=(None, None)) as query:
+            trace = []
+            self.assertEqual(daily.chain_query(device, trace), [])
+            self.assertEqual(query.call_count, 4)
+            self.assertEqual(trace, device['版本'])
+            self.assertTrue(all(call.kwargs['model_override'] == 'PNA110EUEX' for call in query.call_args_list))
+
     def test_daily_query_uses_same_region_v6_before_accepting_legacy_empty(self):
         with patch('oplus_query.query_ota', side_effect=RuntimeError('2004 artifactV1Result is empty')) as old, patch('oplus_v6.query_v6', return_value=response()) as modern:
             result, region = query_with_retry('PNA110', 'real-seed', '10010111', [1, 3, 0, 2])

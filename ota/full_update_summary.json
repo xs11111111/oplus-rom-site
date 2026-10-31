@@ -1,0 +1,49 @@
+{
+ "generated_at": "2026-10-31",
+ "source_records": 3296,
+ "source_unique_versions": 1930,
+ "metadata": {
+  "pending": 0,
+  "success": 1699,
+  "reused": 217,
+  "failed": 8,
+  "invalid_records": 0,
+  "completed": 1924,
+  "total_urls": 1924,
+  "with_ota": 1916,
+  "attempts": 1808
+ },
+ "metadata_failures": {
+  "http_404": 8
+ },
+ "coverage": {
+  "CN": {
+   "devices": 335,
+   "confirmed_seed_versions": 6176,
+   "queried_inputs": 6216,
+   "generated_query_models": 8,
+   "unqueried_supported_inputs": 0,
+   "unsupported_regions": [],
+   "archive_versions": 7590,
+   "new_archive_versions": 100,
+   "new_visible_versions": 86
+  },
+  "overseas": {
+   "devices": 2182,
+   "confirmed_seed_versions": 2605,
+   "queried_inputs": 5798,
+   "generated_query_models": 639,
+   "unqueried_supported_inputs": 0,
+   "unsupported_regions": [
+    "JP:CPH2841"
+   ],
+   "archive_versions": 2591,
+   "new_archive_versions": 1853,
+   "new_visible_versions": 0
+  }
+ },
+ "site": {
+  "versions": 10113,
+  "coloros17_versions": 50
+ }
+}

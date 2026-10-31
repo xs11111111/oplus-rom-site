@@ -25,8 +25,8 @@ REGIONS = {
     "GL": ("Global", "10100111"),
     "IN": ("India", "00011011"),
     "EU": ("Europe", "01000100"),
-    "NA": ("North America", "10100111"),
-    "SG": ("Singapore", "01011010"),
+    "NA": ("North America", "10100001"),
+    "SG": ("Singapore", "00101100"),
     "RU": ("Russia", "00110111"),
     "TR": ("Turkey", "01010001"),
     "TH": ("Thailand", "00111001"),
@@ -34,6 +34,17 @@ REGIONS = {
     "TW": ("Taiwan", "00011010"),
     "MY": ("Malaysia", "00111000"),
     "VN": ("Vietnam", "00111100"),
+    "APC": ("Asia Pacific", "10100100"),
+    "OCA": ("Oceania", "10100101"),
+    "MEA": ("Middle East Africa", "10100110"),
+    "SA": ("Saudi Arabia", "10000011"),
+    "PH": ("Philippines", "00111110"),
+    "LATAM": ("Latin America", "10011010"),
+    "LK": ("Sri Lanka", "01100000"),
+    "EG": ("Egypt", "01110101"),
+    "BR": ("Brazil", "10011110"),
+    "KZ": ("Kazakhstan", "01011010"),
+    "MX": ("Mexico", "01111011"),
 }
 
 # CN 服务器的轮询顺序（失败时换端点）
@@ -45,6 +56,8 @@ SERVER_ORDER = {
     "EU": [3],
     "NA": [0], "SG": [0], "RU": [0], "TR": [0], "TH": [0],
     "ID": [0], "TW": [0], "MY": [0], "VN": [0],
+    "APC": [0], "OCA": [0], "MEA": [0], "SA": [0], "PH": [0],
+    "LATAM": [0], "LK": [0], "EG": [0], "BR": [0], "KZ": [0], "MX": [0],
 }
 
 REQ = {"total": 0, "ok": 0, "fail": 0, "empty": 0}
@@ -56,15 +69,15 @@ def get_request_stats():
         return dict(REQ)
 
 
-def query_ota(model, ota_version, nv, region, timeout=30, proxy=None):
+def query_ota(model, ota_version, nv, region, timeout=30, proxy=None, model_override=None):
     """查询单个 OTA 版本，返回解密后的 JSON。"""
     if region != 1:
         from oplus_v6 import query_v6
-        return query_v6(model, ota_version, nv, region, timeout, proxy)
+        return query_v6(model, ota_version, nv, region, timeout, proxy, model_override=model_override)
     # Preserve the proven legacy CN protocol for existing domestic devices.
     request = Request(
         req_version=2,
-        model=model,
+        model=model_override or model,
         ota_version=ota_version,
         rui_version=6,
         nv_identifier=nv,
@@ -104,7 +117,7 @@ def extract_download(content):
     return "", "", ""
 
 
-def query_with_retry(model, ota_version, nv, order, timeout=30, proxy=None):
+def query_with_retry(model, ota_version, nv, order, timeout=30, proxy=None, model_override=None):
     """按服务器顺序查询，返回 (content, region_num)；全部失败返回 (None, None)。
     CN 旧接口无结果或失败时先回退同地区 v6；确认空结果后停止跨区轮询。"""
     endpoints = [(region, modern_cn) for region in order
@@ -121,7 +134,7 @@ def query_with_retry(model, ota_version, nv, order, timeout=30, proxy=None):
                 query = query_ota
             content = query(
                 model, ota_version, nv, region_num,
-                timeout=timeout, proxy=proxy,
+                timeout=timeout, proxy=proxy, **({'model_override': model_override} if model_override else {}),
             )
             dl, _, _ = extract_download(content)
             dt = time.time() - t0

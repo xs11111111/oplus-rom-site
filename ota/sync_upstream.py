@@ -30,7 +30,16 @@ def write_json(path, data):
     path.parent.mkdir(parents=True, exist_ok=True)
     temp = path.with_suffix(path.suffix + ".tmp")
     temp.write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    temp.replace(path)
+    # Windows readers/antivirus can briefly hold the destination without delete
+    # sharing. Retrying keeps long-running query journals from losing progress.
+    for attempt in range(7):
+        try:
+            temp.replace(path)
+            return
+        except PermissionError:
+            if attempt == 6:
+                raise
+            time.sleep(min(0.05 * (2 ** attempt), 0.5))
 
 
 def fields(text):
@@ -41,10 +50,12 @@ def region_of(name, value):
     region = value.strip().upper()
     region = {"GLO": "GL", "GLOBAL": "GL", "EEA": "EU"}.get(region, region)
     if region:
-        if region not in {"CN", "GL", "IN", "EU", "RU", "TR", "TW", "TH", "ID", "MEA"}:
+        if region not in {"CN", "GL", "IN", "EU", "RU", "TR", "TW", "TH", "ID", "MEA",
+                          "NA", "SG", "MY", "VN", "APC", "OCA", "SA", "PH", "LATAM",
+                          "LK", "EG", "BR", "KZ", "MX", "JP"}:
             raise ValueError(f"Unrecognized upstream region: {name}: {region}")
         return region
-    match = re.search(r"\((GLO|GL|GLOBAL|IN|EU|RU|TR|TW|TH|ID|MEA)\)", name, re.I)
+    match = re.search(r"\((GLO|GL|GLOBAL|IN|EU|RU|TR|TW|TH|ID|MEA|NA|SG|MY|VN|APC|OCA|SA|PH|LATAM|LK|EG|BR|KZ|MX|JP)\)", name, re.I)
     if match:
         return {"GLO": "GL", "GLOBAL": "GL"}.get(match[1].upper(), match[1].upper())
     # An English overseas model without a region must never be published as CN.

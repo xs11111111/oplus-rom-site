@@ -2,16 +2,34 @@ import io
 import sys
 import unittest
 import zipfile
+import tempfile
+import json
+from unittest.mock import patch
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path[:0] = [str(ROOT / "ota"), str(ROOT / "tools")]
-from sync_upstream import merge_rows, merge_seeds, parse_snapshot, region_of
+from sync_upstream import merge_rows, merge_seeds, parse_snapshot, region_of, write_json
 from rom_regions import is_domestic, is_site_visible, EXCLUDED_MODELS
 from sync_model_catalog import parse_models, domestic_oneplus_names
 
 
 class RomSyncTests(unittest.TestCase):
+    def test_query_journal_retries_a_temporary_windows_file_lock(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / 'journal.json'
+            original = Path.replace
+            calls = []
+            def replace(source, target):
+                calls.append(target)
+                if len(calls) == 1:
+                    raise PermissionError('destination is temporarily being read')
+                return original(source, target)
+            with patch.object(Path, 'replace', replace), patch('sync_upstream.time.sleep'):
+                write_json(path, {'completed': 100})
+            self.assertEqual(json.loads(path.read_text()), {'completed': 100})
+            self.assertEqual(len(calls), 2)
+
     def test_explicit_user_exclusions_survive_upstream_names_and_new_firmware(self):
         self.assertEqual(len(EXCLUDED_MODELS), 29)
         for model in EXCLUDED_MODELS:
@@ -61,6 +79,8 @@ class RomSyncTests(unittest.TestCase):
     def test_region_alias_and_unknown_region(self):
         self.assertEqual(region_of("OnePlus 15 (GLO)", ""), "GL")
         self.assertEqual(region_of("一加15", ""), "CN")
+        self.assertEqual(region_of("OnePlus (MX)", ""), "MX")
+        self.assertEqual(region_of("OnePlus (APC)", "APC"), "APC")
         with self.assertRaises(ValueError):
             region_of("unknown", "not-a-region")
 

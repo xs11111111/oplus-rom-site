@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "file": "catalog-360860d71cfc89db2b55067cfcc94f2474b872cc6e5f1b25201fcb23ef3e27df.json",
+      "sha256": "360860d71cfc89db2b55067cfcc94f2474b872cc6e5f1b25201fcb23ef3e27df",
+      "count": 1635,
+      "accepted": 1635,
+      "rejected": 0
+    },
+    {
+      "file": "catalog-a451733dc21555ee9aec5a21f5777fe5ad5048bf555c9cd09e51684abaffa502.json",
+      "sha256": "a451733dc21555ee9aec5a21f5777fe5ad5048bf555c9cd09e51684abaffa502",
+      "count": 1661,
+      "accepted": 1661,
+      "rejected": 0
+    }
+  ]
+}

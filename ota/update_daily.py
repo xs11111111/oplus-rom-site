@@ -16,11 +16,12 @@
   OTA_THREADS    并行线程数（默认 8）
   OTA_MAX_ROUNDS 单条链式最大轮数（默认 15）
   OTA_MAX_EMPTY  连续空结果最大次数（默认 3）
-  OTA_MAX_SEEDS  每机型最多尝试的种子版本数（默认 3）
+  OTA_MAX_SEEDS  每机型最多尝试的种子版本数（默认 3，0 为全部）
   OTA_SERVERS    CN 服务器轮询顺序，逗号分隔（默认 1,3,0,2）
   OTA_LIMIT      只处理前 N 个机型（调试用，默认全部）
   OTA_SCOPE      CN（网站国行库）或 overseas（海外 Git 归档）
-  OTA_MAX_SECONDS 本轮查询时间预算，未完成机型优先留待下次查询
+  OTA_MAX_SECONDS 本轮查询时间预算（0 为不限时）
+  OTA_TIMEOUT   单次网络读取超时（默认 30 秒）
 """
 
 import json
@@ -59,9 +60,10 @@ MAX_ROUNDS = int(os.environ.get("OTA_MAX_ROUNDS", "15"))
 MAX_EMPTY = int(os.environ.get("OTA_MAX_EMPTY", "3"))
 MAX_SEEDS = int(os.environ.get("OTA_MAX_SEEDS", "3"))
 LIMIT = int(os.environ.get("OTA_LIMIT", "0") or "0")
-TIMEOUT = 30
+TIMEOUT = (3.05, float(os.environ.get("OTA_TIMEOUT", "30")))
 REGION_CODE = "97"  # CN 国行
-DEADLINE = time.monotonic() + int(os.environ.get("OTA_MAX_SECONDS", "2700"))
+_budget = int(os.environ.get("OTA_MAX_SECONDS", "2700"))
+DEADLINE = time.monotonic() + _budget if _budget > 0 else float('inf')
 
 
 def version_ts(v):
@@ -100,6 +102,7 @@ def build_seeds(rows):
                     "型号": str(it.get("型号") or "").strip().upper() or "",
                     "版本": vers,
                     "地区": str(it.get("地区") or "CN").upper(),
+                    "查询型号": str(it.get("查询型号") or "").strip(),
                 })
             if out:
                 out.sort(key=lambda x: (x["品牌"], x["机型"], x["型号"]))
@@ -142,7 +145,7 @@ def build_seeds(rows):
     return out
 
 
-def chain_query(dev):
+def chain_query(dev, trace=None):
     """对单个机型做种子+链式查询，返回新记录列表。"""
     model = dev["型号"]
     region = dev.get("地区") or "CN"
@@ -155,8 +158,10 @@ def chain_query(dev):
     order = order or SERVER_ORDER[region]
     found = []          # (ota_version, version_name, link, md5, size, security)
     seen_ota = set()
+    queried = set()      # 已成功查询的节点不再沿历史种子重复走同一条链
 
-    for seed in dev["版本"][:MAX_SEEDS]:
+    selected_seeds = dev["版本"][:MAX_SEEDS] if MAX_SEEDS > 0 else dev["版本"]
+    for seed in selected_seeds:
         if time.monotonic() >= DEADLINE:
             break
         current = seed
@@ -164,8 +169,13 @@ def chain_query(dev):
         for _ in range(MAX_ROUNDS):
             if time.monotonic() >= DEADLINE:
                 break
+            if current in queried:
+                break
+            if trace is not None:
+                trace.append(current)
             content, region_num = query_with_retry(
-                model, current, nv, order, timeout=TIMEOUT
+                model, current, nv, order, timeout=TIMEOUT,
+                **({'model_override': dev['查询型号']} if dev.get('查询型号') else {}),
             )
             if content is None:
                 empty += 1
@@ -173,6 +183,7 @@ def chain_query(dev):
                     break
                 time.sleep(0.4)
                 continue
+            queried.add(current)
             new_ota = content.get("realOtaVersion") or content.get("otaVersion") or ""
             dl, md5, size = extract_download(content)
             if not new_ota or new_ota == current or not dl:
@@ -182,7 +193,9 @@ def chain_query(dev):
                 time.sleep(0.4)
                 continue
             if new_ota in seen_ota:
-                # 已经发现过，不再重复记录；继续尝试更深一层
+                if new_ota in queried:
+                    break
+                # 已发现但尚未查询的链尾仍需继续。
                 current = new_ota
                 empty = 0
                 time.sleep(0.3)

@@ -3,7 +3,7 @@
 OPPO / 一加 / 真我 国行 ROM（卡刷包 / 线刷包）版本链接查询网站。
 
 - 前端：纯静态页面，源码位于 `src/`，部署前生成 `public/` 中的混淆版本
-- 数据源：`database/OPLUS全部版本信息_CN_标准格式.json`（13,934 条）
+- 数据源：`database/OPLUS全部版本信息_CN_标准格式.json`（数量以生成统计为准）
 - 更新：GitHub Actions 每天自动跑 OTA 查询，新版本合并回数据库并重新生成站点数据
 - 部署：Cloudflare Pages + 独立 Durable Object 会话 Worker
 
@@ -43,6 +43,15 @@ Pages 项目的敏感值必须使用 Cloudflare Secret 保存，至少包括：
 Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终确认；绑定前保留现有生产域名。
 
 ## 每日更新
+
+### 本地目录整合 / 最终链接复制（2026-10-31）
+
+- 两份 `oneplus_ota_final.json` 按校验和保存到 `ota/sources/local_catalogs/`，国行合并到网站库，海外按地区独立归档。
+- `ota/extract_catalog_meta.py` 用 HTTP Range 读取固件元数据并缓存真实 OTA 版本，未取得版本时保留明确状态；显示版本号不冒充 OTA 种子。
+- `OTA_MAX_SEEDS=0` 会遍历全部真实 OTA 种子；`OTA_MAX_SECONDS=0` 不设本轮时间截止。查询仍保持公开更新通道，且保留原始成功查询型号。
+- 网页链接结果仅提供复制按钮。ColorOS 16/17 的 `downloadCheck` 均由服务端发送 `HEAD`、`userid: oplus-ota|`，只返回最终包链接，不向浏览器下发中转地址。
+- 普通直链不再重复 HEAD；相同签名请求合并，成功结果短时缓存，外部请求有超时。签名失败时不回退到原始 `downloadCheck`。
+- 下载查询优先读取 32 个 AES-GCM 分桶之一，并在 Worker 内短时缓存，不再每次下载、解密和扫描整份数据库。旧整库接口与回退保留，新增分桶不包含海外数据。
 
 ### 零版本机型发现 / 型号屏蔽（2026-10-31）
 

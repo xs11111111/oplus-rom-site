@@ -15,6 +15,7 @@ import json
 import os
 import re
 import sys
+import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 _HERE = os.path.dirname(os.path.abspath(__file__))
@@ -22,6 +23,90 @@ if _HERE not in sys.path:
     sys.path.insert(0, _HERE)
 
 import oplus_cloud_core as cc  # noqa: E402
+
+
+class _MetadataHttpSource(cc.HttpSource):
+    """Keep metadata reads bounded; optionally validate every redirect authority."""
+
+    def __init__(self, url, timeout, url_validator=None):
+        self._url_validator = url_validator
+        super().__init__(url, timeout=timeout, retries=1)
+
+    def _request(self, headers):
+        validator = self._url_validator
+        if validator and not validator(self.url):
+            raise cc.SourceError("Unapproved download URL")
+
+        class RedirectGuard(urllib.request.HTTPRedirectHandler):
+            def redirect_request(self, req, fp, code, msg, hdrs, newurl):
+                if validator and not validator(newurl):
+                    raise cc.SourceError("Unapproved download redirect")
+                return super().redirect_request(req, fp, code, msg, hdrs, newurl)
+
+        # Use the normal system proxy behavior, without reading/storing credentials.
+        opener = urllib.request.build_opener(RedirectGuard())
+        request = urllib.request.Request(self.url, headers=headers)
+        return opener.open(request, timeout=self.timeout)
+
+    def _probe(self):
+        # Do not fall back to an unbounded/non-Range request on an error.
+        headers = dict(self.headers, Range="bytes=0-0")
+        with self._request_retry(headers) as response:
+            match = re.fullmatch(r"bytes 0-0/(\d+)", response.headers.get("Content-Range", ""))
+            if self._status(response) != 206 or not match:
+                raise cc.SourceError("Server does not support HTTP Range")
+            self._size = int(match.group(1))
+            if self._size <= 0:
+                raise cc.SourceError("Invalid remote file size")
+
+    def read_at(self, offset, length):
+        if length <= 0:
+            return b""
+        if offset < 0 or length > 2 * 1024 * 1024 or offset + length > self.size:
+            raise cc.SourceError("Metadata Range exceeds bounds")
+        headers = dict(self.headers, Range=f"bytes={offset}-{offset + length - 1}")
+        with self._request_retry(headers) as response:
+            expected = f"bytes {offset}-{offset + length - 1}/{self.size}"
+            if self._status(response) != 206 or response.headers.get("Content-Range") != expected:
+                raise cc.SourceError("Server ignored metadata Range")
+            data = response.read(length + 1)
+            if len(data) != length:
+                raise cc.SourceError("Incomplete metadata Range")
+            return data
+
+
+class _MetadataBudget:
+    """Bound total ZIP-directory/text reads, even for an invalid remote ZIP."""
+
+    def __init__(self, source):
+        self.source = source
+        self.remaining = 16 * 1024 * 1024
+        self.errors = []
+
+    @property
+    def size(self):
+        return self.source.size
+
+    def read_at(self, offset, length):
+        try:
+            if length > self.remaining:
+                raise cc.SourceError("Metadata read budget exceeded")
+            self.remaining -= length
+            return self.source.read_at(offset, length)
+        except Exception as exc:
+            self.errors.append(exc)
+            raise
+
+
+def _read_metadata_text(src, entries, name):
+    value = cc.read_small_zip_text(src, entries, name)
+    if name in entries and value is None:
+        # The core helper swallows network/decompression errors. Surface them so
+        # a timed-out metadata read is retryable instead of being called absent.
+        if src.errors:
+            raise src.errors[-1]
+        raise cc.SourceError("Unable to read metadata text entry")
+    return value
 
 
 def parse_kv(text):
@@ -35,7 +120,7 @@ def parse_kv(text):
     return d
 
 
-def extract_ota_meta(url, typ="卡刷包", timeout=45):
+def extract_ota_meta(url, typ="卡刷包", timeout=45, *, url_validator=None):
     """对单个链接做云提取，返回:
     {version_name, security_patch, ota_target_version, persist_bluetooth_sar,
      status, error}
@@ -45,18 +130,28 @@ def extract_ota_meta(url, typ="卡刷包", timeout=45):
         "security_patch": "",
         "ota_target_version": "",
         "persist_bluetooth_sar": "",
+        "ota_field": "",
         "status": "ok",
         "error": "",
     }
     if not url:
         result.update(status="失败", error="链接为空")
         return result
+    source = None
     try:
-        src = cc.open_source(url)
+        if timeout <= 0:
+            raise ValueError("timeout must be positive")
+        if cc.is_url(url):
+            source = _MetadataHttpSource(url, timeout, url_validator)
+        else:
+            if url_validator:
+                raise ValueError("Only official HTTPS URLs are permitted")
+            source = cc.open_source(url)
+        src = _MetadataBudget(source)
         entries = cc.parse_zip_entries(src)
         if typ == "卡刷包":
-            meta = cc.read_small_zip_text(src, entries, "META-INF/com/android/metadata")
-            props = cc.read_small_zip_text(src, entries, "payload_properties.txt")
+            meta = _read_metadata_text(src, entries, "META-INF/com/android/metadata")
+            props = _read_metadata_text(src, entries, "payload_properties.txt")
             m = parse_kv(meta)
             p = parse_kv(props)
             vn = (
@@ -72,25 +167,29 @@ def extract_ota_meta(url, typ="卡刷包", timeout=45):
                 or m.get("post-security-patch-level")
                 or ""
             )
-            otv = p.get("ota_target_version") or m.get("ota_version") or ""
-            bp = cc.read_small_zip_text(src, entries, "build.prop")
+            otv = (p.get("ota_target_version") or m.get("ota_target_version")
+                   or m.get("ota_version") or "")
+            bp = _read_metadata_text(src, entries, "build.prop")
             if not bp:
-                bp = cc.read_small_zip_text(src, entries, "SYSTEM/build.prop")
+                bp = _read_metadata_text(src, entries, "SYSTEM/build.prop")
             sar = parse_kv(bp).get("persist.bluetooth.support.sar", "") if bp else ""
             result.update(
                 version_name=vn,
                 security_patch=sp,
                 ota_target_version=otv,
                 persist_bluetooth_sar=sar,
+                ota_field=("payload_properties.txt:ota_target_version" if p.get("ota_target_version")
+                           else "META-INF/com/android/metadata:ota_target_version" if m.get("ota_target_version")
+                           else "META-INF/com/android/metadata:ota_version" if m.get("ota_version") else ""),
             )
             if not (vn or sp or otv):
                 result.update(status="无字段", error="包内未找到所需字段")
         else:  # 线刷包
-            bp = cc.read_small_zip_text(src, entries, "build.prop")
+            bp = _read_metadata_text(src, entries, "build.prop")
             if not bp:
-                bp = cc.read_small_zip_text(src, entries, "SYSTEM/build.prop")
+                bp = _read_metadata_text(src, entries, "SYSTEM/build.prop")
             if not bp:
-                bp = cc.read_small_zip_text(src, entries, "PRODUCT/build.prop")
+                bp = _read_metadata_text(src, entries, "PRODUCT/build.prop")
             b = parse_kv(bp)
             vn = b.get("ro.build.display.id") or ""
             sp = (
@@ -105,11 +204,15 @@ def extract_ota_meta(url, typ="卡刷包", timeout=45):
                 security_patch=sp,
                 ota_target_version=otv,
                 persist_bluetooth_sar=sar,
+                ota_field="build.prop:ro.build.version.ota" if otv else "",
             )
             if not (vn or sp or otv):
                 result.update(status="无字段", error="包内未找到所需字段")
     except Exception as e:
         result.update(status="失败", error=f"{type(e).__name__}: {e}")
+    finally:
+        if source is not None and hasattr(source, "close"):
+            source.close()
     return result
 
 
