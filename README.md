@@ -46,6 +46,7 @@ Pages 默认域名是否可创建必须由 Cloudflare 在登录状态下最终�
 
 ### 本地目录整合 / 最终链接复制（2026-10-31）
 
+- 按用户确认的卡刷类型补录 `直链结果_最终.json`：365 条非 16/17 国行记录中，357 条通过官方直链单字节 Range 校验并加入卡刷库；8 条返回 404，保留在 `ota/direct_card_import_20261031.json` 待补。已有 OTA 版本及补丁字段沿用来源，来源为空时保持为空。
 - 两份 `oneplus_ota_final.json` 按校验和保存到 `ota/sources/local_catalogs/`，国行合并到网站库，海外按地区独立归档。
 - `ota/extract_catalog_meta.py` 用 HTTP Range 读取固件元数据并缓存真实 OTA 版本，未取得版本时保留明确状态；显示版本号不冒充 OTA 种子。
 - `OTA_MAX_SEEDS=0` 会遍历全部真实 OTA 种子；`OTA_MAX_SECONDS=0` 不设本轮时间截止。查询仍保持公开更新通道，且保留原始成功查询型号。
