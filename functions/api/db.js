@@ -64,7 +64,7 @@ async function loadDbText(env) {
     if (raw) return raw;
   } catch (e) { /* 忽略 */ }
   try {
-    const url = 'https://raw.githubusercontent.com/xs807/oplus-rom-site/main/database/' +
+    const url = 'https://raw.githubusercontent.com/xs11111111/oplus-rom-site/main/database/' +
       encodeURIComponent(DB_NAME);
     const r = await fetch(url, { headers: { 'User-Agent': 'xsroot-site' } });
     if (r.ok) {
