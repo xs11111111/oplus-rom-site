@@ -1,11 +1,11 @@
 // OPLUS ROM 查询前端
-// 左：品牌（横向）→ 机型（竖直靠左）
-// 右：版本详情 → 点击获取链接 → 人机验证 → 自动显示最终链接
+// 跨品牌查询、固件工作台与现有下载验证流程
 (function () {
   "use strict";
   var SERVER = "";
-  var dataCache = {};
-  var metaCache = null;
+  var dataCache = Object.create(null);
+  var dataLoads = Object.create(null);
+  var metaLoad = null;
   var curBrand = "";
   var curModel = "";
   var curModelName = "";
@@ -13,7 +13,14 @@
   var captchaPayload = "";
   var captchaWidget = null;
   var pendingDownload = null;
-  var titleTimer = null;
+  var brandRequest = 0;
+  var packageFilter = "all";
+  var searchTimer = null;
+  var searchRequest = 0;
+  var recentKey = "rom-archive-recent-v1";
+  var brandOrder = ["OPPO", "一加", "真我", "vivo", "iQOO", "联想"];
+  var numberFormat = new Intl.NumberFormat("zh-CN");
+  var brandSymbols = { "OPPO": "O", "真我": "R", "vivo": "V", "一加": "1+", "iQOO": "iQ", "联想": "L" };
 
   function $(id) { return document.getElementById(id); }
   function esc(s) {
@@ -56,22 +63,206 @@
   }
 
   // ---------- 数据 ----------
-  async function loadMeta() {
-    if (metaCache) return metaCache;
-    var r = await fetch("data/meta.json");
-    if (!r.ok) throw new Error("数据加载失败");
-    metaCache = await r.json();
-    return metaCache;
+  function loadMeta() {
+    if (!metaLoad) {
+      metaLoad = readCatalog("data/meta.json").catch(function (e) { metaLoad = null; throw e; });
+    }
+    return metaLoad;
   }
+
+  async function readCatalog(url) {
+    var r = await fetch(url);
+    if (!r.ok) throw new Error("数据加载失败");
+    return r.json();
+  }
+
   async function loadBrand(brand) {
     if (dataCache[brand]) return dataCache[brand];
-    var map = { "OPPO": "oppo.json", "一加": "oneplus.json", "真我": "realme.json",
-                "联想": "lenovo.json", "vivo": "vivo.json", "iQOO": "iqoo.json" };
-    var r = await fetch("data/" + (map[brand] || "oppo.json"));
-    if (!r.ok) throw new Error("数据加载失败");
-    var j = await r.json();
-    dataCache[brand] = j;
-    return j;
+    if (!dataLoads[brand]) {
+      var meta = await loadMeta();
+      if (dataCache[brand]) return dataCache[brand];
+      if (dataLoads[brand]) return dataLoads[brand];
+      var brands = meta["品牌"] || {};
+      var file = Object.prototype.hasOwnProperty.call(brands, brand) && brands[brand] && brands[brand]["文件"];
+      if (!file || !/^[a-z0-9_-]+[.]json$/i.test(file)) throw new Error("品牌目录不可用");
+      dataLoads[brand] = readCatalog("data/" + file).then(function (catalog) {
+        dataCache[brand] = catalog;
+        return catalog;
+      }).finally(function () { delete dataLoads[brand]; });
+    }
+    return dataLoads[brand];
+  }
+
+  function orderedBrands(brands) {
+    var names = Object.keys(brands);
+    return brandOrder.filter(function (name) { return names.indexOf(name) >= 0; })
+      .concat(names.filter(function (name) { return brandOrder.indexOf(name) < 0; }));
+  }
+
+  // ---------- 档案搜索与最近查看 ----------
+  function queryKey(value) {
+    return String(value || "").normalize("NFKC").toLowerCase().replace(/[\s_-]+/g, "");
+  }
+
+  function matchRank(query, code, label, brand) {
+    if (query === code) return 0;
+    if (query === label) return 1;
+    if (code.startsWith(query) || label.startsWith(query)) return 2;
+    if (code.includes(query) || label.includes(query) || (brand + label + code).includes(query)) return 3;
+    return -1;
+  }
+
+  function deviceButton(device, onChoose) {
+    var el = document.createElement("button");
+    el.type = "button";
+    el.className = "device-jump";
+    el.innerHTML = '<span class="jump-brand">' + esc(device.brand) + '</span>' +
+      '<span class="jump-device"><b>' + esc(device.name) + '</b><small>' + esc(device.code) + '</small></span>' +
+      '<span class="jump-arrow" aria-hidden="true">↗</span>';
+    el.onclick = function () { onChoose(device); };
+    return el;
+  }
+
+  function closeSearch() {
+    searchRequest++;
+    clearTimeout(searchTimer);
+    $("catalogMatches").classList.add("hidden");
+  }
+
+  async function searchCatalog(moveFocus) {
+    clearTimeout(searchTimer);
+    var request = ++searchRequest;
+    var input = $("catalogSearch");
+    var typed = input.value.trim();
+    var key = queryKey(typed);
+    var results = $("searchResults");
+    var feedback = $("searchFeedback");
+    results.replaceChildren();
+    if (!key) {
+      if (moveFocus) {
+        feedback.textContent = "输入机型或型号后开始搜索。";
+        $("catalogMatches").classList.remove("hidden");
+        input.focus();
+      } else {
+        closeSearch();
+      }
+      return;
+    }
+    $("catalogMatches").classList.remove("hidden");
+    feedback.textContent = "正在查找机型…";
+    try {
+      var meta = await loadMeta();
+      var names = orderedBrands(meta["品牌"] || {});
+      var catalogs = await Promise.allSettled(names.map(loadBrand));
+      if (request !== searchRequest) return;
+      var entries = [], failed = 0;
+      catalogs.forEach(function (result, i) {
+        if (result.status !== "fulfilled") { failed++; return; }
+        var brand = names[i];
+        var seen = new Set();
+        (result.value["机型"] || []).forEach(function (model) {
+          var code = String(model["型号"] || "");
+          var name = String(model["机型"] || code);
+          if (!code || seen.has(code)) return;
+          var rank = matchRank(key, queryKey(code), queryKey(name), queryKey(brand));
+          if (rank < 0) return;
+          seen.add(code);
+          entries.push({ brand: brand, code: code, name: name, rank: rank });
+        });
+      });
+      entries.sort(function (a, b) { return a.rank - b.rank; });
+      var failureMessage = failed ? " · " + failed + " 个品牌未能加载" : "";
+      feedback.textContent = entries.length ?
+        "找到 " + numberFormat.format(entries.length) + " 款机型" + (entries.length > 8 ? "，显示最匹配的 8 款" : "") + failureMessage :
+        "没有找到匹配的机型" + failureMessage;
+      entries.slice(0, 8).forEach(function (device) { results.appendChild(deviceButton(device, openCatalogDevice)); });
+      if (moveFocus && results.firstElementChild && document.activeElement === input) results.firstElementChild.focus();
+    } catch (e) {
+      if (request === searchRequest) feedback.textContent = "目录加载失败，请重新搜索。";
+    }
+  }
+
+  function readRecent() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(recentKey) || "[]");
+      return Array.isArray(saved) ? saved.filter(function (entry) {
+        return entry && [entry.brand, entry.code, entry.name].every(function (value) { return typeof value === "string" && value.length <= 120; });
+      }).slice(0, 4) : [];
+    } catch (e) { return []; }
+  }
+
+  function paintRecent() {
+    var devices = readRecent();
+    var list = $("recentList");
+    list.replaceChildren();
+    devices.forEach(function (device) { list.appendChild(deviceButton(device, openCatalogDevice)); });
+    $("recentArea").classList.toggle("hidden", !devices.length);
+    $("emptyGuide").classList.toggle("hidden", !!devices.length);
+  }
+
+  function rememberDevice(device) {
+    var recent = readRecent().filter(function (saved) { return saved.brand !== device.brand || saved.code !== device.code; });
+    try { localStorage.setItem(recentKey, JSON.stringify([device].concat(recent).slice(0, 4))); } catch (e) { /* 存储不可用时不阻塞查询 */ }
+    paintRecent();
+  }
+
+  async function openCatalogDevice(device) {
+    if (!$("catalogMatches").classList.contains("hidden")) $("catalogSearch").value = device.name;
+    closeSearch();
+    if (await selectBrand(device.brand)) {
+      var opened = await selectModel(device.code, device.name, true);
+      if (!opened) toast("未能打开该机型，请重新搜索。");
+    }
+  }
+
+  function bindExplorer() {
+    var input = $("catalogSearch");
+    input.addEventListener("input", function (ev) {
+      if (ev.isComposing) return;
+      closeSearch();
+      if (queryKey(input.value)) searchTimer = setTimeout(function () { searchCatalog(false); }, 160);
+    });
+    input.addEventListener("compositionend", function () { searchCatalog(false); });
+    $("catalogForm").addEventListener("submit", function (ev) {
+      ev.preventDefault();
+      input.focus();
+      searchCatalog(true);
+    });
+    $("searchArea").addEventListener("keydown", function (ev) {
+      if (ev.isComposing || $("catalogMatches").classList.contains("hidden")) return;
+      if (ev.key === "Escape") {
+        ev.preventDefault();
+        closeSearch();
+        input.focus();
+      } else if (ev.key === "ArrowDown" || ev.key === "ArrowUp") {
+        var buttons = Array.from($("searchResults").querySelectorAll("button"));
+        if (!buttons.length) return;
+        ev.preventDefault();
+        var focused = buttons.indexOf(document.activeElement);
+        var next = ev.key === "ArrowDown" ? Math.min(focused + 1, buttons.length - 1) : focused - 1;
+        (buttons[next] || input).focus();
+      }
+    });
+    document.addEventListener("pointerdown", function (ev) {
+      if (!$("searchArea").contains(ev.target)) closeSearch();
+    });
+    $("searchArea").addEventListener("focusout", function (ev) {
+      if (ev.relatedTarget && !$("searchArea").contains(ev.relatedTarget)) closeSearch();
+    });
+    Array.from(document.querySelectorAll("[data-query]")).forEach(function (el) {
+      el.onclick = function () {
+        input.value = el.getAttribute("data-query");
+        input.focus();
+        searchCatalog(false);
+      };
+    });
+    Array.from($("packageFilters").querySelectorAll("button")).forEach(function (el) {
+      el.onclick = function () {
+        packageFilter = el.getAttribute("data-filter");
+        renderVersions();
+      };
+    });
+    paintRecent();
   }
 
   // ---------- 同源 CAP/WASM 验证，仅在点击获取链接后开始 ----------
@@ -134,50 +325,85 @@
     }
   }
 
-  // ---------- 品牌（横向） ----------
+  // ---------- 品牌导航 ----------
   async function initBrands() {
+    bindExplorer();
     try {
       var meta = await loadMeta();
       var upd = $("updatedAt");
-      if (upd) upd.textContent = "数据更新时间：" + (meta["生成时间"] || "");
+      var date = String(meta["生成时间"] || "").match(/^(\d{4}-\d{2}-\d{2})/);
+      if (date) {
+        upd.textContent = "目录更新于 " + date[1];
+        upd.dateTime = date[1];
+        upd.title = String(meta["生成时间"]);
+      } else {
+        upd.textContent = "暂无目录更新时间";
+      }
       var brands = meta["品牌"] || {};
+      var names = orderedBrands(brands);
+      var models = 0, versions = 0;
       var box = $("brandList"); box.innerHTML = "";
-      Object.keys(brands).forEach(function (b) {
+      names.forEach(function (b) {
         var st = brands[b] || {};
-        var el = document.createElement("div");
+        var count = Number(st["机型数"]) || 0;
+        models += count;
+        versions += Number(st["版本数"]) || 0;
+        var el = document.createElement("button");
+        el.type = "button";
         el.className = "brand-item";
         el.setAttribute("data-brand", b);
-        el.innerHTML = '<span class="bi-name">' + esc(b) + '</span>' +
-                       '<span class="bi-stat">' + (st["机型数"] || 0) + '</span>';
+        el.setAttribute("aria-pressed", "false");
+        el.innerHTML = '<span class="brand-symbol" aria-hidden="true">' + esc(brandSymbols[b] || b.charAt(0)) + '</span>' +
+          '<span class="brand-label"><span class="bi-name">' + esc(b) + '</span>' +
+          '<span class="bi-stat" aria-label="' + numberFormat.format(count) + ' 款机型">' + numberFormat.format(count) + '</span></span>';
         el.onclick = function () { selectBrand(b); };
         box.appendChild(el);
       });
-      $("footBrands").textContent = Object.keys(brands).join(" · ");
-      var first = Object.keys(brands)[0];
-      if (first) selectBrand(first);
+      $("catalogBrands").textContent = numberFormat.format(names.length);
+      $("catalogModels").textContent = numberFormat.format(models);
+      var stats = meta["统计"] || {};
+      $("catalogVersions").textContent = numberFormat.format(stats["总版本数"] == null ? versions : Number(stats["总版本数"]));
+      $("footBrands").textContent = names.join(" · ");
+      if (names.length && !curBrand) selectBrand(names[0]);
+      else box.innerHTML = '<p class="loading">暂无收录品牌</p>';
     } catch (e) {
+      $("updatedAt").textContent = "目录暂不可用";
       $("brandList").innerHTML = '<div class="loading">加载失败：' + esc(e.message) + '</div>';
     }
   }
 
   async function selectBrand(b) {
+    var request = ++brandRequest;
     curBrand = b; curModel = ""; curModelName = ""; curVersions = [];
     Array.prototype.forEach.call(document.querySelectorAll(".brand-item"), function (el) {
-      el.classList.toggle("active", el.getAttribute("data-brand") === b);
+      setPressed(el, el.getAttribute("data-brand") === b);
     });
     $("versionList").innerHTML = "";
-    $("contentHead").textContent = "请在左侧选择机型";
+    $("versionEmpty").classList.remove("hidden");
+    $("packageFilters").classList.add("hidden");
+    $("resultsHeading").textContent = "版本档案";
+    $("contentHead").textContent = "选择一款机型，查看对应的版本和刷包。";
+    $("modelSearch").value = "";
+    $("modelSearch").disabled = true;
     $("modelList").innerHTML = '<div class="loading">加载机型中…</div>';
     $("modelCount").textContent = "";
     try {
       var d = await loadBrand(b);
+      if (request !== brandRequest) return false;
       renderModels(d["机型"] || [], d["版本"] || []);
+      return true;
     } catch (e) {
-      $("modelList").innerHTML = '<div class="loading">加载机型失败：' + esc(e.message) + '</div>';
+      if (request === brandRequest) $("modelList").innerHTML = '<div class="loading">加载机型失败：' + esc(e.message) + '</div>';
+      return false;
     }
   }
 
-  // ---------- 机型（竖直、靠左） ----------
+  function setPressed(el, active) {
+    el.classList.toggle("active", active);
+    el.setAttribute("aria-pressed", String(active));
+  }
+
+  // ---------- 机型 ----------
   function renderModels(models, versions) {
     var box = $("modelList");
     var recordsByModel = Object.create(null), versionCounts = Object.create(null);
@@ -188,29 +414,31 @@
     Object.keys(recordsByModel).forEach(function (code) {
       versionCounts[code] = groupVersions(recordsByModel[code]).length;
     });
-    $("modelCount").textContent = models.length + " 个";
     function paint(list) {
       box.innerHTML = "";
-      if (!list.length) { box.innerHTML = '<div class="loading">没有匹配的机型</div>'; return; }
+      box.scrollTop = 0;
+      $("modelCount").textContent = list.length === models.length ? models.length + " 款" : list.length + " / " + models.length + " 款";
+      if (!list.length) { box.innerHTML = '<div class="loading">' + (models.length ? "没有匹配的机型" : "该品牌暂无收录机型") + '</div>'; return; }
       list.forEach(function (m) {
-        var el = document.createElement("div");
+        var el = document.createElement("button");
+        el.type = "button";
         el.className = "model-item";
         el.setAttribute("data-model", String(m["型号"] || ""));
-        el.innerHTML = '<div class="mi-name">' + esc(m["机型"] || "") + '</div>' +
-                       '<div class="mi-sub">' + esc(m["型号"] || "") + " · " + (versionCounts[String(m["型号"] || "").toUpperCase()] || 0) + " 个版本</div>";
+        setPressed(el, Boolean(curModel && m["型号"] === curModel));
+        el.innerHTML = '<span class="mi-name">' + esc(m["机型"] || "") + '</span>' +
+                       '<span class="mi-sub">' + esc(m["型号"] || "") + " · " + (versionCounts[String(m["型号"] || "").toUpperCase()] || 0) + " 个版本</span>";
         el.onclick = function () { selectModel(m["型号"] || "", m["机型"] || ""); };
         box.appendChild(el);
       });
     }
     paint(models);
     var search = $("modelSearch");
-    search.value = "";
+    search.disabled = false;
     search.oninput = function () {
-      var q = this.value.trim().toLowerCase();
+      var q = queryKey(this.value);
       if (!q) { paint(models); return; }
       paint(models.filter(function (m) {
-        return String(m["机型"] || "").toLowerCase().indexOf(q) >= 0 ||
-               String(m["型号"] || "").toLowerCase().indexOf(q) >= 0;
+        return queryKey(m["机型"]).includes(q) || queryKey(m["型号"]).includes(q);
       }));
     };
   }
@@ -267,23 +495,55 @@
     return order.map(function (k) { return map[k]; });
   }
 
-  async function selectModel(model, name) {
+  function typeKey(type) {
+    return String(type || "").includes("线刷") ? "flash" : String(type || "").includes("卡刷") ? "card" : "other";
+  }
+
+  async function selectModel(model, name, jump) {
+    if (!model) return false;
+    var request = brandRequest;
+    var brand = curBrand;
     curModel = model; curModelName = name;
+    packageFilter = "all";
     Array.prototype.forEach.call(document.querySelectorAll(".model-item"), function (el) {
-      el.classList.toggle("active", el.getAttribute("data-model") === model);
+      setPressed(el, el.getAttribute("data-model") === model);
     });
     try {
-      var d = await loadBrand(curBrand);
+      var d = await loadBrand(brand);
+      if (request !== brandRequest || curModel !== model) return false;
+      var selected = (d["机型"] || []).find(function (entry) { return entry["型号"] === model; });
+      if (!selected) {
+        curModel = ""; curModelName = "";
+        return false;
+      }
+      curModelName = selected["机型"] || model;
       curVersions = (d["版本"] || []).filter(function (v) {
         return String(v["型号"] || "").toUpperCase() === String(model).toUpperCase();
       });
+      rememberDevice({ brand: brand, code: model, name: curModelName });
       renderVersions();
-    } catch (e) { toast("加载版本失败：" + e.message); }
+      if (jump) {
+        var active = $("modelList").querySelector(".active");
+        var list = $("modelList");
+        if (active && active.getBoundingClientRect().bottom > list.getBoundingClientRect().bottom) {
+          list.scrollTop += active.getBoundingClientRect().top - list.getBoundingClientRect().top;
+        }
+      }
+      if (jump || window.matchMedia("(max-width: 720px)").matches) {
+        $("resultsHeading").focus({ preventScroll: true });
+        $("results").scrollIntoView({ block: "start" });
+      }
+      return true;
+    } catch (e) {
+      if (request === brandRequest && curModel === model) toast("加载版本失败：" + e.message);
+      return false;
+    }
   }
 
   function renderVersions() {
     var box = $("versionList");
     box.innerHTML = "";
+    $("versionEmpty").classList.add("hidden");
     var groups = groupVersions(curVersions);
     // 统计同一版本号下存在的变体（用于标注「标准版 / 摄影师版」）
     var variantMap = {};
@@ -292,10 +552,22 @@
       if (!variantMap[bk]) variantMap[bk] = {};
       variantMap[bk][variantOf(g[0]) || "STD"] = true;
     });
-    $("contentHead").innerHTML = '<b>' + esc(curModelName) + '</b> <span class="ch-sub">' + esc(curModel) +
-      " · " + groups.length + ' 个版本（点击尾部「线刷包 / 卡刷包」查看详情与链接）</span>';
+    $("resultsHeading").textContent = curModelName;
+    $("contentHead").textContent = curBrand + " / " + curModel + " · " + numberFormat.format(groups.length) + " 个版本";
+    $("packageFilters").classList.toggle("hidden", !groups.length);
+    Array.from($("packageFilters").querySelectorAll("button")).forEach(function (el) {
+      setPressed(el, el.getAttribute("data-filter") === packageFilter);
+    });
     if (!groups.length) {
       box.innerHTML = '<div class="loading">该机型暂无版本记录</div>';
+      return;
+    }
+    var displayed = packageFilter === "all" ? groups : groups.filter(function (g) {
+      return g.some(function (v) { return typeKey(v["类型"]) === packageFilter; });
+    });
+    $("filterCount").textContent = numberFormat.format(displayed.length) + " 项";
+    if (!displayed.length) {
+      box.innerHTML = '<div class="loading">该机型没有这种刷包。可切回「全部」查看已收录版本。</div>';
       return;
     }
     // 版本列表排序：按版本号数字段降序（新版本在前，保证连贯）
@@ -307,7 +579,7 @@
       if (m2) return [parseInt(m2[1], 10), m2[2].charCodeAt(0) - 65, parseInt(m2[3], 10)];
       return [0, 0, 0];
     }
-    groups.sort(function (a, b) {
+    displayed.sort(function (a, b) {
       var ra = verRank(a), rb = verRank(b);
       var nseg = Math.max(ra.length, rb.length);
       for (var i = 0; i < nseg; i++) {
@@ -321,7 +593,7 @@
       return vorder(a) - vorder(b);
     });
 
-    groups.forEach(function (g) {
+    displayed.forEach(function (g) {
       var el = document.createElement("div");
       el.className = "version-item";
       // 主版本：优先不带日期后缀，取最长（最完整），并统一去掉型号前缀
@@ -332,19 +604,21 @@
       var main = displayVer(pool[0] || "");
 
       // 按类型分组（线刷包 / 卡刷包）
-      var byType = {};
+      var byType = Object.create(null);
       g.forEach(function (v) {
         var t = String(v["类型"] || "").trim() || "其他";
         (byType[t] = byType[t] || []).push(v);
       });
-      var order = Object.keys(byType).sort(function (a, b) {
+      var order = Object.keys(byType).filter(function (t) {
+        return packageFilter === "all" || typeKey(t) === packageFilter;
+      }).sort(function (a, b) {
         var wa = a.indexOf("线刷") >= 0 ? 0 : a.indexOf("卡刷") >= 0 ? 1 : 2;
         var wb = b.indexOf("线刷") >= 0 ? 0 : b.indexOf("卡刷") >= 0 ? 1 : 2;
         return wa - wb;
       });
       var chips = order.map(function (t) {
-        var cls = t.indexOf("线刷") >= 0 ? "flash" : t.indexOf("卡刷") >= 0 ? "card" : "other";
-        return '<button class="type-chip ' + cls + '">' + esc(t) + '</button>';
+        var cls = typeKey(t);
+        return '<button type="button" class="type-chip ' + cls + '" aria-label="查看 ' + esc(main + " " + t) + ' 详情">' + esc(t) + '</button>';
       }).join("");
 
       // 变体标识：摄影师版（FLU）/ 与其并存时的标准版
@@ -370,8 +644,16 @@
   }
 
   // ---------- 弹窗：详细信息 + 人机验证 + 获取链接 ----------
-  function openModal() { $("modal").classList.remove("hidden"); }
-  function closeModal() { pendingDownload = null; captchaPayload = ""; captchaWidget = null; $("modal").classList.add("hidden"); $("modalBody").innerHTML = ""; }
+  function openModal() { $("modal").showModal(); }
+  function closeModal() {
+    var modal = $("modal");
+    if (!modal.open) return;
+    modal.close();
+    pendingDownload = null;
+    captchaPayload = "";
+    captchaWidget = null;
+    $("modalBody").innerHTML = "";
+  }
 
   function openDetail(recs, type) {
     if (!recs || !recs.length) return;
@@ -395,7 +677,7 @@
       '<div class="dt-captcha hidden" id="dtCaptcha"></div>' +
       '<div class="dt-actions">' +
         '<button class="btn primary" id="dtGet">获取链接</button>' +
-        '<span class="captcha-state" id="dtState">点击获取链接后进行人机验证</span>' +
+        '<span class="captcha-state" id="dtState" role="status">点击获取链接后进行人机验证</span>' +
       '</div>' +
       '<div class="dt-links" id="dtLinks"></div>';
 
@@ -536,6 +818,6 @@
   // ---------- 初始化 ----------
   $("modalClose").onclick = closeModal;
   $("modal").addEventListener("click", function (e) { if (e.target === $("modal")) closeModal(); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeModal(); });
+  $("modal").addEventListener("cancel", function (e) { e.preventDefault(); closeModal(); });
   initBrands();
 })();

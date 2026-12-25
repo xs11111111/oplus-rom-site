@@ -3,57 +3,136 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>OPLUS ROM 查询 · OPPO / 一加 / 真我 国行固件版本库</title>
-  <meta name="description" content="OPPO、一加、真我国行 ROM 卡刷/线刷版本链接查询（免登录，人机验证后获取下载链接）。">
+  <meta name="theme-color" content="#f7f8f4">
+  <title>固件档案 · 国行 ROM 查询</title>
+  <meta name="description" content="跨品牌搜索国行 ROM，按机型查看固件版本、卡刷包和线刷包。">
   <link rel="stylesheet" href="style.css">
   <script src="vendor/cap-config.js"></script>
   <script src="vendor/cap-widget.min.js" defer></script>
 </head>
 <body>
-  <main class="wrap">
-    <!-- 品牌：横向一行（最上方） -->
-    <div class="brand-bar">
-      <span class="brand-bar-label">品牌</span>
-      <div id="brandList" class="brand-row"><div class="loading">加载中…</div></div>
+  <a class="skip-link" href="#catalogSearch">跳到全库搜索</a>
+  <header class="masthead">
+    <div class="shell masthead-inner">
+      <a class="identity" href="./">
+        <span class="mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linejoin="round" stroke-linecap="round"><path d="M5 7h14v12H5zM4 4h16v3H4zM10 11h4m-2 0v4"/></svg>
+        </span>
+        <span class="identity-label"><b>固件档案</b><small>ROM ARCHIVE</small></span>
+      </a>
+      <nav class="site-nav" aria-label="页面导航"><a href="#catalogSearch" class="wide-link">全库搜索</a><a href="#workspace">固件工作台 <span aria-hidden="true">↘</span></a></nav>
+      <time id="updatedAt" class="updated">正在读取目录</time>
     </div>
+  </header>
 
-    <!-- 机型（左侧、靠左竖直向下）| 版本（右侧） -->
-    <div class="layout">
-      <aside class="sidebar">
-        <div class="side-block side-grow">
-          <div class="side-title"><span>机型</span><span id="modelCount" class="side-count"></span></div>
-          <input id="modelSearch" type="search" class="side-search"
-                 placeholder="搜索机型 / 型号，如：一加 13、PJZ110"
-                 autocomplete="off" spellcheck="false">
-          <div id="modelList" class="model-col"><div class="loading">请先选择品牌</div></div>
+  <main class="shell">
+    <section class="discovery" aria-labelledby="pageTitle">
+      <div class="discovery-main">
+        <p class="eyebrow">FIRMWARE INDEX <span aria-hidden="true"></span> 中国大陆</p>
+        <h1 id="pageTitle">找到你的固件<span aria-hidden="true">.</span></h1>
+        <p class="intro">知道机型名或型号，就能直接查到它的版本。不必先选品牌。</p>
+        <div class="catalog-search" id="searchArea">
+          <form id="catalogForm" role="search" aria-label="跨品牌搜索">
+            <label class="catalog-input">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round"><circle cx="10.8" cy="10.8" r="6.1"/><path d="m15.3 15.3 4.1 4.1"/></svg>
+              <input id="catalogSearch" type="search" aria-label="搜索所有品牌的机型" aria-controls="catalogMatches" placeholder="输入机型名或型号" autocomplete="off" spellcheck="false">
+            </label>
+            <button type="submit">搜索 <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="examples" aria-label="试试这些关键词">
+            <span>试搜</span>
+            <button type="button" data-query="一加 13">一加 13</button>
+            <button type="button" data-query="Find X">Find X</button>
+            <button type="button" data-query="RMX3708">RMX3708</button>
+          </div>
+          <div class="search-tray hidden" id="catalogMatches">
+            <p class="search-feedback" id="searchFeedback" role="status"></p>
+            <div id="searchResults" class="search-results" role="group" aria-label="匹配机型"></div>
+          </div>
         </div>
-      </aside>
+      </div>
 
-      <section class="content">
-        <div class="content-head" id="contentHead">请在左侧选择机型</div>
-        <div id="versionList" class="version-col"></div>
-      </section>
-    </div>
+      <aside class="catalog-card" aria-labelledby="catalogHeading">
+        <div class="catalog-label"><h2 id="catalogHeading">目录概览</h2><span aria-hidden="true">INDEX / CN</span></div>
+        <p class="catalog-total"><strong id="catalogVersions">—</strong><span>条固件版本记录</span></p>
+        <dl class="catalog-stats">
+          <div><dt>品牌</dt><dd id="catalogBrands">—</dd></div>
+          <div><dt>机型</dt><dd id="catalogModels">—</dd></div>
+        </dl>
+        <svg class="catalog-graphic" aria-hidden="true" width="245" height="220" viewBox="0 0 245 220" fill="none">
+          <path d="M163 57v80m-40-40h80m-68-28 56 56m0-56-56 56" stroke="#b1ebc9" opacity=".5"/>
+          <circle cx="163" cy="97" r="54" stroke="#b1ebc9" opacity=".32"/>
+          <circle cx="163" cy="97" r="70" stroke="#b1ebc9" stroke-dasharray="2 5" opacity=".42"/>
+          <circle cx="163" cy="97" r="88" stroke="#b1ebc9" opacity=".25"/>
+          <circle cx="163" cy="97" r="106" stroke="#b1ebc9" opacity=".14"/>
+          <path d="M163 78a19 19 0 1 0 19 19m-19-19v19h19" stroke="#b1ebc9" stroke-width="2"/>
+          <circle cx="126" cy="51" r="3" fill="#b1ebc9"/><circle cx="196" cy="152" r="2" fill="#b1ebc9"/>
+        </svg>
+      </aside>
+    </section>
+
+    <section class="workbench" id="workspace" aria-labelledby="workspaceTitle">
+      <div class="workbench-header"><div><p class="eyebrow">DEVICE EXPLORER</p><h2 id="workspaceTitle">固件工作台</h2></div><p>按品牌浏览，或从搜索结果直达机型</p></div>
+      <div class="explorer">
+        <nav class="brand-pane" aria-labelledby="brandHeading">
+          <h3 id="brandHeading" class="pane-label">品牌目录</h3>
+          <div id="brandList" class="brand-nav" role="group" aria-labelledby="brandHeading"><p class="loading">正在加载品牌…</p></div>
+        </nav>
+
+        <section class="model-pane" aria-labelledby="modelHeading">
+          <div class="model-header">
+            <h3 id="modelHeading" class="pane-label">机型库</h3><span id="modelCount" class="model-count"></span>
+            <label class="model-search">
+              <svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 4 4"/></svg>
+              <input id="modelSearch" type="search" aria-label="筛选当前品牌的机型" aria-controls="modelList" placeholder="筛选当前品牌" autocomplete="off" spellcheck="false" disabled>
+            </label>
+          </div>
+          <div id="modelList" class="model-list"><p class="loading">请先选择品牌</p></div>
+        </section>
+
+        <section class="release-pane" id="results" aria-labelledby="resultsHeading">
+          <div class="release-head">
+            <div class="release-head-main"><span class="pane-label">固件列表</span><a class="back-model" href="#modelSearch">↑ 返回机型</a></div>
+            <h3 id="resultsHeading" tabindex="-1">版本档案</h3>
+            <p class="release-meta" id="contentHead" role="status">选择一款机型，查看对应的版本和刷包。</p>
+          </div>
+
+          <div class="filter-row hidden" id="packageFilters">
+            <div class="type-filters" role="group" aria-label="按刷包类型筛选">
+              <button type="button" data-filter="all" class="active" aria-pressed="true">全部</button>
+              <button type="button" data-filter="card" aria-pressed="false">卡刷包</button>
+              <button type="button" data-filter="flash" aria-pressed="false">线刷包</button>
+            </div>
+            <span id="filterCount" class="filter-count" role="status"></span>
+          </div>
+
+          <div id="versionEmpty" class="release-empty">
+            <section id="recentArea" class="recent-area hidden" aria-labelledby="recentHeading">
+              <h4 id="recentHeading">接着查</h4><div id="recentList"></div>
+            </section>
+            <div class="empty-guide" id="emptyGuide">
+              <div class="guide-item"><span aria-hidden="true">01</span><div><b>定位设备</b><p>搜索型号，或从机型库选择。</p></div></div>
+              <div class="guide-item"><span aria-hidden="true">02</span><div><b>挑选刷包</b><p>在版本列表中筛选卡刷包或线刷包。</p></div></div>
+            </div>
+          </div>
+          <div id="versionList" class="version-list"></div>
+        </section>
+      </div>
+    </section>
   </main>
 
-  <!-- 详情弹窗：点击「线刷包 / 卡刷包」→ 详细信息 → 人机验证 → 获取链接 -->
-  <div id="modal" class="modal hidden">
-    <div class="modal-card">
-      <div class="modal-head">
-        <span id="modalTitle">详细信息</span>
-        <button class="btn modal-close" id="modalClose">关闭</button>
-      </div>
-      <div class="modal-body" id="modalBody"></div>
-    </div>
-  </div>
-
-  <footer class="foot">
-    <div class="wrap">
-      <p id="footBrands"></p>
-    </div>
+  <footer class="footer">
+    <div class="shell footer-inner"><span>固件档案 · 国行目录</span><span id="footBrands"></span></div>
   </footer>
 
-  <div id="toast" class="toast hidden"></div>
+  <dialog id="modal" class="modal" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <div class="modal-head"><h2 id="modalTitle">刷包详情</h2><button type="button" class="btn modal-close" id="modalClose" autofocus>关闭</button></div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </dialog>
+
+  <div id="toast" class="toast hidden" role="status"></div>
   <script src="app.js" defer></script>
 </body>
 </html>
