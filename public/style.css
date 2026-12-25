@@ -124,7 +124,7 @@ input::placeholder { color: var(--quiet); }
 .model-search:focus-within { border-color: #609d82; box-shadow: 0 0 0 2px var(--mint); }
 .model-search svg { width: 16px; flex: 0 0 16px; color: var(--quiet); }
 .model-search input { min-height: 38px; width: 100%; min-width: 0; padding: 0; outline: none; border: 0; background: transparent; font-size: 13px; }
-.model-list { max-height: 444px; overflow: auto; display: grid; align-content: start; gap: 2px; padding: 3px 9px 10px; scrollbar-width: thin; scrollbar-color: #b9ccbf transparent; }
+.model-list { display: grid; align-content: start; gap: 2px; padding: 3px 9px 10px; }
 .model-item { width: 100%; display: grid; gap: 1px; text-align: left; min-width: 0; min-height: 47px; padding: 5px 8px; border: 1px solid transparent; border-radius: 7px; background: white; }
 .model-item:focus-visible, .brand-item:focus-visible { outline-offset: -2px; }
 .mi-name { overflow-wrap: anywhere; font-size: 13px; font-weight: 680; }
@@ -190,6 +190,10 @@ body:has(.modal[open]) { overflow: hidden; }
 .c16-url { min-width: 0; overflow-wrap: anywhere; }
 .toast { position: fixed; z-index: 6; bottom: 16px; left: 50%; transform: translateX(-50%); width: max-content; max-width: calc(100% - 24px); padding: 8px 13px; border-radius: 8px; background: var(--deep); color: white; font-size: 13px; }
 
+@media (min-width: 721px) {
+  .model-header { position: sticky; z-index: 1; top: 0; background: var(--white); }
+  .model-item { scroll-margin-block-start: 85px; }
+}
 @media (max-width: 940px) {
   .shell { width: calc(100% - 44px); }
   .discovery { gap: 18px; }
@@ -227,7 +231,7 @@ body:has(.modal[open]) { overflow: hidden; }
   .bi-stat { display: none; }
   .model-pane { border-inline-end: 0; border-bottom: 1px solid var(--line); }
   .model-header { padding-top: 11px; }
-  .model-list { max-height: 193px; }
+  .model-list { max-height: 193px; overflow: auto; scrollbar-width: thin; scrollbar-color: #b9ccbf transparent; }
   .release-head { padding: 12px; }
   .release-head h3 { font-size: 20px; }
   .back-model { display: inline; }

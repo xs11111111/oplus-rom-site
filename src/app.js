@@ -522,15 +522,18 @@
       });
       rememberDevice({ brand: brand, code: model, name: curModelName });
       renderVersions();
-      if (jump) {
-        var active = $("modelList").querySelector(".active");
+      var mobile = window.matchMedia("(max-width: 720px)").matches;
+      if (jump && mobile) {
         var list = $("modelList");
+        var active = list.querySelector(".active");
         if (active && active.getBoundingClientRect().bottom > list.getBoundingClientRect().bottom) {
           list.scrollTop += active.getBoundingClientRect().top - list.getBoundingClientRect().top;
         }
       }
-      if (jump || window.matchMedia("(max-width: 720px)").matches) {
-        $("resultsHeading").focus({ preventScroll: true });
+      var heading = $("resultsHeading");
+      var headingBox = heading.getBoundingClientRect();
+      if (jump || mobile || headingBox.top < 0 || headingBox.bottom > window.innerHeight) {
+        heading.focus({ preventScroll: true });
         $("results").scrollIntoView({ block: "start" });
       }
       return true;
