@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-12-25 13:41:15",
+ "生成时间": "2026-12-25 22:54:21",
  "说明": "OPLUS 全部版本信息（海外仅 Git 归档）",
  "结果": [
   {
@@ -5509,7 +5509,8 @@
    "更新日志": "https://gauss-componentotamanual.allawnofs.com/remove-39073e9eedcbdc20541c6eb952abb674/component-ota/26/10/27/74fc2dc0956f4266980f73329c36f780.html",
    "目录来源": [
     "local_catalogs/catalog-a451733dc21555ee9aec5a21f5777fe5ad5048bf555c9cd09e51684abaffa502.json"
-   ]
+   ],
+   "补充来源": "https://roms.danielspringer.at/api/ota.php"
   },
   {
    "品牌": "一加",
@@ -55818,20 +55819,6 @@
   },
   {
    "品牌": "一加",
-   "机型": "OnePlus 13R (IN)",
-   "型号": "CPH2691",
-   "类型": "卡刷包",
-   "版本": "CPH2691_17.0.0.105(EX01)",
-   "OTA版本": "CPH2691_11.H.31_3310_202610211518",
-   "安全补丁": "2026-10-01",
-   "地区": "IN",
-   "链接": "https://component-ota-in.allawnos.com/downloadCheck?c=d7e0c4998c9d66739c7dbac9424b81ea&p=a50845bd664f8546c6604113681d7cd32f8948ab4c464434537685bef0c18e87005ba597c3ca80aab7594b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=b1cc7cecc18fdd9276f0729e887810a6&id=6b1287777d8131017f15c49c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=995af046b1a198ab60f6d1c477cbbead",
-   "来源": "OTA每日查询",
-   "状态": "ok",
-   "错误": ""
-  },
-  {
-   "品牌": "一加",
    "机型": "OnePlus N6",
    "型号": "CPH2955",
    "类型": "卡刷包",
@@ -56792,6 +56779,34 @@
    "安全补丁": "2026-11-01",
    "地区": "IN",
    "链接": "https://component-ota-in.allawnos.com/downloadCheck?c=ea8c32eb1f12b39e7ce1ec747c781482&p=a50845bd664e8544c0601e4f381a22d1788b1cfc4046446c0127ddbdf598da860d5ff2c6c69b82f7b10d4b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=3fd4ed19d3172c9078451bcfde6dc62c&id=6b1915fd7d8131017f15ccc8&taste=0&supportDLTaste=0&mode=1&tr=manual&s=0ac82fa3ed0ba5957c39cf142bdd0f1b",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "一加",
+   "机型": "OnePlus 13R (IN)",
+   "型号": "CPH2691",
+   "类型": "卡刷包",
+   "版本": "CPH2691_17.0.0.105(EX01)",
+   "OTA版本": "CPH2691_11.H.31_3310_202610211518",
+   "安全补丁": "2026-10-01",
+   "地区": "IN",
+   "链接": "https://component-ota-in.allawnos.com/downloadCheck?c=d7e0c4998c9d66739c7dbac9424b81ea&p=a50845bd664f8546c6604113681d7cd32f8948ab4c464434537685bef0c18e87005ba597c3ca80aab7594b74ea1d&d=e24e07e22445855b932e52052f52278f209846b9145b1378092d92bda8cc8d925706a085dd9cdfa3&g=af2683ca032fb705cc02ed6c586099fd&id=6b1287777d8131017f15c49c&taste=0&supportDLTaste=0&mode=1&tr=manual&s=1a45954ce0f88fd3e6a365f8323ee05e",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "realme GT NEO 3T",
+   "型号": "RMX3371",
+   "类型": "卡刷包",
+   "版本": "RMX3371_11_A.11",
+   "OTA版本": "RMX3371_11.A.11_0110_202211251309",
+   "安全补丁": "2022-11-05",
+   "地区": "MY",
+   "链接": "https://gauss-componentotamanual.allawnofs.com/remove-eb569d40aea339d9879f2980e589e6f2/component-ota/22/11/29/2869265d4c634f1aa9952ccb4a06c8cf.zip",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""

@@ -1,5 +1,5 @@
 ﻿{
- "生成时间": "2026-12-25 13:33:51",
+ "生成时间": "2026-12-25 22:46:43",
  "说明": "OPLUS 全部版本信息（CN 国行）标准格式，每日 OTA 自动更新",
  "结果": [
   {
@@ -118914,7 +118914,11 @@
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=d658f22da47999a04270b24dbe3aeaa1&p=a6c78fdd3657888a3aced5af479a67329173f5e94b3454f386bb5bee9e2954c1b9bb6689ef7e3673e868d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=6aa78e4a7f1faa960efb60fe70df5f75&id=6b1cbb9f7d8131017f15d01d&taste=1&supportDLTaste=0&mode=1&tr=manual&s=1bb3644ebe8ceb881bcb9b6e8b2a3596",
    "来源": "chlink2025/oplusrom",
    "状态": "ok",
-   "错误": ""
+   "错误": "",
+   "MD5": "2ad0d226e41c2d282b1290cbf1b604bb",
+   "大小": 10419544523,
+   "更新日志": "https://gauss-compotacostauto-cn.allawnfs.com/remove-ac31ea3be21053bda8b8064e8b933a38/component-ota/26/12/25/defa92bebbc6491ea04831770f67219e.html",
+   "补充来源": "https://roms.danielspringer.at/api/ota.php"
   },
   {
    "品牌": "一加",
@@ -121158,6 +121162,48 @@
    "安全补丁": "2026-11-01",
    "地区": "CN",
    "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=42dd314cbaeba9d862a3c7ca46d8481d&p=a6c78fdd3654888a3bcedcfd149f35679778fce91f3254f684be5bbd93205592bcb737dfb32c3024e833d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=3d6ec43a6d9af30760a9334c7e8a6ea1&id=6b1f58c97d8131017f15d0f6&taste=0&supportDLTaste=0&mode=1&tr=manual&s=b7bb2de74f69dcc8e29bfe89379befaf",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO K13 Turbo",
+   "型号": "PLM110",
+   "类型": "卡刷包",
+   "版本": "PLM110_16.0.5.1300(CN01)",
+   "OTA版本": "PLM110_11.C.20_1200_202610201944",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://component-ota-cn.allawntech.com/downloadCheck?c=285e333d59cabda4b7f727acd4c3bb53&p=a6c78fdd365588883bcedda8169739359526fae84f6e54f4d6bd03bfc77a5497bfb964dfb1703626e83dd3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=e85d254ec8c5f58e7bf6e5729bd6b72f&id=6b0e91af350d39017fff5dfc&taste=0&supportDLTaste=0&mode=1&tr=manual&s=f802168fdaf5ddcbb634147e87a6f586",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V50",
+   "型号": "RMX3783",
+   "类型": "卡刷包",
+   "版本": "RMX3783_15.0.0.2010(CN01)",
+   "OTA版本": "RMX3783_11.F.32_2320_202611051808",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-06f762d9d3b3056c6ee3f1e1a673d72b/component-ota/26/11/05/7eb9d1d78cb149fc955e802da7306575.zip",
+   "来源": "OTA每日查询",
+   "状态": "ok",
+   "错误": ""
+  },
+  {
+   "品牌": "真我",
+   "机型": "真我 V50s",
+   "型号": "RMX3781",
+   "类型": "卡刷包",
+   "版本": "RMX3781_15.0.0.2010(CN01)",
+   "OTA版本": "RMX3781_11.F.32_2320_202611051809",
+   "安全补丁": "2026-10-01",
+   "地区": "CN",
+   "链接": "https://gauss-componentotacostmanual-cn.allawnfs.com/remove-20a914ffbe2e37ba0cb496dd8af10a65/component-ota/26/11/05/23d3ca111ee348d4a1b820bb83d2f980.zip",
    "来源": "OTA每日查询",
    "状态": "ok",
    "错误": ""

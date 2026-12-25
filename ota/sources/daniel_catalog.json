@@ -1,7 +1,7 @@
 {
  "api_version": "1",
- "catalog_updated_at": "2026-12-24T13:18:09+00:00",
- "count": 1288,
+ "catalog_updated_at": "2026-12-25T21:18:07+00:00",
+ "count": 1289,
  "releases": [
   {
    "id": "b3b06360322d9fc16e64960e",
@@ -19581,6 +19581,23 @@
    "size": 10433206530,
    "published": 1795171767236,
    "version_code": 1310,
+   "is_latest": false
+  },
+  {
+   "id": "62c99b18cd14eb864c1245a4",
+   "device": "Realme GT8 PRO",
+   "region": "CN",
+   "model": "RMX5200",
+   "version": "RMX5200_17.0.2.300(CN01)",
+   "ota_version": "RMX5200_11.C.33_1330_202612031324",
+   "build_timestamp": "2026-12-03T13:24:00",
+   "security_patch": "2026-12-01",
+   "source_url": "https://component-ota-cn.allawntech.com/downloadCheck?c=ac31ea3be21053bda8b8064e8b933a38&p=a6c78fdd3657888a3aced5af479a67329173f5e94b3454f386bb5bee9e2954c1b9bb6689ef7e3673e868d3282179&d=e181cd82745f88956e8098ec0182623bca30a2a51b7b03ead6e04ce9ca7400d5b4e921c5b4276d&g=10eab6008d5642cf42abd2aa41f847cb&id=6b2e31c87d8131017f15df6a&taste=0&supportDLTaste=0&mode=1&tr=manual&s=2fe4f71c1587a632aaa85bccfdfcd832",
+   "changelog_url": "https://gauss-compotacostauto-cn.allawnfs.com/remove-ac31ea3be21053bda8b8064e8b933a38/component-ota/26/12/25/defa92bebbc6491ea04831770f67219e.html",
+   "md5": "2ad0d226e41c2d282b1290cbf1b604bb",
+   "size": 10419544523,
+   "published": 1798194007157,
+   "version_code": 1330,
    "is_latest": true
   },
   {
