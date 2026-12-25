@@ -4,6 +4,7 @@ Overseas records/seeds live outside the public site database.
 """
 import io
 import json
+import os
 import re
 import time
 import zipfile
@@ -171,10 +172,18 @@ def merge_seeds(existing, incoming):
 def main():
     session = requests.Session()
     session.headers["User-Agent"] = "xs-rom-upstream-sync"
+    gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if gh_token:
+        session.headers["Authorization"] = f"Bearer {gh_token}"
     meta = session.get(f"https://api.github.com/repos/{REPO}/commits/main", timeout=60)
-    meta.raise_for_status()
-    sha = meta.json()["sha"]
-    response = session.get(f"https://codeload.github.com/{REPO}/zip/{sha}", timeout=180)
+    if meta.status_code in (403, 429):
+        sha = "main"
+        zip_url = f"https://codeload.github.com/{REPO}/zip/refs/heads/main"
+    else:
+        meta.raise_for_status()
+        sha = meta.json()["sha"]
+        zip_url = f"https://codeload.github.com/{REPO}/zip/{sha}"
+    response = session.get(zip_url, timeout=180)
     response.raise_for_status()
     cn_rows = read_json(CN_DB, "结果")
     code_names = {r["型号"]: (r["品牌"], r["机型"]) for r in cn_rows if r.get("型号")}

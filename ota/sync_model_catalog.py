@@ -3,6 +3,7 @@
 Devices without a known OTA seed remain pending. discover_pending.py probes
 model-derived query candidates and promotes only actual official responses.
 """
+import os
 import re
 import time
 from collections import Counter
@@ -66,9 +67,15 @@ def parse_models(text, brand, fixed_region):
 def main():
     session = requests.Session()
     session.headers["User-Agent"] = "xs-rom-model-catalog"
+    gh_token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if gh_token:
+        session.headers["Authorization"] = f"Bearer {gh_token}"
     response = session.get(f"https://api.github.com/repos/{REPO}/commits/master", timeout=60)
-    response.raise_for_status()
-    sha = response.json()["sha"]
+    if response.status_code in (403, 429):
+        sha = "master"
+    else:
+        response.raise_for_status()
+        sha = response.json()["sha"]
     chinese = session.get(f"https://raw.githubusercontent.com/{REPO}/{sha}/brands/oneplus.md", timeout=60)
     chinese.raise_for_status()
     domestic_names = domestic_oneplus_names(chinese.content.decode("utf-8-sig"))
