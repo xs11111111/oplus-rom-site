@@ -1,16 +1,16 @@
 {
- "生成时间": "2026-10-31 01:17:09",
+ "生成时间": "2026-12-25 13:13:59",
  "来源": "KHwang9883/MobileModels",
- "上游提交": "2618dbf1fb9a79b451d7423b08592653e660e3f1",
+ "上游提交": "eec172d41f1139a358e612b7afcd76f39f65a380",
  "统计": {
-  "机型地区数": 436,
+  "机型地区数": 443,
   "按品牌": {
-   "OPPO": 263,
-   "一加": 58,
+   "OPPO": 268,
+   "一加": 60,
    "真我": 115
   },
   "按状态": {
-   "每日OTA查询": 320,
+   "每日OTA查询": 327,
    "待取得OTA种子": 116
   }
  },
@@ -405,7 +405,7 @@
    "型号": "PMT110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
+   "状态": "每日OTA查询"
   },
   {
    "品牌": "OPPO",
@@ -421,7 +421,7 @@
    "型号": "PLT130",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
+   "状态": "每日OTA查询"
   },
   {
    "品牌": "OPPO",
@@ -437,12 +437,20 @@
    "型号": "PYE110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
+   "状态": "每日OTA查询"
   },
   {
    "品牌": "OPPO",
    "机型": "OPPO A7 Pro Max",
    "型号": "PYC110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO A7 Ultra",
+   "型号": "PNC110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
    "状态": "待取得OTA种子"
@@ -493,7 +501,7 @@
    "型号": "PLT150",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子"
+   "状态": "每日OTA查询"
   },
   {
    "品牌": "OPPO",
@@ -1384,6 +1392,14 @@
   },
   {
    "品牌": "OPPO",
+   "机型": "OPPO Pad Air6",
+   "型号": "OPD2613",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
    "机型": "OPPO Pad Mini",
    "型号": "OPD2515",
    "地区": "CN",
@@ -1661,6 +1677,22 @@
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
    "状态": "每日OTA查询"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno17",
+   "型号": "PYK110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Reno17 Pro",
+   "型号": "PND110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
   },
   {
    "品牌": "OPPO",
@@ -2010,6 +2042,14 @@
    "品牌": "OPPO",
    "机型": "OPPO Watch 46mm / EVA 限定版 / 故宫新禧版",
    "型号": "OW19W1",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子"
+  },
+  {
+   "品牌": "OPPO",
+   "机型": "OPPO Watch 5",
+   "型号": "OWW266",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
    "状态": "待取得OTA种子"
@@ -2439,7 +2479,7 @@
    "型号": "PMS110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子",
+   "状态": "每日OTA查询",
    "原始名称": "OnePlus Ace 7 Pro China"
   },
   {
@@ -2448,7 +2488,7 @@
    "型号": "PYF110",
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
-   "状态": "待取得OTA种子",
+   "状态": "每日OTA查询",
    "原始名称": "OnePlus Ace 7 China"
   },
   {
@@ -2485,7 +2525,7 @@
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
    "状态": "每日OTA查询",
-   "原始名称": "OnePlus Turbo 6V China"
+   "原始名称": "OnePlus Turbo 6V China / OnePlus Turbo 6Vs China"
   },
   {
    "品牌": "一加",
@@ -2494,7 +2534,7 @@
    "地区": "CN",
    "来源": "KHwang9883/MobileModels",
    "状态": "每日OTA查询",
-   "原始名称": "OnePlus Turbo 6X China"
+   "原始名称": "OnePlus Turbo 6X China / OnePlus Turbo 6Xs China"
   },
   {
    "品牌": "一加",
@@ -2504,6 +2544,24 @@
    "来源": "KHwang9883/MobileModels",
    "状态": "每日OTA查询",
    "原始名称": "OnePlus Turbo 6X Pro China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Turbo 7 Pro 国行版",
+   "型号": "PYP110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus Turbo 7 Pro China"
+  },
+  {
+   "品牌": "一加",
+   "机型": "一加 Turbo 7 国行版",
+   "型号": "PYN110",
+   "地区": "CN",
+   "来源": "KHwang9883/MobileModels",
+   "状态": "待取得OTA种子",
+   "原始名称": "OnePlus Turbo 7 China"
   },
   {
    "品牌": "一加",
